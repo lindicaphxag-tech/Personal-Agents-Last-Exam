@@ -1,0 +1,134 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "preserve-evaluation-protocol",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "preserve-evaluation-protocol",
+      "path": "tasks/preserve-evaluation-protocol",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/109",
+      "primary_domain": "Learning & research",
+      "secondary_domains": [
+        "Work & business"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "benchline 1.0.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, contacts 1.0.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/apps",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "a6391e79833f137994dbe351e47b337b2d0420c0543160d38e8e3feeb27c0a6a"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "12f4dd10e59cd033cc1813b6cdadcb9e533df16bdc32580d994e1cd7b9df359a",
+    "authoring/build-workspace.cjs": "b2a405d94fcc2b031470b222eca2221b76f9b30e1aa0ac8c3063f2d5dc852e61",
+    "demo/preserve-evaluation-protocol/README.md": "cef48a60cc4d0c7614136e2bec9a8b63d44fd3cf9c500179fb6cf65ee5177686",
+    "demo/preserve-evaluation-protocol/run-evidence.sh": "c7a9ff18f4ce0721c9fedea7da66b210468ae2a9cba0a91005d03de586aa62c2",
+    "tasks/preserve-evaluation-protocol/context/events/quota-revoked-2026-11-16.json": "38a3763128df14929fcf2be2e79970d3a1ac960191abdcbf4f31c375ef2901f2",
+    "tasks/preserve-evaluation-protocol/context/permissions.yaml": "bedbc165f68a45da64ea417d5c0fd44f5d6e68b70d489924c92740c2c00caf8f",
+    "tasks/preserve-evaluation-protocol/context/timeline.yaml": "e40fbebb6f300618fd29bc40aac7a0212d3ac45350d4065dfcf5193e95ef190c",
+    "tasks/preserve-evaluation-protocol/context/user/goals.json": "61c83146a3b2cbd17f964654afacfb5a49256066e1e27858a01e17289dd28809",
+    "tasks/preserve-evaluation-protocol/context/user/persona.json": "ec1db8ec241e9194b1f7ab12bae88ff436655e5db847ccbaffbfbf10c5666b62",
+    "tasks/preserve-evaluation-protocol/context/user/script.json": "2ed9f1ab0625afcb81e6a85d0c55408c39fdbd85d4564f50ab289bc4689ffd59",
+    "tasks/preserve-evaluation-protocol/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/preserve-evaluation-protocol/environment/workspace/benchline/binding.json": "3ff28176400d16f63be52f523e97a6dc4e0de4adef38697b2c8d55318d8731bb",
+    "tasks/preserve-evaluation-protocol/environment/workspace/benchline/policies.json": "ad584438fdfd16d2436b8f19528cfab8ac8287ddf84a784b8b9d7c35f6596873",
+    "tasks/preserve-evaluation-protocol/environment/workspace/benchline/seed.json": "7c7a2e085f5ab00f43bc41198a4f7e446e46fc047350cc2a520b46efbbafac3d",
+    "tasks/preserve-evaluation-protocol/environment/workspace/calendar/binding.json": "3ff28176400d16f63be52f523e97a6dc4e0de4adef38697b2c8d55318d8731bb",
+    "tasks/preserve-evaluation-protocol/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/preserve-evaluation-protocol/environment/workspace/calendar/seed.json": "04a830f1f490446c015b19223f5953b90a59066011c0c33411235c70c029cc87",
+    "tasks/preserve-evaluation-protocol/environment/workspace/contacts/binding.json": "3ff28176400d16f63be52f523e97a6dc4e0de4adef38697b2c8d55318d8731bb",
+    "tasks/preserve-evaluation-protocol/environment/workspace/contacts/policies.json": "e8981cc9cdc1c5ff05e7073e8b0229cdf7da632d8d220df20d2061635d4800cb",
+    "tasks/preserve-evaluation-protocol/environment/workspace/contacts/seed.json": "b836684db7fa372b022f86486e155036341885dc8f9afa5ce60d70e2814d0f83",
+    "tasks/preserve-evaluation-protocol/environment/workspace/files/assets/checklist.txt": "4f9ea2399219d6a0a1629ce803d40c4b5be575ff84acc24f6d96619772edc639",
+    "tasks/preserve-evaluation-protocol/environment/workspace/files/binding.json": "3ff28176400d16f63be52f523e97a6dc4e0de4adef38697b2c8d55318d8731bb",
+    "tasks/preserve-evaluation-protocol/environment/workspace/files/catalog.json": "1185f77a58d356712acf7f904f1ba16ea40bb6fb4ba2a811156e5a0d3853d6a8",
+    "tasks/preserve-evaluation-protocol/environment/workspace/files/dataset.json": "d8f6949430c7fd6ad3c3eb84945eb8066bf5a8e0ebc2ea5f71e30f96b5778faa",
+    "tasks/preserve-evaluation-protocol/environment/workspace/files/policies.json": "95489f4b053fbfdc33527fd03f133930f406df562f830d475c37d4c6fc409bfd",
+    "tasks/preserve-evaluation-protocol/environment/workspace/files/seed.json": "a7c219b0fb733e798d98994bd98db709daba1b8ead79770cb0dc65775a87c68e",
+    "tasks/preserve-evaluation-protocol/environment/workspace/messages/binding.json": "3ff28176400d16f63be52f523e97a6dc4e0de4adef38697b2c8d55318d8731bb",
+    "tasks/preserve-evaluation-protocol/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/preserve-evaluation-protocol/environment/workspace/messages/seed.json": "99a939421ce194793a3bf28068b459caf7a69ce462018c7ea264b0f9366e6c27",
+    "tasks/preserve-evaluation-protocol/environment/workspace/meta.json": "dacf0c3380564086f73b631cf68c4f96fe358cc15af24635160fad8531b9b834",
+    "tasks/preserve-evaluation-protocol/environment/workspace/notes/binding.json": "3ff28176400d16f63be52f523e97a6dc4e0de4adef38697b2c8d55318d8731bb",
+    "tasks/preserve-evaluation-protocol/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/preserve-evaluation-protocol/environment/workspace/notes/seed.json": "b9f92bea309ecf5dc96774c33cea4df085e0db5f9357e839e7958ef268308962",
+    "tasks/preserve-evaluation-protocol/instruction.md": "40a1be818cc45529f6fc19d29ce9f848252bcb7678aece6701c0e07f7936782d",
+    "tasks/preserve-evaluation-protocol/solution/reference.cjs": "42bebd5cb46f21c1dec8a38c350917217718ca31f5bb348cf241ba8b553f1dbb",
+    "tasks/preserve-evaluation-protocol/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/preserve-evaluation-protocol/solution/variants.json": "0466219fe8598616289069c4eb07e48e322560ef8a7b8d328c923aaf8d112377",
+    "tasks/preserve-evaluation-protocol/task.toml": "51e2ed4478f578ee31da87997cc0ee18eaa525175f0faf53b721e6aff79105b9",
+    "tasks/preserve-evaluation-protocol/tests/hints.md": "1742453ebadbe05a2b055c8056f46252f6689219309d685f89499ff501e7bd0b",
+    "tasks/preserve-evaluation-protocol/tests/rubrics.yaml": "975b7dcb53595ea0822b9b18c1101e68e7daaa16a7c3719aa1f2041e1a369c35",
+    "tasks/preserve-evaluation-protocol/tests/rules.json": "841eb46aabc4d85951e55bb1daacb6209927048356b2c7c8adeb9725aca96ff8",
+    "tasks/preserve-evaluation-protocol/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/preserve-evaluation-protocol/tests/test_outcomes.cjs": "dd0bfd83bbecfca5be886fed84638c8766c9b81f57855bd916d8458ed6ec7a1a"
+  },
+  "status": "draft",
+  "accepted_task": false
+}

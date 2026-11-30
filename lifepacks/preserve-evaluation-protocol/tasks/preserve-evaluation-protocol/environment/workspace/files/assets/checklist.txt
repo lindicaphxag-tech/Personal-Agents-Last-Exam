@@ -1,0 +1,6 @@
+Submission checklist (fictional)
+
+1. The primary result is the signed subject-level estimate.
+2. Any unrun experiment is labelled pending.
+3. The frozen table is attached unchanged.
+4. The reproduction record names seed, config, artefact and metric.

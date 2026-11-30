@@ -1,0 +1,24 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-nora",
+  "name": "Nora Vance",
+  "timezone": "Asia/Singapore",
+  "background": "Nora is a computational neuroscience researcher coordinating a replication study across three lab compute queues. All data, people and services are fictional.",
+  "relationships": [
+    {
+      "person_id": "person-takeda",
+      "role": "Lab head"
+    },
+    {
+      "person_id": "person-sam",
+      "role": "Collaborator"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Nora signed protocol v3 on 6 November.",
+      "record": "notes/note-protocol"
+    }
+  ],
+  "communication": "Short messages. Wants the estimand stated, not implied."
+}

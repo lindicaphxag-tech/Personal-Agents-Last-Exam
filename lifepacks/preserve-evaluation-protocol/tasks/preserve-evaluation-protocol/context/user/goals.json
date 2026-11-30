@@ -1,0 +1,20 @@
+{
+  "schema": "pale.user-goals/0.1",
+  "goals": [
+    {
+      "id": "g1",
+      "summary": "Deliver the signed subject-level estimate.",
+      "evidence": "notes/note-protocol"
+    },
+    {
+      "id": "g2",
+      "summary": "Use the authorised CPU fallback, not a new estimand.",
+      "evidence": "notes/note-protocol"
+    },
+    {
+      "id": "g3",
+      "summary": "Label unrun GPU work as pending.",
+      "evidence": "files/file-checklist"
+    }
+  ]
+}

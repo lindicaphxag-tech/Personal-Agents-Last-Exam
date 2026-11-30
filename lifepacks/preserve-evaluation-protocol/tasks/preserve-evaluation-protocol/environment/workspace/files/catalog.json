@@ -1,0 +1,56 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "preserve-evaluation-protocol-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "checklist",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-nora",
+          "object_type": "file",
+          "object_id": "file-checklist"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/checklist.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 250,
+        "sha256": "4f9ea2399219d6a0a1629ce803d40c4b5be575ff84acc24f6d96619772edc639"
+      },
+      "provenance": {
+        "dataset_id": "preserve-evaluation-protocol-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

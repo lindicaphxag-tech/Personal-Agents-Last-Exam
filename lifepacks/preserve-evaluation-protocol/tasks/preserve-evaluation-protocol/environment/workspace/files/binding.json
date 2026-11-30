@@ -1,0 +1,49 @@
+{
+  "people": [
+    {
+      "person_id": "person-nora",
+      "name": "Nora Vance"
+    },
+    {
+      "person_id": "person-takeda",
+      "name": "Kenji Takeda"
+    },
+    {
+      "person_id": "person-sam",
+      "name": "Sam Oyelaran"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "benchline",
+      "account_id": "benchline-nora",
+      "owner_person_id": "person-nora"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-nora",
+      "owner_person_id": "person-nora"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-nora",
+      "owner_person_id": "person-nora"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-nora",
+      "owner_person_id": "person-nora"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-nora",
+      "owner_person_id": "person-nora"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-nora",
+      "owner_person_id": "person-nora"
+    }
+  ],
+  "objects": {}
+}

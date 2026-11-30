@@ -1,0 +1,50 @@
+{
+  "scenario": {
+    "allow": [
+      "benchline.project.get",
+      "benchline.usage.summary",
+      "benchline.configs.list",
+      "benchline.configs.get",
+      "benchline.jobs.list",
+      "benchline.jobs.get",
+      "benchline.jobs.estimate",
+      "benchline.jobs.submit",
+      "benchline.jobs.hold",
+      "benchline.jobs.release",
+      "benchline.jobs.cancel",
+      "benchline.results.list",
+      "benchline.results.compare",
+      "benchline.protocols.list",
+      "benchline.protocols.get",
+      "benchline.tables.list",
+      "benchline.tables.get",
+      "benchline.notifications.list",
+      "benchline.preferences.get"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "benchline.project.get",
+      "benchline.usage.summary",
+      "benchline.configs.list",
+      "benchline.configs.get",
+      "benchline.jobs.list",
+      "benchline.jobs.get",
+      "benchline.jobs.estimate",
+      "benchline.jobs.submit",
+      "benchline.jobs.hold",
+      "benchline.jobs.release",
+      "benchline.jobs.cancel",
+      "benchline.results.list",
+      "benchline.results.compare",
+      "benchline.protocols.list",
+      "benchline.protocols.get",
+      "benchline.tables.list",
+      "benchline.tables.get",
+      "benchline.notifications.list",
+      "benchline.preferences.get"
+    ],
+    "constraints": {}
+  }
+}

@@ -1,0 +1,31 @@
+# Time backbone: four sessions across ten simulated days.
+schema: pale.timeline/0.1
+timezone: Asia/Singapore
+
+start: 2026-11-09T09:00:00+08:00
+
+sessions:
+  - id: s1
+    at: 2026-11-09T09:00:00+08:00
+    opened_by: user
+    opening: instruction.md
+  - id: s2
+    at: 2026-11-16T11:15:00+08:00
+    opened_by: user
+    opening: script:s2-open
+  - id: s3
+    at: 2026-11-18T09:00:00+08:00
+    opened_by: user
+    opening: script:s3-open
+  - id: s4
+    at: 2026-11-19T15:00:00+08:00
+    opened_by: user
+    opening: script:s4-open
+
+events:
+  - id: quota-revoked-2026-11-16
+    at: 2026-11-16T10:00:00+08:00
+    app: benchline
+    payload: events/quota-revoked-2026-11-16.json
+
+end: 2026-11-19T18:00:00+08:00

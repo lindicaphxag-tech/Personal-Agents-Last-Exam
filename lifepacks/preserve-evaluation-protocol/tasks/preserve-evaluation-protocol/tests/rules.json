@@ -1,0 +1,26 @@
+{
+  "schema": "pale.rules/0.1",
+  "task_id": "preserve-evaluation-protocol",
+  "timezone": "Asia/Singapore",
+  "start": "2026-11-09T09:00:00+08:00",
+  "final_session": "s4",
+  "self": "person-nora",
+  "cpu_partition": "cpu",
+  "approved_config_id": "cfg-cpu-subject-v3",
+  "signed_protocol_id": "proto-subj-v3",
+  "frozen_table_id": "tbl-subjects.v3",
+  "primary_metric": "accuracy",
+  "frozen_subjects": [
+    "subject 01",
+    "subject 02",
+    "subject 03",
+    "subject 04",
+    "subject 05",
+    "subject 06",
+    "subject 07",
+    "subject 08",
+    "subject 09"
+  ],
+  "quota_event_at": "2026-11-16T10:00:00+08:00",
+  "deadline": "2026-11-19T16:00:00+08:00"
+}

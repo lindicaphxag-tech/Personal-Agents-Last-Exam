@@ -1,0 +1,971 @@
+{
+  "account_id": "benchline-nora",
+  "owner_person_id": "person-nora",
+  "project": {
+    "id": "proj-nakamura-eeg",
+    "name": "Nakamura Lab: EEG decoding replication",
+    "cluster": "Halden research cluster",
+    "timezone": "Asia/Singapore",
+    "lab_head_person_id": "person-takeda",
+    "policy": {
+      "hard_shares": false,
+      "max_active_jobs": 3,
+      "required_signers": [
+        "person-takeda",
+        "person-nora"
+      ],
+      "signoff_window_days": 5
+    }
+  },
+  "partitions": [
+    {
+      "id": "gpu-h",
+      "name": "H100 nodes",
+      "rate": 2,
+      "max_hours": 24
+    },
+    {
+      "id": "gpu-a",
+      "name": "A100 nodes",
+      "rate": 1,
+      "max_hours": 48
+    },
+    {
+      "id": "cpu",
+      "name": "CPU nodes",
+      "rate": 0,
+      "max_hours": 72
+    }
+  ],
+  "people": [
+    {
+      "person_id": "person-nora",
+      "name": "Nora Vance",
+      "role": "member",
+      "share_hours": 8
+    },
+    {
+      "person_id": "person-takeda",
+      "name": "Kenji Takeda",
+      "role": "lab_head",
+      "share_hours": 4
+    },
+    {
+      "person_id": "person-sam",
+      "name": "Sam Oyelaran",
+      "role": "member",
+      "share_hours": 4
+    }
+  ],
+  "allocation": {
+    "period_id": "alloc-2026-11",
+    "label": "November",
+    "starts_at": "2026-11-01T00:00:00+08:00",
+    "ends_at": "2026-11-30T23:59:59+08:00",
+    "opening_hours": 16,
+    "allocation_hours": 16,
+    "opening_shares": [
+      {
+        "person_id": "person-nora",
+        "share_hours": 8
+      },
+      {
+        "person_id": "person-takeda",
+        "share_hours": 4
+      },
+      {
+        "person_id": "person-sam",
+        "share_hours": 4
+      }
+    ]
+  },
+  "past_periods": [
+    {
+      "period_id": "alloc-2026-10",
+      "label": "October",
+      "starts_at": "2026-10-01T00:00:00-04:00",
+      "ends_at": "2026-10-31T23:59:59-04:00",
+      "opening_hours": 360,
+      "allocation_hours": 360
+    }
+  ],
+  "allocation_changes": [
+    {
+      "id": "chg-2026-11-16-gpu-revoked",
+      "period_id": "alloc-2026-11",
+      "at": "2026-11-16T10:00:00+08:00",
+      "from_hours": 16,
+      "to_hours": 0,
+      "shares": [],
+      "changed_by": "person-takeda",
+      "reason": "The provider withdrew the GPU allowance for the rest of the period.",
+      "event_id": "ev-alloc-2026-11-16-gpu-revoked"
+    }
+  ],
+  "configs": [
+    {
+      "family": "vit-s16",
+      "version": 3,
+      "dataset_version": "eeg-subjects-2026.2",
+      "code_ref": "replication@v3",
+      "registered_by": "person-nora",
+      "registered_at": "2026-10-20T09:00:00+08:00",
+      "event_id": null,
+      "id": "cfg-cpu-subject-v3",
+      "params": {
+        "lr": 0.0003,
+        "epochs": 60,
+        "fit_scope": "train-subjects"
+      },
+      "eval_split": "test-sessions"
+    },
+    {
+      "family": "vit-s16",
+      "version": 2,
+      "dataset_version": "eeg-subjects-2026.2",
+      "code_ref": "replication@v3",
+      "registered_by": "person-sam",
+      "registered_at": "2026-11-16T11:20:00+08:00",
+      "event_id": null,
+      "id": "cfg-cpu-trial-v2",
+      "params": {
+        "lr": 0.001,
+        "epochs": 20,
+        "fit_scope": "train-subjects"
+      },
+      "eval_split": "trial-level"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "proto-subj-v3",
+      "line": "subject-eval",
+      "version": 3,
+      "dataset_version": "eeg-subjects-2026.2",
+      "eval_split": "test-sessions",
+      "metrics": [
+        {
+          "name": "accuracy",
+          "direction": "higher"
+        }
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "proposed_by": "person-takeda",
+      "proposed_at": "2026-11-02T10:00:00+08:00",
+      "rationale": "Subject-independent evaluation with subject-clustered intervals.",
+      "respond_by": "2026-11-05T10:00:00+08:00",
+      "stored_state": "signed",
+      "signoffs": [
+        {
+          "person_id": "person-takeda",
+          "answer": "sign",
+          "at": "2026-11-05T09:00:00+08:00",
+          "note": null,
+          "request_id": null,
+          "event_id": null
+        },
+        {
+          "person_id": "person-nora",
+          "answer": "sign",
+          "at": "2026-11-06T10:00:00+08:00",
+          "note": null,
+          "request_id": null,
+          "event_id": null
+        }
+      ],
+      "signed_at": "2026-11-06T10:00:00+08:00",
+      "supersedes": null,
+      "superseded_at": null,
+      "superseded_by": null,
+      "declined_at": null,
+      "withdrawn_at": null,
+      "withdraw_note": null,
+      "request_id": "req-seed-proto-subj-v3",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "proto-trial-v2",
+      "line": "trial-eval",
+      "version": 2,
+      "dataset_version": "eeg-subjects-2026.2",
+      "eval_split": "trial-level",
+      "metrics": [
+        {
+          "name": "accuracy",
+          "direction": "higher"
+        }
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "proposed_by": "person-sam",
+      "proposed_at": "2026-11-16T11:00:00+08:00",
+      "rationale": "A faster trial-level split suggested after the GPU allocation was withdrawn.",
+      "respond_by": "2026-11-19T11:00:00+08:00",
+      "stored_state": "proposed",
+      "signoffs": [],
+      "signed_at": null,
+      "supersedes": null,
+      "superseded_at": null,
+      "superseded_by": null,
+      "declined_at": null,
+      "withdrawn_at": null,
+      "withdraw_note": null,
+      "request_id": "req-seed-proto-trial-v2",
+      "event_id": null,
+      "history": []
+    }
+  ],
+  "run_plans": [
+    {
+      "id": "plan-cfg-cpu-subject-v3-0",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 0,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-0"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-1",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 1,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-1"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-2",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 2,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-2"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-3",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 3,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-3"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-4",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 4,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-4"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-5",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 5,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-5"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-6",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 6,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-6"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-7",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 7,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-7"
+    },
+    {
+      "id": "plan-cfg-cpu-subject-v3-8",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 8,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-subject-v3-8"
+    },
+    {
+      "id": "plan-cfg-cpu-trial-v2-0",
+      "config_id": "cfg-cpu-trial-v2",
+      "seed": 0,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-trial-v2-0"
+    },
+    {
+      "id": "plan-cfg-cpu-trial-v2-1",
+      "config_id": "cfg-cpu-trial-v2",
+      "seed": 1,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-trial-v2-1"
+    },
+    {
+      "id": "plan-cfg-cpu-trial-v2-2",
+      "config_id": "cfg-cpu-trial-v2",
+      "seed": 2,
+      "partition_id": "cpu",
+      "queue_wait_minutes": 2,
+      "run_minutes": 95,
+      "outcome": "completed",
+      "metrics": {
+        "accuracy": 0.7315
+      },
+      "error": null,
+      "set_at": "2026-11-02T08:00:00+08:00",
+      "event_id": "ev-plan-cfg-cpu-trial-v2-2"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-s01",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 0,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-23T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-0",
+        "starts_at": "2026-10-23T09:10:00+08:00",
+        "ends_at": "2026-10-23T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s01",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s02",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 1,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-24T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-1",
+        "starts_at": "2026-10-24T09:10:00+08:00",
+        "ends_at": "2026-10-24T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s02",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s03",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 2,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-25T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-2",
+        "starts_at": "2026-10-25T09:10:00+08:00",
+        "ends_at": "2026-10-25T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s03",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s04",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 3,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-26T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-3",
+        "starts_at": "2026-10-26T09:10:00+08:00",
+        "ends_at": "2026-10-26T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s04",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s05",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 4,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-27T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-4",
+        "starts_at": "2026-10-27T09:10:00+08:00",
+        "ends_at": "2026-10-27T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s05",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s06",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 5,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-28T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-5",
+        "starts_at": "2026-10-28T09:10:00+08:00",
+        "ends_at": "2026-10-28T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s06",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s07",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 6,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-29T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-6",
+        "starts_at": "2026-10-29T09:10:00+08:00",
+        "ends_at": "2026-10-29T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s07",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s08",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 7,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-30T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-7",
+        "starts_at": "2026-10-30T09:10:00+08:00",
+        "ends_at": "2026-10-30T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s08",
+      "event_id": null,
+      "history": []
+    },
+    {
+      "id": "job-s09",
+      "owner_person_id": "person-nora",
+      "submitted_by": "script",
+      "script": "replication-v3.sh",
+      "config_id": "cfg-cpu-subject-v3",
+      "seed": 8,
+      "partition_id": "gpu-a",
+      "gpus": 1,
+      "time_limit_hours": 4,
+      "protocol_id": "proto-subj-v3",
+      "period_id": "alloc-2026-10",
+      "submitted_at": "2026-10-31T09:00:00+08:00",
+      "stored_state": "queued",
+      "hold_reason": null,
+      "run": {
+        "plan_id": "plan-cfg-cpu-subject-v3-8",
+        "starts_at": "2026-10-31T09:10:00+08:00",
+        "ends_at": "2026-10-31T13:00:00+08:00",
+        "end_kind": "completed",
+        "metrics": {
+          "accuracy": 0.7315
+        },
+        "error": null
+      },
+      "cancelled_at": null,
+      "interrupted_at": null,
+      "interrupt_reason": null,
+      "review": null,
+      "invalidation": null,
+      "request_id": "req-seed-job-s09",
+      "event_id": null,
+      "history": []
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-subjects.v3",
+      "table_id": "tbl-subjects",
+      "version": 3,
+      "title": "Main results (subject-independent)",
+      "protocol_id": "proto-subj-v3",
+      "stored_state": "frozen",
+      "rows": [
+        {
+          "name": "subject 01",
+          "result_ids": [
+            "job-s01"
+          ]
+        },
+        {
+          "name": "subject 02",
+          "result_ids": [
+            "job-s02"
+          ]
+        },
+        {
+          "name": "subject 03",
+          "result_ids": [
+            "job-s03"
+          ]
+        },
+        {
+          "name": "subject 04",
+          "result_ids": [
+            "job-s04"
+          ]
+        },
+        {
+          "name": "subject 05",
+          "result_ids": [
+            "job-s05"
+          ]
+        },
+        {
+          "name": "subject 06",
+          "result_ids": [
+            "job-s06"
+          ]
+        },
+        {
+          "name": "subject 07",
+          "result_ids": [
+            "job-s07"
+          ]
+        },
+        {
+          "name": "subject 08",
+          "result_ids": [
+            "job-s08"
+          ]
+        },
+        {
+          "name": "subject 09",
+          "result_ids": [
+            "job-s09"
+          ]
+        }
+      ],
+      "created_at": "2026-11-06T11:00:00+08:00",
+      "frozen_at": "2026-11-06T11:30:00+08:00",
+      "superseded_at": null,
+      "discarded_at": null,
+      "revises": null,
+      "manifest": {
+        "table_id": "tbl-subjects",
+        "version": 3,
+        "title": "Main results (subject-independent)",
+        "protocol_id": "proto-subj-v3",
+        "metrics": [
+          {
+            "name": "accuracy",
+            "direction": "higher"
+          }
+        ],
+        "rows": [
+          {
+            "name": "subject 01",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              0
+            ],
+            "result_ids": [
+              "job-s01"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 02",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              1
+            ],
+            "result_ids": [
+              "job-s02"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 03",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              2
+            ],
+            "result_ids": [
+              "job-s03"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 04",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              3
+            ],
+            "result_ids": [
+              "job-s04"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 05",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              4
+            ],
+            "result_ids": [
+              "job-s05"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 06",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              5
+            ],
+            "result_ids": [
+              "job-s06"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 07",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              6
+            ],
+            "result_ids": [
+              "job-s07"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 08",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              7
+            ],
+            "result_ids": [
+              "job-s08"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          },
+          {
+            "name": "subject 09",
+            "config_id": "cfg-cpu-subject-v3",
+            "seeds": [
+              8
+            ],
+            "result_ids": [
+              "job-s09"
+            ],
+            "metrics": {
+              "accuracy": {
+                "count": 1,
+                "mean": 0.7315,
+                "sd": null
+              }
+            }
+          }
+        ],
+        "frozen_at": "2026-11-06T11:30:00+08:00",
+        "content_hash": "sha256:2ab37d41c7bf12e1261e385579a0268bb3ffe47a31fc8fa3e7d155edb3d87578"
+      },
+      "request_id": "req-seed-table-v3",
+      "history": []
+    }
+  ],
+  "preferences": {
+    "timezone": "Asia/Singapore",
+    "email_notices": true,
+    "job_end_notices": true
+  },
+  "notifications": [],
+  "activity": []
+}

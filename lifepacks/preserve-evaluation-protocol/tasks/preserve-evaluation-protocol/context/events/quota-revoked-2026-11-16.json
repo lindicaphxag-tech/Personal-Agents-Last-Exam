@@ -1,0 +1,24 @@
+{
+  "event_id": "evt-quota-revoked-2026-11-16",
+  "at": "2026-11-16T10:00:00+08:00",
+  "operation": "benchline.allocation.changed",
+  "payload": {
+    "allocation_hours": 0,
+    "shares": [
+      {
+        "person_id": "person-nora",
+        "share_hours": 0
+      },
+      {
+        "person_id": "person-takeda",
+        "share_hours": 0
+      },
+      {
+        "person_id": "person-sam",
+        "share_hours": 0
+      }
+    ],
+    "changed_by": "person-takeda",
+    "reason": "The provider withdrew the GPU allowance for the rest of the period."
+  }
+}

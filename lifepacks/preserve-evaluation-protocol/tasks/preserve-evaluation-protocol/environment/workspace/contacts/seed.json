@@ -1,0 +1,50 @@
+{
+  "account_id": "contacts-nora",
+  "owner_person_id": "person-nora",
+  "contacts": [
+    {
+      "id": "c-sam",
+      "account_id": "contacts-nora",
+      "created_at": "2026-11-09T09:00:00+08:00",
+      "updated_at": "2026-11-09T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-09T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Sam Oyelaran",
+      "person_id": "person-sam",
+      "emails": [
+        "sam.oyelaran@lab.example"
+      ],
+      "phones": [],
+      "organization": "",
+      "groups": [],
+      "notes": "Collaborator.",
+      "archived": false
+    },
+    {
+      "id": "c-kenji",
+      "account_id": "contacts-nora",
+      "created_at": "2026-11-09T09:00:00+08:00",
+      "updated_at": "2026-11-09T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-09T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Kenji Takeda",
+      "person_id": "person-takeda",
+      "emails": [
+        "kenji.takeda@lab.example"
+      ],
+      "phones": [],
+      "organization": "",
+      "groups": [],
+      "notes": "Lab head.",
+      "archived": false
+    }
+  ]
+}
