@@ -1,0 +1,17 @@
+{
+  "schema": "pale.rules/0.1",
+  "task_id": "step-free-volunteer-delivery",
+  "timezone": "Asia/Singapore",
+  "start": "2026-11-17T09:00:00+08:00",
+  "self": "person-dana",
+  "jules": "person-jules",
+  "rowan": "person-rowan",
+  "recipient": "person-ade",
+  "recipient_supply": "person-noor",
+  "cutoff": "2026-11-17T17:00:00+08:00",
+  "kit_a": "KIT-A",
+  "kit_b": "KIT-B",
+  "supply": "SUPPLY-C",
+  "closed_facility": "fac-el12",
+  "closure_at": "2026-11-17T07:30:00+08:00"
+}

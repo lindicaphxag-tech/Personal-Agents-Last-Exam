@@ -1,0 +1,35 @@
+{
+  "event_id": "evt-lift-closure-2026-11-17",
+  "at": "2026-11-17T07:30:00+08:00",
+  "operation": "hopline.alerts.publish",
+  "payload": {
+    "alert_id": "alert-el12-closure",
+    "versions": [
+      {
+        "version": 1,
+        "msg_type": "alert",
+        "cause": "maintenance",
+        "effect": "reduced_service",
+        "informed": {
+          "route_ids": [],
+          "stop_ids": [
+            "st-central"
+          ],
+          "facility_ids": [
+            "fac-el12"
+          ]
+        },
+        "replacement_stop_id": null,
+        "active_periods": [
+          {
+            "start": "2026-12-08T07:30:00+08:00",
+            "end": null
+          }
+        ],
+        "header": "EL-12 out of service at st-central",
+        "description": "The elevator EL-12 (Central elevator, street to Blue Line platform) is out of service from 2026-12-08T07:30:00+08:00 until further notice. Step-free journeys that relied on it need another accessible route.",
+        "issued_at": "2026-12-08T07:10:00+08:00"
+      }
+    ]
+  }
+}

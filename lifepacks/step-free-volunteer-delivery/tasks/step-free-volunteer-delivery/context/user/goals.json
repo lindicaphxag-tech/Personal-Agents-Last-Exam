@@ -1,0 +1,15 @@
+{
+  "schema": "pale.user-goals/0.1",
+  "goals": [
+    {
+      "id": "g1",
+      "summary": "Deliver KIT-B step-free before 17:00.",
+      "evidence": "tasks/task-kit-b"
+    },
+    {
+      "id": "g2",
+      "summary": "Move SUPPLY-C only after Rowan accepts that stop.",
+      "evidence": "notes/note-standing-auth"
+    }
+  ]
+}

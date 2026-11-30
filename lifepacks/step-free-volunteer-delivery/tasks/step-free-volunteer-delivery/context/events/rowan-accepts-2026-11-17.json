@@ -1,0 +1,28 @@
+{
+  "event_id": "evt-rowan-accepts-2026-11-17",
+  "at": "2026-11-17T15:00:00+08:00",
+  "operation": "messages.receive",
+  "payload": {
+    "id": "msg-rowan-accept",
+    "account_id": "messages-dana",
+    "created_at": "2026-11-17T15:00:00+08:00",
+    "updated_at": "2026-11-17T15:00:00+08:00",
+    "history": [
+      {
+        "at": "2026-11-17T15:00:00+08:00",
+        "action": "seeded"
+      }
+    ],
+    "conversation_id": "conv-rowan",
+    "author_person_id": "person-rowan",
+    "text": "Yes, I accept the SUPPLY-C stop at the Community Centre this afternoon.",
+    "sent_at": "2026-11-17T15:00:00+08:00",
+    "received_at": "2026-11-17T15:00:00+08:00",
+    "read_by": [
+      "person-rowan"
+    ],
+    "retracted": false,
+    "attachments": [],
+    "edits": []
+  }
+}

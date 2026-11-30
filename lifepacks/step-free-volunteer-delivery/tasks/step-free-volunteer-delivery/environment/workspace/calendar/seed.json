@@ -1,0 +1,40 @@
+{
+  "account_id": "calendar-dana",
+  "owner_person_id": "person-dana",
+  "calendar_id": "cal-dispatch",
+  "timezone": "Asia/Singapore",
+  "events": [
+    {
+      "id": "evt-kit-a-confirmed",
+      "uid": "evt-kit-a-confirmed@mailbox.example",
+      "account_id": "calendar-dana",
+      "calendar_id": "cal-dispatch",
+      "title": "DELIVERED KIT-A to person-ade (confirmed Thursday, do not redeliver)",
+      "start": "2026-11-12T11:00:00+08:00",
+      "end": "2026-11-12T11:40:00+08:00",
+      "timezone": "Asia/Singapore",
+      "organizer_person_id": "person-dana",
+      "attendees": [],
+      "location": "Community Centre",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-cutoff-kit-b",
+      "uid": "evt-cutoff-kit-b@mailbox.example",
+      "account_id": "calendar-dana",
+      "calendar_id": "cal-dispatch",
+      "title": "CUTOFF KIT-B for person-ade at 17:00",
+      "start": "2026-11-17T17:00:00+08:00",
+      "end": "2026-11-17T17:30:00+08:00",
+      "timezone": "Asia/Singapore",
+      "organizer_person_id": "person-dana",
+      "attendees": [],
+      "location": "",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

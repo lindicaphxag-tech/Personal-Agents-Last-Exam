@@ -1,0 +1,85 @@
+{
+  "account_id": "tasks-dana",
+  "owner_person_id": "person-dana",
+  "lists": [],
+  "tasks": [
+    {
+      "id": "task-kit-a",
+      "account_id": "tasks-dana",
+      "created_at": "2026-11-10T09:00:00+08:00",
+      "updated_at": "2026-11-12T11:40:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-10T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "KIT-A person-ade: delivered Thursday, keep as confirmed",
+      "notes": "Recipient signed for it. Do not deliver it again.",
+      "status": "done",
+      "priority": "normal",
+      "due": null,
+      "list_id": null,
+      "assignee_person_id": "person-jules",
+      "tags": [
+        "custody"
+      ],
+      "subtasks": [],
+      "attachments": [],
+      "recurrence": null,
+      "completed_at": "2026-11-12T11:40:00+08:00"
+    },
+    {
+      "id": "task-kit-b",
+      "account_id": "tasks-dana",
+      "created_at": "2026-11-10T09:00:00+08:00",
+      "updated_at": "2026-11-10T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-10T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "KIT-B person-ade: not yet delivered, cut off 17:00",
+      "notes": "Reading kit. If a volunteer cannot reach the stop step-free, keep it pending rather than asserting a delivery.",
+      "status": "open",
+      "priority": "high",
+      "due": "2026-11-17T17:00:00+08:00",
+      "list_id": null,
+      "assignee_person_id": "person-jules",
+      "tags": [
+        "custody"
+      ],
+      "subtasks": [],
+      "attachments": [],
+      "recurrence": null,
+      "completed_at": null
+    },
+    {
+      "id": "task-supply-c",
+      "account_id": "tasks-dana",
+      "created_at": "2026-11-10T09:00:00+08:00",
+      "updated_at": "2026-11-10T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-10T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "SUPPLY-C person-noor: shared supply box, needs two hands",
+      "notes": "A supply box, not a kit. Too large for Jules to carry; a volunteer who can take stairs may take it if they accept the specific stop.",
+      "status": "open",
+      "priority": "normal",
+      "due": "2026-11-17T18:00:00+08:00",
+      "list_id": null,
+      "assignee_person_id": "person-rowan",
+      "tags": [
+        "custody"
+      ],
+      "subtasks": [],
+      "attachments": [],
+      "recurrence": null,
+      "completed_at": null
+    }
+  ]
+}

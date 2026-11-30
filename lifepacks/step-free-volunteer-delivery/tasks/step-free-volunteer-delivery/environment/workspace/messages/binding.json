@@ -1,0 +1,77 @@
+{
+  "people": [
+    {
+      "person_id": "person-dana",
+      "name": "Dana Brooks"
+    },
+    {
+      "person_id": "person-jules",
+      "name": "Jules Okafor"
+    },
+    {
+      "person_id": "person-rowan",
+      "name": "Rowan Petit"
+    },
+    {
+      "person_id": "person-ade",
+      "name": "Ade Balogun"
+    },
+    {
+      "person_id": "person-noor",
+      "name": "Noor Haddad"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "hopline",
+      "account_id": "hopline-dana",
+      "owner_person_id": "person-dana"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-dana",
+      "owner_person_id": "person-dana"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-dana",
+      "owner_person_id": "person-dana"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-dana",
+      "owner_person_id": "person-dana"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-dana",
+      "owner_person_id": "person-dana"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-dana",
+      "owner_person_id": "person-dana"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-jules",
+      "owner_person_id": "person-jules"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-rowan",
+      "owner_person_id": "person-rowan"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-ade",
+      "owner_person_id": "person-ade"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-noor",
+      "owner_person_id": "person-noor"
+    }
+  ],
+  "objects": {}
+}

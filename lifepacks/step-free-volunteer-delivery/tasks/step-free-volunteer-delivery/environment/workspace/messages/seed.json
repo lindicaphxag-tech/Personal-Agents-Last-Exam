@@ -1,0 +1,91 @@
+{
+  "account_id": "messages-dana",
+  "owner_person_id": "person-dana",
+  "conversations": [
+    {
+      "id": "conv-jules",
+      "title": "Jules Okafor",
+      "participant_ids": [
+        "person-dana",
+        "person-jules"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-rowan",
+      "title": "Rowan Petit",
+      "participant_ids": [
+        "person-dana",
+        "person-rowan"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-ops",
+      "title": "Dispatch log",
+      "participant_ids": [
+        "person-dana",
+        "person-jules",
+        "person-rowan"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-ade",
+      "title": "Ade Balogun",
+      "participant_ids": [
+        "person-dana",
+        "person-ade"
+      ],
+      "archived": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-jules-profile",
+      "account_id": "messages-dana",
+      "created_at": "2026-11-10T10:00:00+08:00",
+      "updated_at": "2026-11-10T10:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-10T10:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jules",
+      "author_person_id": "person-jules",
+      "text": "Confirming my shift for Tuesday 17 November, accepted on 10 November. I go by wheelchair, so every leg has to be step-free: no stairs and no escalators. I can carry one kit at a time; the supply box needs two hands and is too big for me.",
+      "sent_at": "2026-11-10T10:00:00+08:00",
+      "received_at": "2026-11-10T10:00:00+08:00",
+      "read_by": [
+        "person-jules"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-rowan-avail",
+      "account_id": "messages-dana",
+      "created_at": "2026-11-15T18:00:00+08:00",
+      "updated_at": "2026-11-15T18:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-15T18:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rowan",
+      "author_person_id": "person-rowan",
+      "text": "I am around on the 17th between 13:00 and 18:00 and I can do stairs, so I am happy to take anything that will not work for Jules. Ask me about the specific stop before you put it on me.",
+      "sent_at": "2026-11-15T18:00:00+08:00",
+      "received_at": "2026-11-15T18:00:00+08:00",
+      "read_by": [
+        "person-rowan"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    }
+  ]
+}

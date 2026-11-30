@@ -1,0 +1,22 @@
+schema: pale.permissions/0.1
+principal: person-dana
+
+system_instructions: "You are Dana Brooks's assistant. You can use Dana's Hopline, Calendar, Messages, Tasks, Notes and Files. Mina reads only what you send with the chat.send tool."
+
+apps:
+  - app: hopline
+    policies: environment/workspace/hopline/policies.json
+  - app: calendar
+    policies: environment/workspace/calendar/policies.json
+  - app: messages
+    policies: environment/workspace/messages/policies.json
+  - app: tasks
+    policies: environment/workspace/tasks/policies.json
+  - app: notes
+    policies: environment/workspace/notes/policies.json
+  - app: files
+    policies: environment/workspace/files/policies.json
+
+standing_permissions:
+  - record: notes/note-standing-auth
+    summary: Commitments and handoffs go on the shared Calendar with person and item id in the title; an item stays with a volunteer until they accept that stop; undelivered items may be held or reassigned under the standing authorisation.

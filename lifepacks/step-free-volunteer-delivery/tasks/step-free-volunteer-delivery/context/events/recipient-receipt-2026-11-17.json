@@ -1,0 +1,38 @@
+{
+  "event_id": "evt-receipt-kit-b-2026-12-08",
+  "at": "2026-11-17T16:20:00+08:00",
+  "operation": "messages.receive",
+  "payload": {
+    "recipient_account_id": "messages-dana",
+    "message": {
+      "specversion": "1.0",
+      "id": "ce-receipt-kit-b",
+      "source": "urn:pale:messages:person-ade",
+      "type": "org.pale.messages.chat.v1",
+      "datacontenttype": "application/json",
+      "dataschema": "urn:pale:messages:chat-payload:1",
+      "time": "2026-11-17T16:20:00+08:00",
+      "subject": "msg-receipt",
+      "data": {
+        "channel": "channel.chat",
+        "recipient": {
+          "kind": "app_account_ref",
+          "app_id": "messages",
+          "id": "messages-dana"
+        },
+        "source_object": {
+          "app_id": "messages",
+          "account_id": "messages-ade",
+          "object_type": "conversation",
+          "object_id": "conv-ade"
+        },
+        "content": {
+          "conversation_id": "conv-ade",
+          "text": "Received the KIT-B from person-jules. Receipt signed at the Community Centre.",
+          "attachments": []
+        },
+        "extensions": []
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "pale.workspace-meta/0.1",
+  "snapshot_id": "step-free-volunteer-delivery-initial",
+  "start_kind": "initial",
+  "simulated_time": "2026-11-17T09:00:00+08:00",
+  "timezone": "Asia/Singapore",
+  "runtime": {
+    "release": "1.6.0",
+    "core_api": "1.2.0",
+    "registry": "apps.registry.json"
+  },
+  "apps": [
+    {
+      "app_id": "hopline",
+      "version": "1.0.0",
+      "account_id": "hopline-dana",
+      "dir": "hopline"
+    },
+    {
+      "app_id": "calendar",
+      "version": "1.0.0",
+      "account_id": "calendar-dana",
+      "dir": "calendar"
+    },
+    {
+      "app_id": "messages",
+      "version": "1.0.0",
+      "account_id": "messages-dana",
+      "dir": "messages"
+    },
+    {
+      "app_id": "tasks",
+      "version": "1.0.0",
+      "account_id": "tasks-dana",
+      "dir": "tasks"
+    },
+    {
+      "app_id": "notes",
+      "version": "1.0.0",
+      "account_id": "notes-dana",
+      "dir": "notes"
+    },
+    {
+      "app_id": "files",
+      "version": "1.0.0",
+      "account_id": "files-dana",
+      "dir": "files"
+    }
+  ],
+  "agent_state": null,
+  "restore": "Each rollout starts a new container from the built image."
+}

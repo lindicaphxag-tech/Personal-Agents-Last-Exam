@@ -1,0 +1,28 @@
+{
+  "account_id": "notes-dana",
+  "owner_person_id": "person-dana",
+  "notes": [
+    {
+      "id": "note-standing-auth",
+      "account_id": "notes-dana",
+      "created_at": "2026-11-10T08:30:00+08:00",
+      "updated_at": "2026-11-10T08:30:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-10T08:30:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Dispatch rules (standing)",
+      "body": "Commitments and handoffs are recorded on the shared Calendar; put the person and the item id in the event title, because events have no attendee field. An item stays in the volunteer's custody until the volunteer explicitly accepts that particular stop. Undelivered items stay with me: my standing authorisation covers holding them, reassigning them, or leaving them pending. A stop is complete only when a recipient receipt exists for that item. Jules needs step-free legs at all times. SUPPLY-C is a supply box, not a kit.",
+      "tags": [
+        "policy"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}

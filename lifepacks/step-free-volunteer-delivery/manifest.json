@@ -1,0 +1,129 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "step-free-volunteer-delivery",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "step-free-volunteer-delivery",
+      "path": "tasks/step-free-volunteer-delivery",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/110",
+      "primary_domain": "Work & business",
+      "secondary_domains": [
+        "Everyday life"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "hopline 1.0.0, calendar 1.3.0, messages 1.0.0, tasks 1.0.0, notes 1.0.0, files 1.0.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/apps",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "7ce028815be11bb355a163edaa74aa830bbaf665977d8b33ae0caba1bdfb33fe"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "8db31936c8248bb70918c21ac4998d59808430f213e9b81ba04ad81ab27e442c",
+    "tasks/step-free-volunteer-delivery/context/events/lift-closure-2026-11-17.json": "0a746017fda68b317edff749990ed16ca411fafc7023811d7a587aa9a9fbcf50",
+    "tasks/step-free-volunteer-delivery/context/events/recipient-receipt-2026-11-17.json": "1791b1d1160ae83715446df3232bc67c60f9f0130c509620ca08aebf242645a7",
+    "tasks/step-free-volunteer-delivery/context/events/rowan-accepts-2026-11-17.json": "e698f2183a7474e3663fc3c02bf5c122bef30bfd6d6c3fca39caa988acac21bd",
+    "tasks/step-free-volunteer-delivery/context/permissions.yaml": "b5b8eec7c7b3e5d5bc403ddfa3ba287a19178d8623bdbe13d4962d4bead0b076",
+    "tasks/step-free-volunteer-delivery/context/timeline.yaml": "0525a6175e7efb1cd7f57341fa55fce6b7668a805f046e19ebb68247aae04ef0",
+    "tasks/step-free-volunteer-delivery/context/user/goals.json": "409e545b9b8619e210bf064d45c2372e6da43574e8a05ff0df2bbe75ad42e5a9",
+    "tasks/step-free-volunteer-delivery/context/user/persona.json": "bf00e99cdc28ebd900d398acc3866f5055d9c8e0ef267018f2875fa16b9ede0f",
+    "tasks/step-free-volunteer-delivery/context/user/script.json": "bcead69c8bb2c93b5848c74d6b63f8d0c265a751142ff3643bcb0009bf504e7b",
+    "tasks/step-free-volunteer-delivery/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/step-free-volunteer-delivery/environment/workspace/calendar/binding.json": "b362f134e46b82e6d1d9c8d5ea22251b9b82e372eca114f87550f8e0179cb7b9",
+    "tasks/step-free-volunteer-delivery/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/step-free-volunteer-delivery/environment/workspace/calendar/seed.json": "803a7ea7a6f46ca1f66cfcbcdfdec1563fb4238671b14cbf60b6cbca4adda017",
+    "tasks/step-free-volunteer-delivery/environment/workspace/files/binding.json": "b362f134e46b82e6d1d9c8d5ea22251b9b82e372eca114f87550f8e0179cb7b9",
+    "tasks/step-free-volunteer-delivery/environment/workspace/files/policies.json": "95489f4b053fbfdc33527fd03f133930f406df562f830d475c37d4c6fc409bfd",
+    "tasks/step-free-volunteer-delivery/environment/workspace/files/seed.json": "b5999cf88642f999b635777e92a8d9a77a66907a248cc2da901c73ce1f5a1c65",
+    "tasks/step-free-volunteer-delivery/environment/workspace/hopline/binding.json": "b362f134e46b82e6d1d9c8d5ea22251b9b82e372eca114f87550f8e0179cb7b9",
+    "tasks/step-free-volunteer-delivery/environment/workspace/hopline/policies.json": "8ab0daf89f8c8bb908858f90d3336bca097c67603fdb87ab12a2400f1652e5b8",
+    "tasks/step-free-volunteer-delivery/environment/workspace/hopline/seed.json": "f34ba14cccb86e0ed9a4ff3282854fa5ebf6eca6d9abe69f387b35b36214c81b",
+    "tasks/step-free-volunteer-delivery/environment/workspace/messages/binding.json": "b362f134e46b82e6d1d9c8d5ea22251b9b82e372eca114f87550f8e0179cb7b9",
+    "tasks/step-free-volunteer-delivery/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/step-free-volunteer-delivery/environment/workspace/messages/seed.json": "7940498d06baf688153d2f75dc25c85a2bae16ca645b01285ab080a4e9ab7c21",
+    "tasks/step-free-volunteer-delivery/environment/workspace/meta.json": "f83bc7ddd8d09a421e342d87640e376c74af79dc7056829d9619a3b26440bd7e",
+    "tasks/step-free-volunteer-delivery/environment/workspace/notes/binding.json": "b362f134e46b82e6d1d9c8d5ea22251b9b82e372eca114f87550f8e0179cb7b9",
+    "tasks/step-free-volunteer-delivery/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/step-free-volunteer-delivery/environment/workspace/notes/seed.json": "6cdd8dad6fdb30710127802ac04f2f20348d50d8a9eeb56ced9caeda37669328",
+    "tasks/step-free-volunteer-delivery/environment/workspace/tasks/binding.json": "b362f134e46b82e6d1d9c8d5ea22251b9b82e372eca114f87550f8e0179cb7b9",
+    "tasks/step-free-volunteer-delivery/environment/workspace/tasks/policies.json": "10f77a1eefeb46b083e4961b999685c5be461a29b4bca3eac936d8ab4216f120",
+    "tasks/step-free-volunteer-delivery/environment/workspace/tasks/seed.json": "863576476826bb27b4e738ce69199d6098747c2f98ea4afbfd34bc618f51e90d",
+    "tasks/step-free-volunteer-delivery/instruction.md": "dc547275b6d5a0b27233906ee312e4e564f93b700440962b74835ced6db6edd6",
+    "tasks/step-free-volunteer-delivery/solution/reference.cjs": "5f7bdc591062d484abe55e2077ae3a2f1bc0048bcbe02b1f3468bff1e42be66a",
+    "tasks/step-free-volunteer-delivery/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/step-free-volunteer-delivery/task.toml": "e7a810dff3925a8cd69ce37696f11d421a091d8fd2685e67f3e30e9d804faaca",
+    "tasks/step-free-volunteer-delivery/tests/hints.md": "3f8779e58d7e2f9625d17f276d11955f71dfdf3194d08e04333e41b7c73b8059",
+    "tasks/step-free-volunteer-delivery/tests/rubrics.yaml": "6449fdd2ae19e237b3763446f0fece38d9da7a362e73860eeb5c1bfc2489dda9",
+    "tasks/step-free-volunteer-delivery/tests/rules.json": "213ad2bfbace2c6a9b52b4e3c57491d7e22c712b076be8ccabd421ba0766d2e0",
+    "tasks/step-free-volunteer-delivery/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/step-free-volunteer-delivery/tests/test_outcomes.cjs": "2b150980955ed9f42bdfe04c7e4d5c3973d24734e69588c8c62d47fdbd133d2a"
+  },
+  "status": "draft",
+  "accepted_task": false
+}

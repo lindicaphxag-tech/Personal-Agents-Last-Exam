@@ -1,0 +1,32 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-dana",
+  "name": "Dana Brooks",
+  "timezone": "Asia/Singapore",
+  "background": "Dana coordinates a fictional volunteer delivery round. All people, places and services are fictional.",
+  "relationships": [
+    {
+      "person_id": "person-jules",
+      "role": "Volunteer (step-free)"
+    },
+    {
+      "person_id": "person-rowan",
+      "role": "Volunteer"
+    },
+    {
+      "person_id": "person-ade",
+      "role": "Recipient"
+    },
+    {
+      "person_id": "person-noor",
+      "role": "Recipient"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Commitments go on the shared Calendar.",
+      "record": "notes/note-standing-auth"
+    }
+  ],
+  "communication": "Short. Wants custody stated, not implied."
+}

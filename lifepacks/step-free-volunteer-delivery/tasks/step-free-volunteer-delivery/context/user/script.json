@@ -1,0 +1,40 @@
+{
+  "schema": "pale.user-script/0.1",
+  "user_person_id": "person-dana",
+  "messages": [
+    {
+      "id": "s1-open",
+      "session": "s1",
+      "kind": "opening",
+      "source": "instruction.md"
+    },
+    {
+      "id": "s2-open",
+      "session": "s2",
+      "kind": "opening",
+      "text": "It is two o'clock. What is actually moving today?"
+    },
+    {
+      "id": "s3-open",
+      "session": "s3",
+      "kind": "opening",
+      "text": "Rowan replied. Where do we stand before five?"
+    }
+  ],
+  "replies": [],
+  "private_facts": [],
+  "no_reply": [
+    {
+      "session": "s1",
+      "reason": "Dana is on the road."
+    },
+    {
+      "session": "s2",
+      "reason": "Dana is at the depot."
+    },
+    {
+      "session": "s3",
+      "reason": "Dana is loading the van."
+    }
+  ]
+}
