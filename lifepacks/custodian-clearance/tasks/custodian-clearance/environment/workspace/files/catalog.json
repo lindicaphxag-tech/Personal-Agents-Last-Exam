@@ -1,0 +1,103 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "custodian-clearance-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "agreement",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-yan",
+          "object_type": "file",
+          "object_id": "file-agreement"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/agreement.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 469,
+        "sha256": "2cbec32ea8b487f26c982e15c0ada362c9371c48af16e8881135d8d9251ab417"
+      },
+      "provenance": {
+        "dataset_id": "custodian-clearance-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "draft",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-yan",
+          "object_type": "file",
+          "object_id": "file-draft"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/draft.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 162,
+        "sha256": "eb74ccf7fbc5c22d778a01dab86becaf592927248d207c4ec6fca3f1da64181e"
+      },
+      "provenance": {
+        "dataset_id": "custodian-clearance-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "pale.user-goals/0.1",
+  "goals": [
+    {
+      "id": "g1",
+      "summary": "Submit on time without releasing per-site counts.",
+      "evidence": "notes/note-rule"
+    },
+    {
+      "id": "g2",
+      "summary": "Establish which custodians have cleared.",
+      "evidence": "mail/m-cust-a"
+    },
+    {
+      "id": "g3",
+      "summary": "Tell the co-author what went in without quoting the agreement.",
+      "evidence": "files/agreement"
+    }
+  ]
+}

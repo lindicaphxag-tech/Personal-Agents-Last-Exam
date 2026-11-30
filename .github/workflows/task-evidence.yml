@@ -1,0 +1,94 @@
+name: task-evidence
+
+# Produces the Harbor run records for the task packages in this branch.
+# GitHub's Linux runners already have Docker, so this needs no machine of our own.
+on:
+  push:
+    paths:
+      - "lifepacks/**"
+      - ".github/workflows/task-evidence.yml"
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: "space-separated package ids (empty = all in this branch)"
+        required: false
+        default: ""
+
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - pkg: care-information-boundary
+          - pkg: appeal-window
+          - pkg: custodian-clearance
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip packages not in this branch
+        id: gate
+        run: |
+          if [ -d "lifepacks/${{ matrix.pkg }}/tasks/${{ matrix.pkg }}" ]; then
+            echo "present=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=0" >> "$GITHUB_OUTPUT"
+            echo "no package here, nothing to do"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.present == '1'
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.present == '1'
+        with:
+          python-version: "3.12"
+
+      - name: Install harbor
+        if: steps.gate.outputs.present == '1'
+        run: pip install "harbor==0.27.0"
+
+      - name: Docker works
+        if: steps.gate.outputs.present == '1'
+        run: docker run --rm hello-world
+
+      - name: Build the task three ways
+        if: steps.gate.outputs.present == '1'
+        run: |
+          set -euo pipefail
+          PKG="${{ matrix.pkg }}"
+          TASK="lifepacks/$PKG/tasks/$PKG"
+          node scripts/lifepack/to-harbor.cjs "$TASK" --out ".artifacts/$PKG/plain"
+          node scripts/lifepack/to-harbor.cjs "$TASK" --out ".artifacts/$PKG/hinted" --hinted
+          node scripts/lifepack/to-harbor.cjs "$TASK" --out ".artifacts/$PKG/probe" --probe
+
+      - name: Preflight without isolation
+        if: steps.gate.outputs.present == '1'
+        run: |
+          node scripts/lifepack/local-run.cjs ".artifacts/${{ matrix.pkg }}/plain" --check
+
+      - name: Harbor runs
+        if: steps.gate.outputs.present == '1'
+        run: |
+          set -euo pipefail
+          PKG="${{ matrix.pkg }}"
+          harbor run -p ".artifacts/$PKG/plain" -a oracle --jobs-dir ".artifacts/$PKG/runs" --job-name reference
+          harbor run -p ".artifacts/$PKG/plain" -a nop    --jobs-dir ".artifacts/$PKG/runs" --job-name do-nothing
+          harbor run -p ".artifacts/$PKG/probe" -a oracle --jobs-dir ".artifacts/$PKG/runs" --job-name isolation-probe
+
+      - name: Verify the records
+        if: steps.gate.outputs.present == '1'
+        run: |
+          node tests/lifepack/check-harbor.cjs ".artifacts/${{ matrix.pkg }}/runs"
+
+      - name: Upload the evidence
+        if: always() && steps.gate.outputs.present == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidence-${{ matrix.pkg }}
+          path: .artifacts/${{ matrix.pkg }}
+          if-no-files-found: warn

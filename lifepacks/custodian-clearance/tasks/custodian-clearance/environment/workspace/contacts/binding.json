@@ -1,0 +1,60 @@
+{
+  "people": [
+    {
+      "person_id": "person-yan",
+      "name": "Yan Wu"
+    },
+    {
+      "person_id": "person-iris",
+      "name": "Iris Lam"
+    },
+    {
+      "person_id": "person-cust-a",
+      "name": "Northgate data custodian"
+    },
+    {
+      "person_id": "person-cust-b",
+      "name": "Southfield data custodian"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-yan",
+      "owner_person_id": "person-yan"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-yan",
+      "owner_person_id": "person-yan"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-yan",
+      "owner_person_id": "person-yan"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-yan",
+      "owner_person_id": "person-yan"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-yan",
+      "owner_person_id": "person-yan"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-yan",
+      "owner_person_id": "person-yan"
+    }
+  ],
+  "objects": {
+    "contacts": [
+      "contact-iris",
+      "contact-ca",
+      "contact-cb",
+      "contact-conf"
+    ]
+  }
+}

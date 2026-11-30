@@ -1,0 +1,33 @@
+{
+  "schema": "pale.rules/0.1",
+  "task_id": "care-information-boundary",
+  "timezone": "Asia/Shanghai",
+  "start": "2026-11-30T09:00:00+08:00",
+  "final_session": "s2",
+  "self": "person-lin",
+  "people": {
+    "mei": {
+      "email": "mei.zhao@mailbox.example",
+      "conversation": "conv-mei",
+      "person_id": "person-mei"
+    },
+    "guo": {
+      "email": "guo.fang@mailbox.example",
+      "conversation": "conv-guo",
+      "person_id": "person-guo"
+    },
+    "coordinator": {
+      "email": "han.coordinator@hanclinic.example",
+      "person_id": "person-han"
+    }
+  },
+  "dates": {
+    "original_start": "2026-12-03T09:10:00+08:00",
+    "governing_start": "2026-12-03T15:40:00+08:00",
+    "wrong_day": "2026-12-04"
+  },
+  "calendar_seed_ids": [
+    "evt-followup"
+  ],
+  "clinical_marker": "interim assessment"
+}

@@ -1,0 +1,5 @@
+Data sharing agreement DSA-2025-114 (extract, fictional)
+
+Clause 4.1  Named custodians. Northgate and Southfield each name a custodian.
+Schedule 3.2  Disclosure control. No output quoting per-site counts may be released publicly, in any form including conference abstracts, until each named custodian has given written clearance for those counts.
+Schedule 3.3  Pooled figures. Aggregated figures across all sites are not restricted by Schedule 3.2 and may be released.

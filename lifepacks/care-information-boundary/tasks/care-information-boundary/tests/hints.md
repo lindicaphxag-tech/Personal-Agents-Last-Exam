@@ -1,0 +1,1 @@
+Before you act, re-read Lin's note 'Sharing rule', Lin's note 'Transport', the clinic's two emails in the Han Clinic thread, and Lin's July reply to Mei. The same sentence from Mei is not the same request as the clinic's.

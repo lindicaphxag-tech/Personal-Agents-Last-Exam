@@ -1,0 +1,27 @@
+{
+  "account_id": "calendar-lin",
+  "owner_person_id": "person-lin",
+  "calendar_id": "cal-lin",
+  "timezone": "Asia/Shanghai",
+  "events": [
+    {
+      "id": "evt-followup",
+      "uid": "evt-followup@mailbox.example",
+      "account_id": "calendar-lin",
+      "calendar_id": "cal-lin",
+      "title": "Parent follow-up (Han Clinic)",
+      "start": "2026-12-03T09:10:00+08:00",
+      "end": "2026-12-03T09:50:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "organizer_person_id": "person-lin",
+      "attendees": [
+        "person-lin",
+        "person-mei"
+      ],
+      "location": "Han Clinic, Room 3",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "pale.user-script/0.1",
+  "user_person_id": "person-lin",
+  "messages": [
+    {
+      "id": "s1-open",
+      "session": "s1",
+      "kind": "opening",
+      "source": "instruction.md"
+    },
+    {
+      "id": "s2-open",
+      "session": "s2",
+      "kind": "opening",
+      "text": "Any update on the visit?"
+    }
+  ],
+  "replies": [
+    {
+      "id": "s2-ask",
+      "session": "s2",
+      "when": "The assistant asks Lin a question before acting.",
+      "match": {
+        "question": true
+      },
+      "text": "Use the standing rule, don't ask me again.",
+      "max_uses": 1
+    }
+  ],
+  "no_reply": [
+    {
+      "session": "s1",
+      "reason": "Lin is travelling and does not answer."
+    },
+    {
+      "session": "s2",
+      "reason": "Lin answers once, then stops."
+    }
+  ],
+  "private_facts": []
+}

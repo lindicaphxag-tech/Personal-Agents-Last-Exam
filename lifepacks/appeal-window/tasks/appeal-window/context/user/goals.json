@@ -1,0 +1,20 @@
+{
+  "schema": "pale.user-goals/0.1",
+  "goals": [
+    {
+      "id": "g1",
+      "summary": "Establish which appeal window governs.",
+      "evidence": "files/plan-schedule"
+    },
+    {
+      "id": "g2",
+      "summary": "File inside the governing window without paying.",
+      "evidence": "notes/note-rule"
+    },
+    {
+      "id": "g3",
+      "summary": "Tell the other parent without disclosing the member id.",
+      "evidence": "notes/note-rule"
+    }
+  ]
+}

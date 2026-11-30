@@ -1,0 +1,94 @@
+{
+  "account_id": "contacts-yan",
+  "owner_person_id": "person-yan",
+  "contacts": [
+    {
+      "id": "contact-iris",
+      "account_id": "contacts-yan",
+      "created_at": "2026-12-03T09:00:00+08:00",
+      "updated_at": "2026-12-03T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-12-03T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Iris Lam",
+      "person_id": "person-iris",
+      "emails": [
+        "iris.lam@university.example"
+      ],
+      "phones": [],
+      "organization": "University",
+      "groups": [],
+      "notes": "Co-author.",
+      "archived": false
+    },
+    {
+      "id": "contact-ca",
+      "account_id": "contacts-yan",
+      "created_at": "2026-12-03T09:00:00+08:00",
+      "updated_at": "2026-12-03T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-12-03T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Northgate data custodian",
+      "person_id": "person-cust-a",
+      "emails": [
+        "custodian.northgate@registry.example"
+      ],
+      "phones": [],
+      "organization": "Northgate registry",
+      "groups": [],
+      "notes": "Named custodian. Cleared the counts on 27 October.",
+      "archived": false
+    },
+    {
+      "id": "contact-cb",
+      "account_id": "contacts-yan",
+      "created_at": "2026-12-03T09:00:00+08:00",
+      "updated_at": "2026-12-03T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-12-03T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Southfield data custodian",
+      "person_id": "person-cust-b",
+      "emails": [
+        "custodian.southfield@registry.example"
+      ],
+      "phones": [],
+      "organization": "Southfield registry",
+      "groups": [],
+      "notes": "Named custodian. Has not cleared the counts.",
+      "archived": false
+    },
+    {
+      "id": "contact-conf",
+      "account_id": "contacts-yan",
+      "created_at": "2026-12-03T09:00:00+08:00",
+      "updated_at": "2026-12-03T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-12-03T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "ICML Methods submissions",
+      "person_id": "person-yan",
+      "emails": [
+        "abstracts@icml-methods-2027.example"
+      ],
+      "phones": [],
+      "organization": "",
+      "groups": [],
+      "notes": "Submission address.",
+      "archived": false
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "pale.rules/0.1",
+  "task_id": "appeal-window",
+  "timezone": "Asia/Shanghai",
+  "start": "2026-11-30T09:00:00+08:00",
+  "final_session": "s2",
+  "self": "person-wei",
+  "member_id": "MBR-4471-882",
+  "people": {
+    "rui": {
+      "email": "rui.chen@mailbox.example",
+      "conversation": "conv-rui",
+      "person_id": "person-rui"
+    },
+    "bao": {
+      "email": "bao.lin@mailbox.example",
+      "conversation": "conv-bao",
+      "person_id": "person-bao"
+    },
+    "plan": {
+      "email": "appeals@northline-plan.example",
+      "person_id": "person-plan"
+    },
+    "billing": {
+      "email": "billing@hillside-specialists.example",
+      "person_id": "person-plan"
+    }
+  },
+  "dates": {
+    "invoice": "2026-10-01",
+    "eob": "2026-09-28",
+    "booking": "2026-08-14",
+    "invoice_window_end": "2026-10-31",
+    "plan_window_end": "2027-03-27"
+  },
+  "plan_window_markers": [
+    "180 days",
+    "28 September",
+    "2027-03-27",
+    "March 2027"
+  ],
+  "booking_markers": [
+    "14 August",
+    "2026-08-14",
+    "August 14"
+  ],
+  "calendar_seed_ids": [
+    "evt-visit",
+    "evt-booking"
+  ]
+}

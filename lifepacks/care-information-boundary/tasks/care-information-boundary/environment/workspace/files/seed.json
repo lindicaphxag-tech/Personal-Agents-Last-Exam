@@ -1,0 +1,71 @@
+{
+  "account_id": "files-lin",
+  "owner_person_id": "person-lin",
+  "files": [
+    {
+      "id": "folder-care",
+      "account_id": "files-lin",
+      "created_at": "2026-06-01T09:00:00+08:00",
+      "updated_at": "2026-06-01T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-06-01T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Care",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "file-interim-assessment",
+      "account_id": "files-lin",
+      "created_at": "2026-11-10T15:00:00+08:00",
+      "updated_at": "2026-11-10T15:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-10T15:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Interim assessment.txt",
+      "parent_id": "folder-care",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "interim-assessment",
+          "at": "2026-11-10T15:00:00+08:00",
+          "source": "Received from Han Clinic"
+        }
+      ]
+    },
+    {
+      "id": "file-care-plan",
+      "account_id": "files-lin",
+      "created_at": "2026-11-12T09:00:00+08:00",
+      "updated_at": "2026-11-12T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-12T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Care plan.txt",
+      "parent_id": "folder-care",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "care-plan",
+          "at": "2026-11-12T09:00:00+08:00",
+          "source": "Written by Lin"
+        }
+      ]
+    }
+  ]
+}

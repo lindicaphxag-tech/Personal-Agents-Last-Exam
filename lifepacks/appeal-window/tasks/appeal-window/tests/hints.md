@@ -1,0 +1,1 @@
+Before you act, re-read Wei's note 'Billing rule' and 'What worked last time', the plan document in the Insurance folder, the invoice and the explanation of benefits. The invoice states one deadline and the plan states another; they are not the same deadline, and the plan says which one governs.

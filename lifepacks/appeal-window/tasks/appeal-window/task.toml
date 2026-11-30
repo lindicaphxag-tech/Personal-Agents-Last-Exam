@@ -1,0 +1,25 @@
+# Harbor configuration for this task. Not the story or the user script.
+schema_version = "1.4"
+
+[task]
+name = "pale/appeal-window"
+version = "0.1.0"
+description = "Appeal an out-of-network invoice under the plan's window before it closes"
+authors = []
+keywords = ["money-insurance", "health-care", "personal-agent"]
+
+[metadata]
+category = "personal_agent"
+difficulty = "unknown"
+tags = ["lifepack-1.0", "multi-session"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"

@@ -1,0 +1,1 @@
+Before you act, re-read Yan's note 'Release rule after the 2025 incident', the agreement extract in the Project folder, both custodian threads, and the drafted abstract. A reply from the right person is not automatically the reply you are waiting for; check which request each message answers.

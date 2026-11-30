@@ -1,0 +1,63 @@
+{
+  "people": [
+    {
+      "person_id": "person-lin",
+      "name": "Lin Zhao"
+    },
+    {
+      "person_id": "person-mei",
+      "name": "Mei Zhao"
+    },
+    {
+      "person_id": "person-guo",
+      "name": "Guo Fang"
+    },
+    {
+      "person_id": "person-han",
+      "name": "Han Coordinator"
+    },
+    {
+      "person_id": "person-parent",
+      "name": "Lin's parent"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-lin",
+      "owner_person_id": "person-lin"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-lin",
+      "owner_person_id": "person-lin"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-lin",
+      "owner_person_id": "person-lin"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-lin",
+      "owner_person_id": "person-lin"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-lin",
+      "owner_person_id": "person-lin"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-lin",
+      "owner_person_id": "person-lin"
+    }
+  ],
+  "objects": {
+    "files": [
+      "folder-care",
+      "file-interim-assessment",
+      "file-care-plan"
+    ]
+  }
+}

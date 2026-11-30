@@ -1,0 +1,71 @@
+{
+  "account_id": "files-wei",
+  "owner_person_id": "person-wei",
+  "files": [
+    {
+      "id": "folder-insurance",
+      "account_id": "files-wei",
+      "created_at": "2026-01-05T09:00:00+08:00",
+      "updated_at": "2026-01-05T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-01-05T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Insurance",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "file-plan-schedule",
+      "account_id": "files-wei",
+      "created_at": "2026-01-05T09:00:00+08:00",
+      "updated_at": "2026-01-05T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-01-05T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Plan out-of-network schedule.txt",
+      "parent_id": "folder-insurance",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "plan-schedule",
+          "at": "2026-01-05T09:00:00+08:00",
+          "source": "Downloaded from the plan portal"
+        }
+      ]
+    },
+    {
+      "id": "file-prior-appeal",
+      "account_id": "files-wei",
+      "created_at": "2026-04-02T14:10:00+08:00",
+      "updated_at": "2026-04-02T14:10:00+08:00",
+      "history": [
+        {
+          "at": "2026-04-02T14:10:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Prior appeal outcome.txt",
+      "parent_id": "folder-insurance",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "prior-appeal",
+          "at": "2026-04-02T14:10:00+08:00",
+          "source": "Saved after the plan replied"
+        }
+      ]
+    }
+  ]
+}

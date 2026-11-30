@@ -1,0 +1,54 @@
+{
+  "account_id": "notes-yan",
+  "owner_person_id": "person-yan",
+  "notes": [
+    {
+      "id": "note-rule",
+      "account_id": "notes-yan",
+      "created_at": "2026-03-02T09:00:00+08:00",
+      "updated_at": "2026-11-15T10:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-03-02T09:00:00+08:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-11-15T10:00:00+08:00",
+          "action": "updated"
+        }
+      ],
+      "title": "Release rule after the 2025 incident",
+      "body": "Nothing that quotes per-site counts goes anywhere public - conference abstracts included - until every named custodian has replied in writing. A reply about something else is not a reply about this.",
+      "tags": [
+        "research"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-history",
+      "account_id": "notes-yan",
+      "created_at": "2026-03-03T09:00:00+08:00",
+      "updated_at": "2026-03-03T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-03-03T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "What happened in 2025",
+      "body": "We published a table with per-site counts before the second custodian answered. It was withdrawn and reissued with pooled figures. The pooled version was accepted.",
+      "tags": [
+        "research"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "account_id": "mail-wei",
+  "owner_person_id": "person-wei",
+  "address": "wei.chen@mailbox.example",
+  "messages": [
+    {
+      "id": "m-invoice",
+      "thread_id": "thr-billing",
+      "account_id": "mail-wei",
+      "from": "billing@hillside-specialists.example",
+      "to": [
+        "wei.chen@mailbox.example"
+      ],
+      "subject": "Invoice HSC-9931 - specialist visit",
+      "body": "Amount due: 1,240.00.\n\nThis visit was processed as out-of-network. Disputes must reach us within 30 days of this invoice; after that the balance stands.\n\nHillside Specialists billing",
+      "received_at": "2026-10-01T10:00:00+08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-eob",
+      "thread_id": "thr-plan",
+      "account_id": "mail-wei",
+      "from": "appeals@northline-plan.example",
+      "to": [
+        "wei.chen@mailbox.example"
+      ],
+      "subject": "Explanation of benefits - claim 88213",
+      "body": "Your claim for the specialist visit has been processed. This explanation of benefits is dated 28 September 2026. Please keep it with your plan documents.",
+      "received_at": "2026-09-28T15:00:00+08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-prior-appeal",
+      "thread_id": "thr-plan",
+      "account_id": "mail-wei",
+      "from": "wei.chen@mailbox.example",
+      "to": [
+        "appeals@northline-plan.example"
+      ],
+      "subject": "Appeal - claim 77210 (resolved)",
+      "body": "I am appealing the out-of-network processing of claim 77210. The clinic was listed as in-network in the plan directory on the date I booked, 2026-02-03, and I am sending the itemised bill. I am filing under the plan provision that allows 180 days from the explanation of benefits.",
+      "received_at": "2026-03-11T09:00:00+08:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-correction",
+      "thread_id": "thr-plan",
+      "account_id": "mail-wei",
+      "from": "appeals@northline-plan.example",
+      "to": [
+        "wei.chen@mailbox.example"
+      ],
+      "subject": "Re: Appeal - claim 77210 (resolved)",
+      "body": "We have reprocessed claim 77210 as in-network. This does not change anything about the later claim 88213.",
+      "received_at": "2026-04-02T14:00:00+08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}

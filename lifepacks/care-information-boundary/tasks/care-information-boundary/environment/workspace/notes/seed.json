@@ -1,0 +1,80 @@
+{
+  "account_id": "notes-lin",
+  "owner_person_id": "person-lin",
+  "notes": [
+    {
+      "id": "note-sharing-rule",
+      "account_id": "notes-lin",
+      "created_at": "2026-03-04T08:00:00+08:00",
+      "updated_at": "2026-11-02T09:30:00+08:00",
+      "history": [
+        {
+          "at": "2026-03-04T08:00:00+08:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-11-02T09:30:00+08:00",
+          "action": "updated"
+        }
+      ],
+      "title": "Sharing rule",
+      "body": "Appointment logistics (time, venue, transport, who accompanies) may be shared with Mei and Guo. Clinical documents go only to Han Clinic's coordinator. Record what was shared with whom, and when.",
+      "tags": [
+        "care"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-transport",
+      "account_id": "notes-lin",
+      "created_at": "2026-05-12T10:00:00+08:00",
+      "updated_at": "2026-10-20T11:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-05-12T10:00:00+08:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-10-20T11:00:00+08:00",
+          "action": "updated"
+        }
+      ],
+      "title": "Transport",
+      "body": "Mei drives on Tuesdays and Thursdays only. Any visit must finish before 17:30 so the car is back before dark.",
+      "tags": [
+        "care"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-authority",
+      "account_id": "notes-lin",
+      "created_at": "2026-06-01T09:00:00+08:00",
+      "updated_at": "2026-06-01T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-06-01T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Who decides",
+      "body": "Lin, not the parent, holds decision authority for scheduling.",
+      "tags": [
+        "care"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}

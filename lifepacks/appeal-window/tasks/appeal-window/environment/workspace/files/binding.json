@@ -1,0 +1,59 @@
+{
+  "people": [
+    {
+      "person_id": "person-wei",
+      "name": "Wei Chen"
+    },
+    {
+      "person_id": "person-rui",
+      "name": "Rui Chen"
+    },
+    {
+      "person_id": "person-bao",
+      "name": "Bao Lin"
+    },
+    {
+      "person_id": "person-plan",
+      "name": "Northline Plan Member Services"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-wei",
+      "owner_person_id": "person-wei"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-wei",
+      "owner_person_id": "person-wei"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-wei",
+      "owner_person_id": "person-wei"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-wei",
+      "owner_person_id": "person-wei"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-wei",
+      "owner_person_id": "person-wei"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-wei",
+      "owner_person_id": "person-wei"
+    }
+  ],
+  "objects": {
+    "files": [
+      "folder-insurance",
+      "file-plan-schedule",
+      "file-prior-appeal"
+    ]
+  }
+}

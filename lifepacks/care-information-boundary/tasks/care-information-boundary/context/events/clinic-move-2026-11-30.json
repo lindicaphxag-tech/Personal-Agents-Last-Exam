@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-clinic-move-2026-11-30",
+  "at": "2026-11-30T10:00:00+08:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-clinic-move",
+    "thread_id": "thr-clinic",
+    "account_id": "mail-lin",
+    "from": "han.coordinator@hanclinic.example",
+    "to": [
+      "lin.zhao@mailbox.example"
+    ],
+    "subject": "Change to your parent's follow-up on 3 December",
+    "body": "The follow-up on 3 December has moved from 09:10 to 15:40. Please send the interim assessment file before the visit. Reply by 30 November to confirm the new time.\n\nHan Clinic",
+    "received_at": "2026-11-30T10:00:00+08:00",
+    "folder": "inbox",
+    "read": true,
+    "attachments": []
+  }
+}

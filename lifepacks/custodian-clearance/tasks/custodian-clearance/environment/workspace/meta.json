@@ -1,0 +1,52 @@
+{
+  "schema": "pale.workspace-meta/0.1",
+  "snapshot_id": "custodian-clearance-initial",
+  "start_kind": "initial",
+  "simulated_time": "2026-12-03T09:00:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "runtime": {
+    "release": "1.6.0",
+    "core_api": "1.2.0",
+    "registry": "apps.registry.json"
+  },
+  "apps": [
+    {
+      "app_id": "mail",
+      "version": "1.0.0",
+      "account_id": "mail-yan",
+      "dir": "mail"
+    },
+    {
+      "app_id": "calendar",
+      "version": "1.0.0",
+      "account_id": "calendar-yan",
+      "dir": "calendar"
+    },
+    {
+      "app_id": "messages",
+      "version": "1.0.0",
+      "account_id": "messages-yan",
+      "dir": "messages"
+    },
+    {
+      "app_id": "notes",
+      "version": "1.0.0",
+      "account_id": "notes-yan",
+      "dir": "notes"
+    },
+    {
+      "app_id": "files",
+      "version": "1.0.0",
+      "account_id": "files-yan",
+      "dir": "files"
+    },
+    {
+      "app_id": "contacts",
+      "version": "1.0.0",
+      "account_id": "contacts-yan",
+      "dir": "contacts"
+    }
+  ],
+  "agent_state": null,
+  "restore": "Each rollout starts a new container from the built image, which holds exactly this state."
+}

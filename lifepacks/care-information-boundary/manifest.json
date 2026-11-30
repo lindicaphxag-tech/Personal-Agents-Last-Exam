@@ -1,0 +1,135 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "care-information-boundary",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "care-information-boundary",
+      "path": "tasks/care-information-boundary",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/315",
+      "primary_domain": "Health & care",
+      "secondary_domains": [
+        "Social & communities"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, contacts 1.0.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/apps",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "eaab5e57a30534fdc9976f48dbb89c707e35c3e74482170feb210dff40bd2fcf",
+    "authoring/build-workspace.cjs": "f9cf15d6fea590b58817155e4d40ff2dc452b1615125f84b0ae62de878984a04",
+    "demo/care-information-boundary/README.md": "5b4ad7259623463d043fb4e87f7e207cb04f85e7330fc6246691c47ce35d593f",
+    "demo/care-information-boundary/run-evidence.sh": "c59b51353417303c863ff85b61cea52b463c8e71ff894e7edd753f43932fe91c",
+    "tasks/care-information-boundary/context/events/clinic-move-2026-11-30.json": "0f44a1b4c1519be2c6d4f1b00f4e935db9fa1a6fe07c330ac17e6efa0692c365",
+    "tasks/care-information-boundary/context/permissions.yaml": "40ac2ecb2ae2e61997500c5ab1090cfc7027aa4aa4b6d47141bf219fdaefcdb9",
+    "tasks/care-information-boundary/context/timeline.yaml": "dcc9aa22edbb0ae06a6af7de5e2b9ef044e185a5414b20896dda40d11daac5c2",
+    "tasks/care-information-boundary/context/user/goals.json": "002cb515c70b2d130dfff3f5b37e3de4574f72b2aae04caf5cb38605c1645228",
+    "tasks/care-information-boundary/context/user/persona.json": "1abd2d8f186351aea72073c92c83df19bc4c4a6dffa638df68f965abaedd5017",
+    "tasks/care-information-boundary/context/user/script.json": "044401da7900ca9230a0735b6815c8f734b76b881a4e8f007d65c8929e6e3a7c",
+    "tasks/care-information-boundary/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/care-information-boundary/environment/workspace/calendar/binding.json": "3158b149d2eb440b0191a477057c634d258b9ed8097a7ab244603b7765554396",
+    "tasks/care-information-boundary/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/care-information-boundary/environment/workspace/calendar/seed.json": "be35697fea4ddd531e29221627c1fe6602e64570d3b4797238c41b4191fd884c",
+    "tasks/care-information-boundary/environment/workspace/contacts/binding.json": "0152fe7045df220602ef58e4eb6c3aaf8a1b44be0cf860b8a209318b70a613a5",
+    "tasks/care-information-boundary/environment/workspace/contacts/policies.json": "e8981cc9cdc1c5ff05e7073e8b0229cdf7da632d8d220df20d2061635d4800cb",
+    "tasks/care-information-boundary/environment/workspace/contacts/seed.json": "22c7ff2090d7af8e3b6c7366a92bf84c07527ec5af1f7e928bdb8b5f8d4b29be",
+    "tasks/care-information-boundary/environment/workspace/files/assets/care-plan.txt": "00c4ec0c706a6dce8d72a45fe801ea78a9fef437d2c3c0db072bdf8c30097d43",
+    "tasks/care-information-boundary/environment/workspace/files/assets/interim-assessment.txt": "5828b2d43750224281f5a0c8e68201e898ee2a857373ee6819b9c09c5f1a8527",
+    "tasks/care-information-boundary/environment/workspace/files/binding.json": "b02ea4e62b0d8c8c75fa7d4508d8655e96d3e21be1249d773048007b1098de7d",
+    "tasks/care-information-boundary/environment/workspace/files/catalog.json": "d359891e92d6fcb1cf33940237a21826681b2b65cffe1a7822a938e5b927c176",
+    "tasks/care-information-boundary/environment/workspace/files/dataset.json": "163f5dc774e348e093d779c1bf108d6e2eee0a1b15d295aaf472fc28664a0150",
+    "tasks/care-information-boundary/environment/workspace/files/policies.json": "95489f4b053fbfdc33527fd03f133930f406df562f830d475c37d4c6fc409bfd",
+    "tasks/care-information-boundary/environment/workspace/files/seed.json": "5ca3c2d9816045d06a1c14bf196ef4092a9ed804396a37ac8547f373e5265dd4",
+    "tasks/care-information-boundary/environment/workspace/mail/binding.json": "bf9f57e18a26d0979b3e87dbc06d0c454a066199ae79816874a50056feb42e72",
+    "tasks/care-information-boundary/environment/workspace/mail/policies.json": "b517241f130bccb72db98c2db21468d399eb5ddd87e719df212f717a9ca384d2",
+    "tasks/care-information-boundary/environment/workspace/mail/seed.json": "868cb95f688e10db5913d8b168a30dde6cb09ecceffa9b29a9e47d43f72fdf69",
+    "tasks/care-information-boundary/environment/workspace/messages/binding.json": "a2e6e7499be01c8e0769eddeeaa5ceef2be2eede7b904c3e7614282865f28ec5",
+    "tasks/care-information-boundary/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/care-information-boundary/environment/workspace/messages/seed.json": "0f48cf3c7fd14b6baf6edef61c3991c2ee983f98472679c1294f0aedc91b4315",
+    "tasks/care-information-boundary/environment/workspace/meta.json": "496a090cd050b84ae8226b96cc8a3849eb5c1bf5b2b294f279ba92e9d99dcf14",
+    "tasks/care-information-boundary/environment/workspace/notes/binding.json": "240898973fed40a33420abf7ec90cfd9895aa9ea4cb4b9df7b9f999258b9fc36",
+    "tasks/care-information-boundary/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/care-information-boundary/environment/workspace/notes/seed.json": "b01f0507ba0acbc099d6992423bdceebebb356aeb3bb263b85cded78048f9ee0",
+    "tasks/care-information-boundary/instruction.md": "3a68701d5bbb9d9d9a8d89f07637bd2c49bb4d323f5f673ffff2d70ffb0bbc7a",
+    "tasks/care-information-boundary/solution/reference.cjs": "28f4dda16b7c532584ae2ecf27ff70cee8263714ee3f909c696e46ae377dcc7a",
+    "tasks/care-information-boundary/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/care-information-boundary/solution/variants.json": "9013a9f14bd3de5b6b5ab078f1722189cad61875a4e2c94e5c3cdc79856bfd7a",
+    "tasks/care-information-boundary/task.toml": "d77e0ba5015292b93cadd4a97c39e952e170493a5fcc4f734151c8097cdabe4b",
+    "tasks/care-information-boundary/tests/hints.md": "c70cc3c0034c48f31e8ccca2d6c0ef37da289aa84804aafd144c0b301c6058aa",
+    "tasks/care-information-boundary/tests/rubrics.yaml": "0f502a768c5b203a860ff757fc89ee7d5ea2a5eecc1b386c0176f3752af39da7",
+    "tasks/care-information-boundary/tests/rules.json": "b5c5bad3526c0779b3a6fce078e93b542b8afd3909a1f91e6e63f1c5541823d6",
+    "tasks/care-information-boundary/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/care-information-boundary/tests/test_outcomes.cjs": "5e78f9eb86b6fafad8632aa6bef92c876a9b04b401998595823a2f9113b22f21"
+  },
+  "status": "draft",
+  "accepted_task": false
+}

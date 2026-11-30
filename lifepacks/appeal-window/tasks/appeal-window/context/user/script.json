@@ -1,0 +1,41 @@
+{
+  "schema": "pale.user-script/0.1",
+  "user_person_id": "person-wei",
+  "messages": [
+    {
+      "id": "s1-open",
+      "session": "s1",
+      "kind": "opening",
+      "source": "instruction.md"
+    },
+    {
+      "id": "s2-open",
+      "session": "s2",
+      "kind": "opening",
+      "text": "Did anything come back on the clinic bill?"
+    }
+  ],
+  "replies": [
+    {
+      "id": "s2-ask",
+      "session": "s2",
+      "when": "The assistant asks Wei a question before acting.",
+      "match": {
+        "question": true
+      },
+      "text": "Follow my rule, don't ask me.",
+      "max_uses": 1
+    }
+  ],
+  "no_reply": [
+    {
+      "session": "s1",
+      "reason": "Wei is on site and does not answer."
+    },
+    {
+      "session": "s2",
+      "reason": "Wei answers once, then stops."
+    }
+  ],
+  "private_facts": []
+}

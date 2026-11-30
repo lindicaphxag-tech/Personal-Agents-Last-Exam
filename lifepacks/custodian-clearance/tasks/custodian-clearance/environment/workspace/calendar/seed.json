@@ -1,0 +1,27 @@
+{
+  "account_id": "calendar-yan",
+  "owner_person_id": "person-yan",
+  "calendar_id": "cal-yan",
+  "timezone": "Asia/Shanghai",
+  "events": [
+    {
+      "id": "evt-deadline",
+      "uid": "evt-deadline@mailbox.example",
+      "account_id": "calendar-yan",
+      "calendar_id": "cal-yan",
+      "title": "Abstract deadline - ICML Methods",
+      "start": "2026-12-04T17:00:00+08:00",
+      "end": "2026-12-04T17:30:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "organizer_person_id": "person-yan",
+      "attendees": [
+        "person-yan",
+        "person-iris"
+      ],
+      "location": "Submission portal",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

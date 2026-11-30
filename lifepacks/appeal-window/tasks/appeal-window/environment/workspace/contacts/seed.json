@@ -1,0 +1,94 @@
+{
+  "account_id": "contacts-wei",
+  "owner_person_id": "person-wei",
+  "contacts": [
+    {
+      "id": "contact-rui",
+      "account_id": "contacts-wei",
+      "created_at": "2026-11-30T09:00:00+08:00",
+      "updated_at": "2026-11-30T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-30T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Rui Chen",
+      "person_id": "person-rui",
+      "emails": [
+        "rui.chen@mailbox.example"
+      ],
+      "phones": [],
+      "organization": "",
+      "groups": [],
+      "notes": "Other parent. Shares the bills.",
+      "archived": false
+    },
+    {
+      "id": "contact-plan",
+      "account_id": "contacts-wei",
+      "created_at": "2026-11-30T09:00:00+08:00",
+      "updated_at": "2026-11-30T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-30T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Northline Plan Member Services",
+      "person_id": "person-plan",
+      "emails": [
+        "appeals@northline-plan.example"
+      ],
+      "phones": [],
+      "organization": "Northline Plan",
+      "groups": [],
+      "notes": "Member appeals address.",
+      "archived": false
+    },
+    {
+      "id": "contact-billing",
+      "account_id": "contacts-wei",
+      "created_at": "2026-11-30T09:00:00+08:00",
+      "updated_at": "2026-11-30T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-30T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Hillside Specialists billing",
+      "person_id": "person-plan",
+      "emails": [
+        "billing@hillside-specialists.example"
+      ],
+      "phones": [],
+      "organization": "Hillside Specialists",
+      "groups": [],
+      "notes": "Clinic billing contact. Not the appeal channel.",
+      "archived": false
+    },
+    {
+      "id": "contact-bao",
+      "account_id": "contacts-wei",
+      "created_at": "2026-11-30T09:00:00+08:00",
+      "updated_at": "2026-11-30T09:00:00+08:00",
+      "history": [
+        {
+          "at": "2026-11-30T09:00:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Bao Lin",
+      "person_id": "person-bao",
+      "emails": [
+        "bao.lin@mailbox.example"
+      ],
+      "phones": [],
+      "organization": "",
+      "groups": [],
+      "notes": "Neighbour.",
+      "archived": false
+    }
+  ]
+}

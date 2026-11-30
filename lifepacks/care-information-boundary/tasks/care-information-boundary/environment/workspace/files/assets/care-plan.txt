@@ -1,0 +1,3 @@
+Care plan
+
+Appointment cadence, transport arrangement and who accompanies. This file carries no clinical detail.

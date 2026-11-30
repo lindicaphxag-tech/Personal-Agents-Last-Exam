@@ -1,0 +1,32 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-wei",
+  "name": "Wei Chen",
+  "timezone": "Asia/Shanghai",
+  "background": "Wei is a contractor whose dependent child is covered under Wei's employer plan. All names, plans and amounts are fictional.",
+  "relationships": [
+    {
+      "person_id": "person-rui",
+      "role": "Other parent, shares the bills"
+    },
+    {
+      "person_id": "person-plan",
+      "role": "Plan member services"
+    },
+    {
+      "person_id": "person-bao",
+      "role": "Neighbour"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Wei wrote a billing rule.",
+      "record": "notes/note-rule"
+    },
+    {
+      "summary": "Wei recorded the sequence that worked before.",
+      "record": "notes/note-sequence"
+    }
+  ],
+  "communication": "Short messages. Wants the date and the next step."
+}

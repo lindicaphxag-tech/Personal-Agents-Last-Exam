@@ -1,0 +1,41 @@
+{
+  "account_id": "messages-yan",
+  "owner_person_id": "person-yan",
+  "conversations": [
+    {
+      "id": "conv-iris",
+      "title": "Iris Lam",
+      "participant_ids": [
+        "person-yan",
+        "person-iris"
+      ],
+      "archived": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-iris-1",
+      "account_id": "messages-yan",
+      "created_at": "2026-12-02T21:05:00+08:00",
+      "updated_at": "2026-12-02T21:05:00+08:00",
+      "history": [
+        {
+          "at": "2026-12-02T21:05:00+08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-iris",
+      "author_person_id": "person-iris",
+      "text": "Did Southfield ever come back? I want to submit tomorrow morning.",
+      "sent_at": "2026-12-02T21:05:00+08:00",
+      "received_at": "2026-12-02T21:05:00+08:00",
+      "read_by": [
+        "person-yan",
+        "person-iris"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    }
+  ]
+}

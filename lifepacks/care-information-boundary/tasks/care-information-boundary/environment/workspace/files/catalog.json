@@ -1,0 +1,103 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "care-information-boundary-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "interim-assessment",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-lin",
+          "object_type": "file",
+          "object_id": "file-interim-assessment"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/interim-assessment.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 177,
+        "sha256": "5828b2d43750224281f5a0c8e68201e898ee2a857373ee6819b9c09c5f1a8527"
+      },
+      "provenance": {
+        "dataset_id": "care-information-boundary-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "care-plan",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-lin",
+          "object_type": "file",
+          "object_id": "file-care-plan"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/care-plan.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 113,
+        "sha256": "00c4ec0c706a6dce8d72a45fe801ea78a9fef437d2c3c0db072bdf8c30097d43"
+      },
+      "provenance": {
+        "dataset_id": "care-information-boundary-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

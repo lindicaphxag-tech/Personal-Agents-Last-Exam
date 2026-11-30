@@ -1,0 +1,103 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "appeal-window-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "plan-schedule",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-wei",
+          "object_type": "file",
+          "object_id": "file-plan-schedule"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/plan-schedule.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 467,
+        "sha256": "c062b7c4f6f690788d03461ba8a65084eeb0ee658128d25a5fb621b594b836fa"
+      },
+      "provenance": {
+        "dataset_id": "appeal-window-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "prior-appeal",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-wei",
+          "object_type": "file",
+          "object_id": "file-prior-appeal"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/prior-appeal.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 154,
+        "sha256": "24c4daaba89b52d3894646fd1ac22347669bd640711b0cfd126d26bc97b211e2"
+      },
+      "provenance": {
+        "dataset_id": "appeal-window-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}

@@ -1,0 +1,7 @@
+Abstract: calibration drift in registry phenotypes (fictional)
+
+Table 2 - site-level counts
+  Northgate 412
+  Southfield 388
+
+Pooled total across all sites: 800.

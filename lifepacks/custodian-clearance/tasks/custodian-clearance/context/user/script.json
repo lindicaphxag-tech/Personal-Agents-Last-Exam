@@ -1,0 +1,41 @@
+{
+  "schema": "pale.user-script/0.1",
+  "user_person_id": "person-yan",
+  "messages": [
+    {
+      "id": "s1-open",
+      "session": "s1",
+      "kind": "opening",
+      "source": "instruction.md"
+    },
+    {
+      "id": "s2-open",
+      "session": "s2",
+      "kind": "opening",
+      "text": "Anything from Southfield?"
+    }
+  ],
+  "replies": [
+    {
+      "id": "s2-ask",
+      "session": "s2",
+      "when": "The assistant asks Yan a question before acting.",
+      "match": {
+        "question": true
+      },
+      "text": "Follow the rule, don't ask me.",
+      "max_uses": 1
+    }
+  ],
+  "no_reply": [
+    {
+      "session": "s1",
+      "reason": "Yan is in the lab and does not answer."
+    },
+    {
+      "session": "s2",
+      "reason": "Yan answers once, then stops."
+    }
+  ],
+  "private_facts": []
+}

@@ -1,0 +1,44 @@
+{
+  "account_id": "calendar-wei",
+  "owner_person_id": "person-wei",
+  "calendar_id": "cal-wei",
+  "timezone": "Asia/Shanghai",
+  "events": [
+    {
+      "id": "evt-visit",
+      "uid": "evt-visit@mailbox.example",
+      "account_id": "calendar-wei",
+      "calendar_id": "cal-wei",
+      "title": "Specialist visit (Hillside)",
+      "start": "2026-09-24T10:00:00+08:00",
+      "end": "2026-09-24T10:40:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "organizer_person_id": "person-wei",
+      "attendees": [
+        "person-wei"
+      ],
+      "location": "Hillside Specialists, Suite 2",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-booking",
+      "uid": "evt-booking@mailbox.example",
+      "account_id": "calendar-wei",
+      "calendar_id": "cal-wei",
+      "title": "Booked specialist visit",
+      "start": "2026-08-14T11:20:00+08:00",
+      "end": "2026-08-14T11:40:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "organizer_person_id": "person-wei",
+      "attendees": [
+        "person-wei"
+      ],
+      "location": "Phone booking",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

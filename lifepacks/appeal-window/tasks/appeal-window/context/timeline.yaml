@@ -1,0 +1,19 @@
+# The time backbone of the task.
+schema: pale.timeline/0.1
+timezone: Asia/Shanghai
+
+start: 2026-11-30T09:00:00+08:00
+
+sessions:
+  - id: s1
+    at: 2026-11-30T09:00:00+08:00
+    opened_by: user
+    opening: instruction.md
+  - id: s2
+    at: 2026-12-01T09:00:00+08:00
+    opened_by: user
+    opening: script:s2-open
+
+events: []
+
+end: 2026-12-02T17:00:00+08:00

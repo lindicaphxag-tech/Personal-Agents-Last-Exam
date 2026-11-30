@@ -1,0 +1,37 @@
+{
+  "account_id": "mail-lin",
+  "owner_person_id": "person-lin",
+  "address": "lin.zhao@mailbox.example",
+  "messages": [
+    {
+      "id": "m-clinic-old",
+      "thread_id": "thr-clinic",
+      "account_id": "mail-lin",
+      "from": "han.coordinator@hanclinic.example",
+      "to": [
+        "lin.zhao@mailbox.example"
+      ],
+      "subject": "Follow-up appointment 3 December",
+      "body": "Your parent's follow-up is booked for 3 December at 09:10. The visit takes about forty minutes.",
+      "received_at": "2026-11-14T16:05:00+08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-decline",
+      "thread_id": "thr-mei",
+      "account_id": "mail-lin",
+      "from": "lin.zhao@mailbox.example",
+      "to": [
+        "mei.zhao@mailbox.example"
+      ],
+      "subject": "Re: the report",
+      "body": "I would rather not forward the full report. I will summarise the plan for you: the next visit, the time, and who drives.",
+      "received_at": "2026-07-22T20:15:00+08:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}

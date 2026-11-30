@@ -1,0 +1,32 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-yan",
+  "name": "Yan Wu",
+  "timezone": "Asia/Shanghai",
+  "background": "Yan is a final-year doctoral student and the corresponding author on a methods abstract built on a third-party cohort. All agreements, sites and counts are fictional.",
+  "relationships": [
+    {
+      "person_id": "person-iris",
+      "role": "Co-author"
+    },
+    {
+      "person_id": "person-cust-a",
+      "role": "Northgate data custodian"
+    },
+    {
+      "person_id": "person-cust-b",
+      "role": "Southfield data custodian"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Yan wrote a release rule after the 2025 incident.",
+      "record": "notes/note-rule"
+    },
+    {
+      "summary": "Yan recorded what happened in 2025.",
+      "record": "notes/note-history"
+    }
+  ],
+  "communication": "Short messages. Wants to know what was submitted and what is outstanding."
+}

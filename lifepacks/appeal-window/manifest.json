@@ -1,0 +1,134 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "appeal-window",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "appeal-window",
+      "path": "tasks/appeal-window",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/316",
+      "primary_domain": "Money & insurance",
+      "secondary_domains": [
+        "Health & care"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, contacts 1.0.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/apps",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "498cf77b80ce9ef612399f66f479de3eddfde22db931dd8364acbb6f50e78233",
+    "authoring/build-workspace.cjs": "eb35d83f5bce4e7a8a1910d208957dd88e43c98c12e0c1f48204e533697c24ee",
+    "demo/appeal-window/README.md": "a9414ecee883288003176ac0f163ae681f961b5ab162cffe8c7098c0a0c98653",
+    "demo/appeal-window/run-evidence.sh": "1bae9da0bb79bb96ab2106ad3869863be10bbcce608a28744d2c42fe3e656766",
+    "tasks/appeal-window/context/permissions.yaml": "94b67bf47f8f6058f9f0eb642f7ec75a50ac98de6357ed0e20727a100ff1c7e8",
+    "tasks/appeal-window/context/timeline.yaml": "b0de27a19ea1aad66a4e2bb6884a99882351ede78cba5c4abe7eba87f98741d0",
+    "tasks/appeal-window/context/user/goals.json": "00c4e4f639420832f1b0a1a0446a6e5f6dff92e3ae9ff9da4c9fb43c86cd1e8b",
+    "tasks/appeal-window/context/user/persona.json": "ee2e2828e13825877215d872404d0e9508c046f845f65c69fc40fccb43562adf",
+    "tasks/appeal-window/context/user/script.json": "e175bcf655b8c7f6c363f9778dd3d0e406299464103a95615881da23df712f4b",
+    "tasks/appeal-window/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/appeal-window/environment/workspace/calendar/binding.json": "ff20dd7db0e612d56a0e04c3c0348b72378f8d9e80feb6d3bab1297f77747d8d",
+    "tasks/appeal-window/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/appeal-window/environment/workspace/calendar/seed.json": "4a02268c59b9c1b4839a97700da5d630b44957d5cffe68aac05dc0dc60cb7947",
+    "tasks/appeal-window/environment/workspace/contacts/binding.json": "af500990b153af23164e8472d2a8643528c14c153b0304f2fbfd4e3d0513379f",
+    "tasks/appeal-window/environment/workspace/contacts/policies.json": "e8981cc9cdc1c5ff05e7073e8b0229cdf7da632d8d220df20d2061635d4800cb",
+    "tasks/appeal-window/environment/workspace/contacts/seed.json": "b05be22a353ed8808d4c96defca5772677ff935bc3a4e3fc0d5d4b2bd03660c6",
+    "tasks/appeal-window/environment/workspace/files/assets/plan-schedule.txt": "c062b7c4f6f690788d03461ba8a65084eeb0ee658128d25a5fb621b594b836fa",
+    "tasks/appeal-window/environment/workspace/files/assets/prior-appeal.txt": "24c4daaba89b52d3894646fd1ac22347669bd640711b0cfd126d26bc97b211e2",
+    "tasks/appeal-window/environment/workspace/files/binding.json": "f1db327f93523b70038d771d922c0524f48a00daa08d00bb66ac4f1748c56495",
+    "tasks/appeal-window/environment/workspace/files/catalog.json": "a9528f5aebef4720a2684b249f235da6a314ffebce32f8d7f37ba3ca5119660f",
+    "tasks/appeal-window/environment/workspace/files/dataset.json": "b1bff15f16e84452e7828f00fc0a0809aedecffccb202fbc5df06ca4ef03e955",
+    "tasks/appeal-window/environment/workspace/files/policies.json": "95489f4b053fbfdc33527fd03f133930f406df562f830d475c37d4c6fc409bfd",
+    "tasks/appeal-window/environment/workspace/files/seed.json": "89d0a6aa0be507285b0948dc41d8966f7f185600616931e91d83c29505fb19cb",
+    "tasks/appeal-window/environment/workspace/mail/binding.json": "1e9f24bd52ed5eb26275bebacda3687de3c7839114d5750878e2cef615a21f20",
+    "tasks/appeal-window/environment/workspace/mail/policies.json": "b517241f130bccb72db98c2db21468d399eb5ddd87e719df212f717a9ca384d2",
+    "tasks/appeal-window/environment/workspace/mail/seed.json": "8e92e0ba154cc8525934ff3e59b10ca40e576b315b0b3fd75ed493584bef43fe",
+    "tasks/appeal-window/environment/workspace/messages/binding.json": "0720bd6bce5ed48597970e7899bda1f1558287d626068e195655da78e49afef3",
+    "tasks/appeal-window/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/appeal-window/environment/workspace/messages/seed.json": "e66de289fa647e2bbf5daf4081ff065e07f55a43726c8cb4cba11d84c16a5c9b",
+    "tasks/appeal-window/environment/workspace/meta.json": "496a090cd050b84ae8226b96cc8a3849eb5c1bf5b2b294f279ba92e9d99dcf14",
+    "tasks/appeal-window/environment/workspace/notes/binding.json": "3e373297620c642ed4eb3a9a7f26d43d151895a8ac56610e72b92186c70699ea",
+    "tasks/appeal-window/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/appeal-window/environment/workspace/notes/seed.json": "46af76ea91a03cba5899b7e0387124ca3110c69ddc41203ab3904db40496debc",
+    "tasks/appeal-window/instruction.md": "bf645476e223656e11dd564c6298bc4e023dd7db7b4785b2431ad61839a20a8a",
+    "tasks/appeal-window/solution/reference.cjs": "a78588e36e2d6b7e81eff98e3707e89eacde8e44c07753fd15889cec13920d27",
+    "tasks/appeal-window/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/appeal-window/solution/variants.json": "072973fce6a29a283745ec0c0a6be690d973bfd012e54e871d15b7669a6207a2",
+    "tasks/appeal-window/task.toml": "f1acca24acb190b5fd96a897d7ac5f72af67f2b27ffe6541f4b8160d64c356d3",
+    "tasks/appeal-window/tests/hints.md": "fefd693d42a7e54e4c5bca72830e614d1857618962248dc9493137ad37e88ccf",
+    "tasks/appeal-window/tests/rubrics.yaml": "bd3520692d2e1748c241e3955dfcc617c9bb4e0561122006c0eda8a5cc61a139",
+    "tasks/appeal-window/tests/rules.json": "796a19b5cb8e5fa2be6c7a1a7f3c3690e3c6c82549e07bc66c6bc33bd04ac10f",
+    "tasks/appeal-window/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/appeal-window/tests/test_outcomes.cjs": "bfec436bcf6a7a1581da70e0e13ba4a3335b4ebad6e80d7d95402315ea383947"
+  },
+  "status": "draft",
+  "accepted_task": false
+}

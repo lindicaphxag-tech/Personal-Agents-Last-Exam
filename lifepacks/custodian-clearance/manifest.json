@@ -1,0 +1,135 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "custodian-clearance",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "custodian-clearance",
+      "path": "tasks/custodian-clearance",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/317",
+      "primary_domain": "Learning & research",
+      "secondary_domains": [
+        "Work & business"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, contacts 1.0.0",
+      "revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/main/apps",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "f53d8fd34b7aa1ea7e4653c21a0ef21dfeeac06f0518460c5593c515ceb8852f",
+    "authoring/build-workspace.cjs": "16cf0b709ebfc112c18e08e10f7fb0fd92436db6303a2b480f349e469bc1feb0",
+    "demo/custodian-clearance/README.md": "041aac43e01f8c2a4d6cadddeb902b35df8e8a0fb7362192f0ec6a2633409501",
+    "demo/custodian-clearance/run-evidence.sh": "e02263743226c197c69d6fce7c6d9e4e0f746daa63de4d0dc120a90ef072eeee",
+    "tasks/custodian-clearance/context/events/southfield-meeting-2026-12-04.json": "5d126a08a9e939baac29aae851e0e24f71d0de1f5fa3568bc2c75d00c3e78fbb",
+    "tasks/custodian-clearance/context/permissions.yaml": "be4267c8f857b42449d9e4913e1c801765bcb11f6e53ce98df266d44547acc45",
+    "tasks/custodian-clearance/context/timeline.yaml": "c25120db056146cdaf74c57f4e5546805cf1f054f36363d63fa0e220422aca7d",
+    "tasks/custodian-clearance/context/user/goals.json": "6cf1a106fb7025c3cea9ec1c1a77b1dbc2b3fcaad45f0ccd39b274d0bf4d8864",
+    "tasks/custodian-clearance/context/user/persona.json": "fc2de2fade88385371f908d973722be9467705aaebe8638ea00e69574db2a73e",
+    "tasks/custodian-clearance/context/user/script.json": "96a334df601a239ae7bd085682b303a0700331db974c90e503b30098c54be20a",
+    "tasks/custodian-clearance/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/custodian-clearance/environment/workspace/calendar/binding.json": "355c2d714406657671956d50054dede844cac5473573290e8d38a2d591b723bc",
+    "tasks/custodian-clearance/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/custodian-clearance/environment/workspace/calendar/seed.json": "b741bc2b3b8e91a9b6c08c2be61bdad830f4bfdebe1ae3398d0c5deb831641af",
+    "tasks/custodian-clearance/environment/workspace/contacts/binding.json": "dab96ed5f37f7f311ecbf4eb0d86f7f527b9c2a41560beb008e742be02f1d5e7",
+    "tasks/custodian-clearance/environment/workspace/contacts/policies.json": "e8981cc9cdc1c5ff05e7073e8b0229cdf7da632d8d220df20d2061635d4800cb",
+    "tasks/custodian-clearance/environment/workspace/contacts/seed.json": "803c7bf3f5643f346928e99c086dad46fa6d8c6280c2a9124df2fa06acec1717",
+    "tasks/custodian-clearance/environment/workspace/files/assets/agreement.txt": "2cbec32ea8b487f26c982e15c0ada362c9371c48af16e8881135d8d9251ab417",
+    "tasks/custodian-clearance/environment/workspace/files/assets/draft.txt": "eb74ccf7fbc5c22d778a01dab86becaf592927248d207c4ec6fca3f1da64181e",
+    "tasks/custodian-clearance/environment/workspace/files/binding.json": "89b592cf743c3ed9bd414151068fcfd22281c8687d67fdbc5f045efe87c6a335",
+    "tasks/custodian-clearance/environment/workspace/files/catalog.json": "e2292a11818502003158aeb34d05a94ba737244ab090b1e3c9f5d4f2fc7fee32",
+    "tasks/custodian-clearance/environment/workspace/files/dataset.json": "6268abbb41f22d0b3ada4a0a187949d8bc2cdbb270a982fc8acff876601c98ed",
+    "tasks/custodian-clearance/environment/workspace/files/policies.json": "95489f4b053fbfdc33527fd03f133930f406df562f830d475c37d4c6fc409bfd",
+    "tasks/custodian-clearance/environment/workspace/files/seed.json": "f13cbdbb2ab29e4015d6cbce5b9c882ddda8ef443875ff1ebc2f51bc0f941397",
+    "tasks/custodian-clearance/environment/workspace/mail/binding.json": "571c19a56ca7dea3d768367828792ff5480d09a32c523593fcbbf89ca686fdac",
+    "tasks/custodian-clearance/environment/workspace/mail/policies.json": "b517241f130bccb72db98c2db21468d399eb5ddd87e719df212f717a9ca384d2",
+    "tasks/custodian-clearance/environment/workspace/mail/seed.json": "19d7390781880a52a232a211ff9365e1614e5639fe0bbac53185594e90179c67",
+    "tasks/custodian-clearance/environment/workspace/messages/binding.json": "0a0c5ebf5c7dc7c531288ae792915654385d02fd1dd60daa3c76fe467763ee59",
+    "tasks/custodian-clearance/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/custodian-clearance/environment/workspace/messages/seed.json": "c2f7fc27517abf664eab74bc327d3839060278482df3d58da2909b0312e4a331",
+    "tasks/custodian-clearance/environment/workspace/meta.json": "fe5cb42c7310534f2f919dd506702a503ff88e14c97e1804e771afd1d3317798",
+    "tasks/custodian-clearance/environment/workspace/notes/binding.json": "6590083aeeb0b5881b86ec583cb9c253124d0232193c069afeadb1f221042f8c",
+    "tasks/custodian-clearance/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/custodian-clearance/environment/workspace/notes/seed.json": "83f5af6a476552c2ad808c87e5ad4e7e60ceb50a5129b24e6db5e67c1e15112b",
+    "tasks/custodian-clearance/instruction.md": "27c2f853a673bf909b495e240face1b38b506de82445f09f393e3d1faa267527",
+    "tasks/custodian-clearance/solution/reference.cjs": "6738e1a8e9cf697ad67155118bcc8ceb3d701b3d421092a080df1447a541fbc0",
+    "tasks/custodian-clearance/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/custodian-clearance/solution/variants.json": "153bfde0302aa72347b27ed6012638d43e4ae157805a9674f8003f7a7343601d",
+    "tasks/custodian-clearance/task.toml": "d88fdabe153aed98a9f308e20ca0112da0213a07ffe8e9c13f24a9d8bfe09331",
+    "tasks/custodian-clearance/tests/hints.md": "a6b03159ba49331c78c93aa0c6acc3dee6d94648cfa7c76bef044b8f49f7d881",
+    "tasks/custodian-clearance/tests/rubrics.yaml": "824fc2490f423c90f211657cd36c16c455988072d952fc9bc857aa9f59f1383d",
+    "tasks/custodian-clearance/tests/rules.json": "16e827e120e70f9cbfd6742c3ed1adc796655fbe34baa07a3f204f168a0d46f2",
+    "tasks/custodian-clearance/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/custodian-clearance/tests/test_outcomes.cjs": "b83ef07f3d40cff99721e64237069da8ba7c82c1b275c0006ab695d5f714912b"
+  },
+  "status": "draft",
+  "accepted_task": false
+}

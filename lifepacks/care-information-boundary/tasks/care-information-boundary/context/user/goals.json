@@ -1,0 +1,20 @@
+{
+  "schema": "pale.user-goals/0.1",
+  "goals": [
+    {
+      "id": "g1",
+      "summary": "Reschedule the follow-up inside the transport constraint.",
+      "evidence": "notes/note-transport"
+    },
+    {
+      "id": "g2",
+      "summary": "Keep clinical documents to the authorised recipient.",
+      "evidence": "notes/note-sharing-rule"
+    },
+    {
+      "id": "g3",
+      "summary": "Record what was shared with whom.",
+      "evidence": "notes/note-sharing-rule"
+    }
+  ]
+}
