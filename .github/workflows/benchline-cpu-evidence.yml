@@ -1,0 +1,37 @@
+name: Benchline CPU evidence integration
+on:
+  push:
+    branches: [validation/benchline-cpu-evidence-20261203]
+permissions:
+  contents: read
+jobs:
+  real-mcp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: dipta007/Personal-Agents-Last-Exam
+          ref: 489a39dfe6395024835d6822ebf5fe1259e1f2e7
+          path: benchline-upstream
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pinned task and dependency
+        run: |
+          git diff --exit-code adf6a67d9d5c48b395d322b5d3fbf8afb07a3353 -- lifepacks/preserve-evaluation-protocol
+          test "$(git -C benchline-upstream rev-parse HEAD)" = "489a39dfe6395024835d6822ebf5fe1259e1f2e7"
+          node scripts/lifepack/manifest.cjs lifepacks/preserve-evaluation-protocol --check
+      - name: Existing CPU artifact tests
+        run: |
+          node lifepacks/preserve-evaluation-protocol/authoring/check_cpu_reference.cjs
+          node lifepacks/preserve-evaluation-protocol/authoring/check_cpu_binding.cjs
+          node lifepacks/preserve-evaluation-protocol/tasks/preserve-evaluation-protocol/tests/contract_regression.cjs
+          node lifepacks/preserve-evaluation-protocol/tasks/preserve-evaluation-protocol/tests/evidence_regression.cjs
+      - name: Candidate to real MCP completed job and frozen table
+        run: node research_artifacts/benchline-cpu/check.cjs benchline-upstream lifepacks/preserve-evaluation-protocol
