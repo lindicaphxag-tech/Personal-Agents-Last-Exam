@@ -1,0 +1,5 @@
+# Robustness audit (2026-12-03)
+
+The first experiment used an LCG modulo small integers; low-bit correlations can restrict graph diversity. This independent follow-up uses a mixed 32-bit generator, varying node count, time origin, window count, ride count and explicit all/no/mixed waiting regimes. It includes zero-time/zero-distance walks, zero-time rides, parallel/overlapping windows and edges leaving the terminal target. The solver now ignores outgoing target edges, and witness validation rejects noninteger times, malformed actions and distance overflow. The new verifyAnswer API verifies the entire lower-bound certificate and accepts only an attained lower bound (optimality) or a saturated budget bound (infeasibility). A valid but weak all-zero potential does not certify a nonzero-cost answer.
+
+Reproduce with node test_proof_robust.cjs. The exact function bodies were executed in a JavaScript environment, not the Node wrapper. The original test remains as historical evidence. Neither test uses production Hopline nor external timetable data. No official upstream acceptance or priority claim is made.

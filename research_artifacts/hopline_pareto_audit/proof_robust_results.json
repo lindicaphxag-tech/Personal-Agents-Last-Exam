@@ -1,0 +1,20 @@
+{
+  "seed": 20261204,
+  "graphs": 1200,
+  "queries": 90980,
+  "feasible": 31283,
+  "unreachable_or_over_budget": 59697,
+  "comparisons": 32853,
+  "settled": 6427,
+  "answer_checks": 4757,
+  "regimes": {
+    "all": 400,
+    "none": 400,
+    "mixed": 400
+  },
+  "zero_walks": 362,
+  "zero_rides": 1039,
+  "goal_outgoing": 4724,
+  "tampered_rejected": 8,
+  "terminal_controls": 18
+}
