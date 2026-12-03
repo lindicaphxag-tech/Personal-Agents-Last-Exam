@@ -1,0 +1,48 @@
+{
+  "assertions": 10011,
+  "totals": {
+    "updates": 1000,
+    "states": 74460,
+    "edges": 9532,
+    "local_comparisons": 7889,
+    "full_comparisons": 20590,
+    "changed_profile_intervals": 1401,
+    "affected_edges": 2441,
+    "incident_edges": 2408,
+    "rejected_bad_profile": 1,
+    "verified_queries": 8000,
+    "zero_duration_cases": 4
+  },
+  "stress": [
+    {
+      "nodes": 1000,
+      "horizon": 1000000,
+      "edges": 999,
+      "local_comparisons": 1,
+      "full_comparisons": 999,
+      "changed_intervals": 1,
+      "incident_edges": 0,
+      "patch_edges": 1
+    },
+    {
+      "nodes": 10000,
+      "horizon": 1000000,
+      "edges": 9999,
+      "local_comparisons": 1,
+      "full_comparisons": 9999,
+      "changed_intervals": 1,
+      "incident_edges": 0,
+      "patch_edges": 1
+    },
+    {
+      "nodes": 50000,
+      "horizon": 1000000,
+      "edges": 49999,
+      "local_comparisons": 1,
+      "full_comparisons": 49999,
+      "changed_intervals": 1,
+      "incident_edges": 0,
+      "patch_edges": 1
+    }
+  ]
+}
