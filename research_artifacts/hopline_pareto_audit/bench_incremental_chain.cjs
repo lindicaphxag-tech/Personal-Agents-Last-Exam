@@ -5,8 +5,8 @@ function ms(){return Number(process.hrtime.bigint())/1e6}
 function same(a,b){return JSON.stringify(a)===JSON.stringify(b)}
 const rows=[];
 for(const n of [1000,10000]){
-  const end=1000000,cap=4,nodes=Array.from({length:n},(_,i)=>'c'+i),target=nodes[n-1];
-  const graph={nodes,target,start:0,end,budget:n+2,maxRides:0,firstBy:0,waitable:[],walks:nodes.slice(0,-1).map((u,i)=>({id:'chain-'+i,u,v:nodes[i+1],duration:1,distance:1,windows:[[0,end+1]]})),rides:[]};
+  const end=1000000,budget=n+2,cap=budget+1,nodes=Array.from({length:n},(_,i)=>'c'+i),target=nodes[n-1];
+  const graph={nodes,target,start:0,end,budget,maxRides:0,firstBy:0,waitable:[],walks:nodes.slice(0,-1).map((u,i)=>({id:'chain-'+i,u,v:nodes[i+1],duration:1,distance:1,windows:[[0,end+1]]})),rides:[]};
   const profiles=nodes.map((v,i)=>{const steps=n-1-i;if(!steps)return [[ [0,end,0] ]];const last=end-steps;return [[ [0,last,steps],[last+1,end,cap] ]]});
   let t=ms();const dynamic=create(graph,profiles);const initMs=ms()-t;
   const edge={id:'shortcut',u:nodes[n-2],v:target,duration:1,distance:0,windows:[[0,end+1]]};
