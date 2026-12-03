@@ -43,5 +43,7 @@ jobs:
         run: node research_artifacts/hopline_pareto_audit/test_delta_certificate.cjs
       - name: Benchmark incremental repair against full interval re-solving
         run: node research_artifacts/hopline_pareto_audit/bench_incremental_interval_repair.cjs
+      - name: Benchmark cascading chain updates
+        run: node research_artifacts/hopline_pareto_audit/bench_incremental_chain.cjs
       - name: Run baseline proof-routing tests
         run: node research_artifacts/hopline_pareto_audit/test_proof_routing.cjs
