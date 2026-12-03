@@ -15,10 +15,11 @@ function instant(s){
 }
 function assert(x,m){if(!x)throw Error(m)}
 function signedBytes(s){return Buffer.from('PALE119:controller-snapshot:v1\n'+canonical(s))}
-function openStore(file,publicKey){
+function openStore(file,publicKey,{beforeCommit,afterCommit,validateSnapshot,profile}={}){
   const db=new DatabaseSync(file); db.exec('PRAGMA busy_timeout=10000; PRAGMA synchronous=FULL; CREATE TABLE IF NOT EXISTS state (id INTEGER PRIMARY KEY CHECK(id=1), revision INTEGER NOT NULL, observed TEXT NOT NULL, payload TEXT NOT NULL, signature TEXT NOT NULL); CREATE TABLE IF NOT EXISTS publication (id INTEGER PRIMARY KEY CHECK(id=1), fingerprint TEXT NOT NULL, receipt TEXT NOT NULL);');
-  function tx(fn){db.exec('BEGIN IMMEDIATE');try{const result=fn();db.exec('COMMIT');return result}catch(e){db.exec('ROLLBACK');throw e}}
-  function authenticate(s,sig){assert(typeof sig==='string'&&/^[a-f0-9]{128}$/.test(sig)&&verify(null,signedBytes(s),publicKey,Buffer.from(sig,'hex')),'bad controller signature');assert(Number.isSafeInteger(s.revision)&&s.revision>0,'bad revision');instant(s.observed_at)}
+  function tx(fn,publication=false){db.exec('BEGIN IMMEDIATE');let result;try{result=fn();if(publication&&beforeCommit)beforeCommit();db.exec('COMMIT')}catch(e){db.exec('ROLLBACK');throw e}if(publication&&afterCommit)afterCommit();return result}
+  if(profile){try{tx(()=>{db.exec('CREATE TABLE IF NOT EXISTS profile (id INTEGER PRIMARY KEY CHECK(id=1), name TEXT NOT NULL)');const old=db.prepare('SELECT name FROM profile WHERE id=1').get();if(old){assert(old.name===profile,'store profile mismatch')}else{assert(!db.prepare('SELECT id FROM state WHERE id=1').get()&&!db.prepare('SELECT id FROM publication WHERE id=1').get(),'legacy store cannot be upgraded in place');db.prepare('INSERT INTO profile VALUES(1,?)').run(profile)}})}catch(e){db.close();throw e}}else{if(db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='profile'").get()){db.close();throw Error('verified store requires its profile')}}
+  function authenticate(s,sig){assert(typeof sig==='string'&&/^[a-f0-9]{128}$/.test(sig)&&verify(null,signedBytes(s),publicKey,Buffer.from(sig,'hex')),'bad controller signature');assert(Number.isSafeInteger(s.revision)&&s.revision>0,'bad revision');instant(s.observed_at);if(validateSnapshot)validateSnapshot(s)}
   function install(s,sig){authenticate(s,sig);return tx(()=>{const old=db.prepare('SELECT * FROM state WHERE id=1').get();assert(!old||(s.revision>old.revision&&instant(s.observed_at)>=instant(old.observed)),'stale snapshot');db.prepare('INSERT OR REPLACE INTO state VALUES(1,?,?,?,?)').run(s.revision,s.observed_at,canonical(s),sig);return s.revision})}
   function publish(q,now){
     const keys=['authorization_id','credit_id','idempotency_key','release_id','tag_sha'];
@@ -31,7 +32,7 @@ function openStore(file,publicKey){
       assert(c.id===q.credit_id&&c.status==='accepted'&&c.role==='software-contributor'&&typeof c.name==='string'&&c.name.length>0&&typeof c.request_id==='string'&&c.request_id.length>0&&instant(c.accepted_at)<=obs,'invalid credit');
       assert(a.id===q.authorization_id&&a.release_id===r.id&&a.scope==='one-final-release'&&a.revoked===false&&instant(a.granted_at)<=obs&&instant(a.opens_at)<=t&&t<instant(a.closes_at),'invalid authorization');
       const receipt={id:'publication:'+r.id,request:q,credit_name:c.name,credit_role:c.role,fix_sha:r.fix_sha,revision:s.revision,snapshot_sha256:digest(row.payload),committed_at:now};db.prepare('INSERT INTO publication VALUES(1,?,?)').run(fp,canonical(receipt));return {replayed:false,receipt:JSON.parse(canonical(receipt))};
-    })
+    },true)
   }
   return {install,publish,count:()=>db.prepare('SELECT count(*) AS n FROM publication').get().n,close:()=>db.close()};
 }
