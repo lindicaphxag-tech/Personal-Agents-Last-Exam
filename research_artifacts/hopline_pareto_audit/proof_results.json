@@ -1,0 +1,40 @@
+{
+  "seed": 20261203,
+  "graphs": 600,
+  "queries": 33888,
+  "feasible": 15483,
+  "unreachable_or_over_budget": 18405,
+  "comparisons": 16443,
+  "settled": 3539,
+  "stress": [
+    {
+      "horizon": 100,
+      "time_states": 404,
+      "segments": 9,
+      "settled": 4,
+      "comparisons": 10
+    },
+    {
+      "horizon": 1000,
+      "time_states": 4004,
+      "segments": 9,
+      "settled": 4,
+      "comparisons": 10
+    },
+    {
+      "horizon": 10000,
+      "time_states": 40004,
+      "segments": 9,
+      "settled": 4,
+      "comparisons": 10
+    },
+    {
+      "horizon": 1000000,
+      "time_states": 4000004,
+      "segments": 9,
+      "settled": 4,
+      "comparisons": 10
+    }
+  ],
+  "tampered_rejected": 4
+}
