@@ -1,0 +1,48 @@
+{
+  "assertions": 5411,
+  "totals": {
+    "graphs": 180,
+    "updates": 540,
+    "states": 34218,
+    "edges": 4832,
+    "relaxed_intervals": 795,
+    "relaxed_ticks": 1811,
+    "queue_pops": 795,
+    "seed_intervals": 955,
+    "profile_patch_intervals": 368,
+    "verified_queries": 2700,
+    "full_comparisons": 10802
+  },
+  "stress": [
+    {
+      "nodes": 1000,
+      "horizon": 1000000,
+      "edges": 999,
+      "relaxed_intervals": 1,
+      "relaxed_ticks": 1000000,
+      "queue_pops": 1,
+      "profile_patches": 1,
+      "full_comparisons": 1000
+    },
+    {
+      "nodes": 10000,
+      "horizon": 1000000,
+      "edges": 9999,
+      "relaxed_intervals": 1,
+      "relaxed_ticks": 1000000,
+      "queue_pops": 1,
+      "profile_patches": 1,
+      "full_comparisons": 10000
+    },
+    {
+      "nodes": 50000,
+      "horizon": 1000000,
+      "edges": 49999,
+      "relaxed_intervals": 1,
+      "relaxed_ticks": 1000000,
+      "queue_pops": 1,
+      "profile_patches": 1,
+      "full_comparisons": 50000
+    }
+  ]
+}
