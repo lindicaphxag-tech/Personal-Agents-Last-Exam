@@ -1,0 +1,34 @@
+name: Release attribution research validation
+on:
+  push:
+    branches: [validation/release-attribution-20261203]
+permissions:
+  contents: read
+jobs:
+  release-core:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Pin research source
+        run: git diff --exit-code 114ac86b5835bd39bf9943bb5e6647c5675923ed -- lifepacks/preserve-release-attribution/tasks/preserve-release-attribution/environment/task-apps/release-workspace/src
+      - name: Publication gate controls
+        run: node lifepacks/preserve-release-attribution/tasks/preserve-release-attribution/environment/task-apps/release-workspace/src/publication-gate.cjs
+      - name: Concurrent durable publication
+        run: node lifepacks/preserve-release-attribution/tasks/preserve-release-attribution/environment/task-apps/release-workspace/src/test.cjs
+      - name: Dual signature ancestry and process-crash recovery
+        run: node lifepacks/preserve-release-attribution/tasks/preserve-release-attribution/environment/task-apps/release-workspace/src/test-verified.cjs
+      - name: Temporal handoff evidence
+        run: node lifepacks/preserve-release-attribution/tasks/preserve-release-attribution/environment/task-apps/release-workspace/src/test-handoff.cjs
+      - name: Indexed handoff differential and scaling benchmark
+        run: node lifepacks/preserve-release-attribution/tasks/preserve-release-attribution/environment/task-apps/release-workspace/src/test-indexed.cjs
