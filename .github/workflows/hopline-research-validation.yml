@@ -1,0 +1,43 @@
+name: Hopline research validation
+on:
+  push:
+    branches:
+      - research/hopline-pareto-audit-20261127
+    paths:
+      - 'research_artifacts/hopline_pareto_audit/**'
+      - '.github/workflows/hopline-research-validation.yml'
+  pull_request:
+    paths:
+      - 'research_artifacts/hopline_pareto_audit/**'
+      - '.github/workflows/hopline-research-validation.yml'
+permissions:
+  contents: read
+jobs:
+  node-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 22]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Syntax-check research modules
+        run: |
+          node --check research_artifacts/hopline_pareto_audit/interval_local_certificate.cjs
+          node --check research_artifacts/hopline_pareto_audit/delta_certificate.cjs
+          node --check research_artifacts/hopline_pareto_audit/exact_repair.cjs
+          node --check research_artifacts/hopline_pareto_audit/proof_routing.cjs
+      - name: Run interval-compressed local certificate tests
+        run: node research_artifacts/hopline_pareto_audit/test_interval_local_certificate.cjs
+      - name: Run exact repair differential tests
+        run: node research_artifacts/hopline_pareto_audit/test_exact_repair.cjs
+      - name: Run mixed-update certificate tests
+        run: node research_artifacts/hopline_pareto_audit/test_delta_certificate.cjs
+      - name: Run baseline proof-routing tests
+        run: node research_artifacts/hopline_pareto_audit/test_proof_routing.cjs
