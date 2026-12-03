@@ -13,6 +13,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -33,6 +34,7 @@ jobs:
         with:
           name: custodian-local-build
           path: .artifacts/lifepack/*/lifepack-build.json
+          include-hidden-files: true
           if-no-files-found: warn
   harbor-real-apps:
     runs-on: ubuntu-24.04
@@ -41,6 +43,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
