@@ -1,0 +1,30 @@
+'use strict';
+const {deltaVerifier}=require('./delta_certificate.cjs');
+function experiment(){
+  let n=0,seed=0x2af03193;const rnd=()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296},ri=x=>Math.floor(rnd()*x),clone=x=>JSON.parse(JSON.stringify(x)),assert=(x,m)=>{if(!x)throw Error(m);n++};
+  // Independent explicit time-state enumeration (forward Bellman-Ford from each query).
+  function oracle(g,source,t,k){const q=[[source,t,k,0,[]]],seen=new Map();let best=null;while(q.length){const [v,a,j,d,actions]=q.pop(),key=JSON.stringify([v,a,j]);if(d>g.budget||a>g.end||seen.has(key)&&seen.get(key)<=d)continue;seen.set(key,d);if(v===g.target){if(!best||d<best.distance)best={distance:d,arrival:a,actions};continue}if(g.waitable.includes(v)&&a<g.end)q.push([v,a+1,j,d,[...actions,["wait",v,a,a+1]]]);for(const e of g.walks)if(e.u===v&&e.windows.some(([l,h])=>l<=a&&a<h&&a+e.duration<=h))q.push([e.v,a+e.duration,j,d+e.distance,[...actions,["walk",e.id,a,a+e.duration]]]);for(const e of g.rides)if(e.u===v&&e.depart===a&&j<g.maxRides&&(j||a<=g.firstBy))q.push([e.v,e.arrive,j+1,d,[...actions,["ride",e.id,a,e.arrive]]])}return best}
+  function profile(g){return g.nodes.map(v=>Array.from({length:g.maxRides+1},(_,k)=>{const a=[];for(let t=g.start;t<=g.end;t++){const d=oracle(g,v,t,k)?.distance??g.budget+1,p=a.at(-1);if(p&&p[2]===d)p[1]=t;else a.push([t,t,d])}return a}))}
+  // Independent dense inequality verifier (does not use interval operations).
+  function dense(g,p){const at=(v,t,k)=>p[g.nodes.indexOf(v)][k].find(x=>x[0]<=t&&t<=x[1])[2];for(const v of g.nodes)if(v!==g.target)for(let t=g.start;t<=g.end;t++)for(let k=0;k<=g.maxRides;k++){const a=at(v,t,k);if(g.waitable.includes(v)&&t<g.end&&a>at(v,t+1,k))return false;for(const e of g.walks)if(e.u===v&&t+e.duration<=g.end&&e.windows.some(([l,h])=>l<=t&&t<h&&t+e.duration<=h)&&a>e.distance+at(e.v,t+e.duration,k))return false;for(const e of g.rides)if(e.u===v&&e.depart===t&&e.arrive<=g.end&&k<g.maxRides&&(k||t<=g.firstBy)&&a>at(e.v,e.arrive,k+1))return false}return true}
+  const counts={graphs:0,updates:0,valid:0,invalid:0,certified_optimal:0,certified_infeasible:0,unknown:0,reuse_queries:0,full_comparisons_on_valid:0,delta_comparisons_on_valid:0,by_type:{}};
+  for(let trial=0;trial<300;trial++){
+    const N=3+ri(3),H=4+ri(5),nodes=Array.from({length:N},(_,i)=>"n"+i),g={nodes,walks:[],rides:[],target:nodes.at(-1),start:ri(2),end:H,budget:ri(8),maxRides:ri(3),firstBy:ri(H+1),waitable:nodes.filter(()=>rnd()<.5)};
+    for(const u of nodes)for(const v of nodes){if(rnd()<.27){let a=ri(H+1),b=a+1+ri(H+1-a);g.walks.push({id:"w"+g.walks.length,u,v,duration:ri(4),distance:ri(5),windows:[[a,b]]})}if(rnd()<.16){let a=ri(H+1);g.rides.push({id:"r"+g.rides.length,u,v,depart:a,arrive:a+ri(H-a+1)})}}
+    const p=profile(g),D=deltaVerifier(g,p);assert(D.initial.ok&&dense(g,p),"base");counts.graphs++;
+    for(let mode=0;mode<7;mode++){
+      const x=clone(g),w=x.walks[ri(x.walks.length)],r=x.rides[ri(x.rides.length)];
+      if(mode===0&&w)w.windows=w.windows.map(([a,b])=>[Math.min(b-1,a+1),b]);
+      if(mode===1&&w)w.windows.push([0,H+1]);
+      if(mode===2&&w)w.distance=ri(5);
+      if(mode===3&&w)w.duration=ri(4);
+      if(mode===4&&r){r.depart=ri(H+1);r.arrive=r.depart+ri(H-r.depart+1)}
+      if(mode===5)x.waitable=nodes.filter(()=>rnd()<.5);
+      if(mode===6){x.walks=x.walks.filter(()=>rnd()>.3);x.rides.push({id:"new",u:nodes[ri(N)],v:nodes[ri(N)],depart:g.start,arrive:g.start+ri(H-g.start+1)})}
+      const a=D.audit(x),b=D.full(x),c=dense(x,p);assert(a.ok===b.ok&&b.ok===c,"delta/full/dense disagreement");counts.updates++;const tag=counts.by_type[mode]??={valid:0,invalid:0};if(a.ok){tag.valid++;counts.valid++;counts.full_comparisons_on_valid+=b.comparisons;counts.delta_comparisons_on_valid+=a.comparisons;for(let z=0;z<4;z++){const v=nodes[ri(N)],t=g.start+ri(H-g.start+1),k=ri(g.maxRides+1),old=oracle(g,v,t,k),want=oracle(x,v,t,k),out=D.reuse(x,v,t,k,old);counts.reuse_queries++;if(out.status==="optimal"){assert(want?.distance===out.bound,"wrong optimum");counts.certified_optimal++}else if(out.status==="infeasible"){assert(want===null,"false infeasibility");counts.certified_infeasible++}else{assert(out.status==="unknown","status");counts.unknown++}}}else{tag.invalid++;counts.invalid++;assert(a.violation.lhs>a.violation.rhs,"concrete counterexample")}}
+  }
+  const stress=[];for(const N of [100,1000,5000]){const nodes=Array.from({length:N},(_,i)=>"n"+i),g={nodes,walks:nodes.slice(0,-1).map((v,i)=>({id:"w"+i,u:v,v:nodes.at(-1),duration:1,distance:1,windows:[[0,1000001]]})),rides:[],target:nodes.at(-1),start:0,end:1000000,budget:2,maxRides:0,firstBy:0,waitable:[]};const p=nodes.map(v=>[v===g.target?[[0,g.end,0]]:[[0,g.end-1,1],[g.end,g.end,3]]]),D=deltaVerifier(g,p),x=clone(g);x.walks[0].windows=[[0,500000],[500001,1000001]];const a=D.audit(x),b=D.full(x);assert(a.ok&&b.ok,"restriction");const y=clone(g);y.walks[0].distance=0;const fail=D.audit(y);assert(!fail.ok,"relaxation invalid");stress.push({nodes:N,horizon:g.end,restriction_delta:a.comparisons,full:b.comparisons,relaxation_detected:!fail.ok,changed_walks:1})}
+  const g={nodes:["s","t"],walks:[{id:"a",u:"s",v:"t",duration:1,distance:2,windows:[[0,5]]}],rides:[],target:"t",start:0,end:5,budget:3,maxRides:0,firstBy:0,waitable:[]},p=profile(g),D=deltaVerifier(g,p);const x=clone(g);x.walks.push({id:"extra",u:"s",v:"t",duration:1,distance:3,windows:[[0,5]]});assert(D.audit(x).ok,"non-improving addition");assert(D.reuse(x,"s",0,0,oracle(g,"s",0,0)).status==="optimal","reuse add");x.walks.at(-1).distance=1;assert(!D.audit(x).ok,"improving addition");const y=clone(g);y.walks=[];assert(D.reuse(y,"s",0,0,oracle(g,"s",0,0)).status==="unknown","removed witness unknown");p[0][0][0][2]=0;g.walks[0].distance=0;assert(D.audit(clone(y)).ok,"baseline immutable");let rejected=false;try{D.audit({...y,budget:4})}catch{rejected=true}assert(rejected,"changed envelope");
+  return {assertions:n,...counts,stress}
+}
+console.log(JSON.stringify(experiment(),null,2));

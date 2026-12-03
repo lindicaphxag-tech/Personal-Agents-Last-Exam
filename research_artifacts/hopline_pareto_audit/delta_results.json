@@ -1,0 +1,69 @@
+{
+  "assertions": 10392,
+  "graphs": 300,
+  "updates": 2100,
+  "valid": 1960,
+  "invalid": 140,
+  "certified_optimal": 2533,
+  "certified_infeasible": 5266,
+  "unknown": 41,
+  "reuse_queries": 7840,
+  "full_comparisons_on_valid": 17982,
+  "delta_comparisons_on_valid": 1315,
+  "by_type": {
+    "0": {
+      "valid": 300,
+      "invalid": 0
+    },
+    "1": {
+      "valid": 268,
+      "invalid": 32
+    },
+    "2": {
+      "valid": 288,
+      "invalid": 12
+    },
+    "3": {
+      "valid": 289,
+      "invalid": 11
+    },
+    "4": {
+      "valid": 280,
+      "invalid": 20
+    },
+    "5": {
+      "valid": 275,
+      "invalid": 25
+    },
+    "6": {
+      "valid": 260,
+      "invalid": 40
+    }
+  },
+  "stress": [
+    {
+      "nodes": 100,
+      "horizon": 1000000,
+      "restriction_delta": 0,
+      "full": 100,
+      "relaxation_detected": true,
+      "changed_walks": 1
+    },
+    {
+      "nodes": 1000,
+      "horizon": 1000000,
+      "restriction_delta": 0,
+      "full": 1000,
+      "relaxation_detected": true,
+      "changed_walks": 1
+    },
+    {
+      "nodes": 5000,
+      "horizon": 1000000,
+      "restriction_delta": 0,
+      "full": 5000,
+      "relaxation_detected": true,
+      "changed_walks": 1
+    }
+  ]
+}
