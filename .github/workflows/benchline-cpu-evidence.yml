@@ -26,7 +26,7 @@ jobs:
         run: |
           git diff --exit-code adf6a67d9d5c48b395d322b5d3fbf8afb07a3353 -- lifepacks/preserve-evaluation-protocol
           test "$(git -C benchline-upstream rev-parse HEAD)" = "489a39dfe6395024835d6822ebf5fe1259e1f2e7"
-          node scripts/lifepack/manifest.cjs lifepacks/preserve-evaluation-protocol --check
+          node -e 'const fs=require("fs"),p=require("path"),h=require("crypto"),d=process.argv[1],m=require(p.resolve(d,"manifest.json")); for(const [f,digest] of Object.entries(m.files)){if(h.createHash("sha256").update(fs.readFileSync(p.join(d,f))).digest("hex")!==digest)throw Error("manifest mismatch "+f)} console.log("verified "+Object.keys(m.files).length+" package hashes")' lifepacks/preserve-evaluation-protocol
       - name: Existing CPU artifact tests
         run: |
           node lifepacks/preserve-evaluation-protocol/authoring/check_cpu_reference.cjs
