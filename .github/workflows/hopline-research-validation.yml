@@ -37,6 +37,8 @@ jobs:
         run: node research_artifacts/hopline_pareto_audit/test_interval_local_certificate.cjs
       - name: Run monotone incremental interval repair tests
         run: node research_artifacts/hopline_pareto_audit/test_incremental_interval_repair.cjs
+      - name: Run adversarial incremental contract tests
+        run: node research_artifacts/hopline_pareto_audit/test_incremental_contract.cjs
       - name: Run exact repair differential tests
         run: node research_artifacts/hopline_pareto_audit/test_exact_repair.cjs
       - name: Run mixed-update certificate tests

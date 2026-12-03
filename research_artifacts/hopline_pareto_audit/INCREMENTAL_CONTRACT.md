@@ -1,0 +1,3 @@
+# Incremental certificate API threat model
+
+The initial profile must be exact for the monotone repair theorem. The Bellman checker alone verifies a lower bound, not global exactness. An untrusted finite potential without an attaining witness must raise an error rather than masquerade as certified infeasibility. Only the cap value, verified by the certificate checker, permits null. The full-rebuild branch also verifies query answers including null. Returned snapshots are detached copies; rejected unsupported update envelopes do not alter state. This audit does not establish authenticity or completeness of source patches, nor does it prove the initial profile exact. The regression checks use the actual solver and verifier in Node CI.
