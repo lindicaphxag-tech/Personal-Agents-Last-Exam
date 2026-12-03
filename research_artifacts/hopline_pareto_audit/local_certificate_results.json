@@ -1,0 +1,48 @@
+{
+  "assertions": 5417,
+  "updates": 1200,
+  "states": 14236,
+  "edges": 33820,
+  "local_bellman": 16675,
+  "local_witness": 2117,
+  "local_affected": 3580,
+  "local_incident_visits": 20714,
+  "local_forest_visits": 1637,
+  "local_edge_patch": 11192,
+  "local_label_patch": 3293,
+  "rejected_tamper": 1812,
+  "attempted_tamper": 1812,
+  "zero_cycle_cases": 2,
+  "stress": [
+    {
+      "states": 1000,
+      "full_bellman": 999,
+      "local_bellman": 1,
+      "local_witness": 1,
+      "affected": 1,
+      "patch": 1,
+      "incident_visits": 1,
+      "forest_visits": 0
+    },
+    {
+      "states": 10000,
+      "full_bellman": 9999,
+      "local_bellman": 1,
+      "local_witness": 1,
+      "affected": 1,
+      "patch": 1,
+      "incident_visits": 1,
+      "forest_visits": 0
+    },
+    {
+      "states": 50000,
+      "full_bellman": 49999,
+      "local_bellman": 1,
+      "local_witness": 1,
+      "affected": 1,
+      "patch": 1,
+      "incident_visits": 1,
+      "forest_visits": 0
+    }
+  ]
+}
