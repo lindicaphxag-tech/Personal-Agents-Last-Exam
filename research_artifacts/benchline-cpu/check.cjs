@@ -44,10 +44,11 @@ async function main(){
   await write('tables.update',{id:table.id,rows:bound.table_rows});
   const frozen=await write('tables.freeze',{id:table.id});
   const final=await get('tables.get',{id:table.id});
-  check('frozen table readback',final.table.state==='frozen'&&final.table.manifest.content_hash===frozen.content_hash,final.table);
+  check('frozen table readback',final.table.stored_state==='frozen'&&final.table.manifest.content_hash===frozen.content_hash,final.table);
   const {content_hash,...body}=final.table.manifest;
   check('independent manifest digest',content_hash==='sha256:'+sha(canonical(body)),final.table.manifest);
   check('exact one result and one seed',body.rows.length===1&&JSON.stringify(body.rows[0].result_ids)===JSON.stringify([sub.id])&&JSON.stringify(body.rows[0].seeds)===JSON.stringify([0]),body);
+  check('rounded table statistic agrees with full precision metric',body.rows[0].metrics.accuracy.mean===Math.round(m.accuracy*10000)/10000,body.rows[0]);
   const history=await get('tables.get',{id:'tbl-subjects.v3'});
   check('historical table preserved',history.table.rows.length===9&&history.table.protocol_id==='proto-subj-history-v3',history.table);
   console.log(JSON.stringify({checks,job_id:sub.id,metric:res.result.metrics.accuracy,table_id:table.id,manifest_hash:content_hash,completed_at:res.result.completed_at,scope:'actual MCP simulator plus independent offline synthetic artifact; no agent model or full Harbor task'},null,2));
