@@ -21,3 +21,6 @@ jobs:
         run: time node research-audits/anytime-cluster.cjs
       - name: Profile solver native runtime
         run: time node research-audits/cluster-profile.cjs
+      - run: node research-audits/threshold-cdf.cjs
+      - name: Paired nontrivial threshold benchmark
+        run: node research-audits/threshold-cdf-benchmark.cjs
