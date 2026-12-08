@@ -1,0 +1,25 @@
+{
+  "people": [
+    {
+      "person_id": "person-imani",
+      "name": "Imani"
+    },
+    {
+      "person_id": "person-ari",
+      "name": "Ari Chen"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "release-workspace",
+      "account_id": "release-imani",
+      "owner_person_id": "person-imani"
+    }
+  ],
+  "objects": {
+    "records": [
+      "checklist-2026-11-05",
+      "correction-2026-11-12"
+    ]
+  }
+}
