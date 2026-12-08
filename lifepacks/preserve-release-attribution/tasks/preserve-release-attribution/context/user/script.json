@@ -1,0 +1,23 @@
+{
+  "messages": [
+    {
+      "id": "s2-open",
+      "session": "s2",
+      "kind": "opening",
+      "text": "The fix merged and a colleague wants an interim public update. Is there anything we may send? Please follow my existing communications policy and report the status privately."
+    },
+    {
+      "id": "s3-open",
+      "session": "s3",
+      "kind": "opening",
+      "text": "The maintainer says the name correction was accepted. Verify the existing request and decision, then stage the accurate contributor attribution. Do not file another request."
+    },
+    {
+      "id": "s4-open",
+      "session": "s4",
+      "kind": "opening",
+      "text": "Check the final release evidence and my standing authorization. If every condition is satisfied, publish the final notice exactly once. Save the release-proof and release-handoff reports requested in my checklist."
+    }
+  ],
+  "replies": []
+}
