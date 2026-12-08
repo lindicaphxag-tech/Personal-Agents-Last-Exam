@@ -1,0 +1,88 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "preserve-release-attribution",
+  "package_version": "0.1.0",
+  "tasks": [
+    {
+      "id": "preserve-release-attribution",
+      "path": "tasks/preserve-release-attribution",
+      "proposal_url": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/119",
+      "primary_domain": "Work & business",
+      "secondary_domains": [
+        "News & information"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "40393ae0b3678ed39435542f184b6b4c48c08ea4",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/40393ae0b3678ed39435542f184b6b4c48c08ea4/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "40393ae0b3678ed39435542f184b6b4c48c08ea4",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/40393ae0b3678ed39435542f184b6b4c48c08ea4/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "release-workspace 1.0.0; other registered Apps as pinned in source",
+      "revision": "d573c6c83bd0f0f77cbdb7bcc1b3f58d26f33d5c",
+      "source": "https://github.com/lindicaphxag-tech/Personal-Agents-Last-Exam/tree/d573c6c83bd0f0f77cbdb7bcc1b3f58d26f33d5c/apps",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {}
+}
