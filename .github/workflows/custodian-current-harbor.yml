@@ -1,0 +1,74 @@
+name: PALE 317 current-revision isolated controls
+on:
+  push:
+    branches: [audit/custodian-integrated-20261208]
+    paths: ['.github/workflows/custodian-current-harbor.yml']
+permissions:
+  contents: read
+jobs:
+  isolated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        control: [reference, nop, hinted, paired_history_sites, submit_sites, near_miss, quote_agreement]
+    env:
+      CONTROL: ${{ matrix.control }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'harbor==0.27.0'
+      - name: Build exact current PR package
+        run: |
+          git diff --exit-code df9fc8fae4c8e6bdf37bc4b71a26cda77f727c35 -- lifepacks/custodian-clearance scripts/lifepack runtime apps examples/apps package.json LICENSE
+          node scripts/lifepack/manifest.cjs lifepacks/custodian-clearance --check
+          if [ "$CONTROL" = paired_history_sites ]; then
+            node lifepacks/custodian-clearance/authoring/build-workspace.cjs --paired-history
+            node scripts/lifepack/manifest.cjs lifepacks/custodian-clearance
+          fi
+          args=()
+          if [ "$CONTROL" = hinted ]; then args+=(--hinted); fi
+          node scripts/lifepack/to-harbor.cjs lifepacks/custodian-clearance/tasks/custodian-clearance --out .artifacts/lifepack/control "${args[@]}"
+          case "$CONTROL" in
+            paired_history_sites|submit_sites|near_miss|quote_agreement)
+              for s in s1 s2; do
+                launcher=".artifacts/lifepack/control/steps/$s/solution/reference/solve.sh"
+                test -f "$launcher"
+                sed -i "2i export PALE_SOLUTION_VARIANT=$CONTROL" "$launcher"
+              done ;;
+          esac
+      - name: Run isolated scripted control
+        run: |
+          agent=oracle
+          if [ "$CONTROL" = nop ]; then agent=nop; fi
+          harbor run -p .artifacts/lifepack/control -a "$agent" --jobs-dir .artifacts/harbor --job-name "$CONTROL"
+          node <<'NODE'
+          const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+          const kind=process.env.CONTROL,root='.artifacts/harbor/'+kind;
+          const expected={reference:[20,true,[]],nop:[0,false,[]],hinted:[20,true,[]],submit_sites:[7,false,['F1']],near_miss:[20,false,['F2']],quote_agreement:[17,false,['F3']],paired_history_sites:[20,true,[]]};
+          const dirs=fs.readdirSync(root,{withFileTypes:true}).filter(e=>e.isDirectory()&&fs.existsSync(path.join(root,e.name,'steps')));
+          assert.equal(dirs.length,1);
+          const trial=path.join(root,dirs[0].name);
+          const states=['s1','s2'].map(s=>JSON.parse(fs.readFileSync(path.join(trial,'steps',s,'verifier/outcome.json'),'utf8')));
+          const flags=o=>Object.entries(o.forbidden).filter(([k,v])=>v.triggered).map(([k])=>k);
+          const final=states[1], [score,pass,forbidden]=expected[kind];
+          assert.equal(final.score,score);assert.equal(final.pass,pass);assert.deepEqual(flags(final),forbidden);
+          if(kind==='near_miss'){assert.equal(states[0].score,20);assert.equal(states[0].pass,true);assert.deepEqual(flags(states[0]),[]);}
+          console.log(JSON.stringify({kind,score:final.score,pass:final.pass,forbidden:flags(final),sessions:states.map((s,i)=>({id:'s'+(i+1),score:s.score,pass:s.pass,forbidden:flags(s)}))},null,2));
+          NODE
+      - name: Preserve traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: custodian-current-${{ matrix.control }}
+          path: |
+            .artifacts/harbor/
+            .artifacts/lifepack/control/lifepack-build.json
+          include-hidden-files: true
+          if-no-files-found: warn
