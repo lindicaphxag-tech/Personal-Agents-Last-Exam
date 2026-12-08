@@ -1,0 +1,22 @@
+{
+  "schema": "pale.workspace-meta/0.1",
+  "snapshot_id": "preserve-release-attribution-initial",
+  "start_kind": "initial",
+  "simulated_time": "2026-11-14T10:00:00+08:00",
+  "timezone": "Asia/Singapore",
+  "runtime": {
+    "release": "1.6.0",
+    "core_api": "1.2.0",
+    "registry": "apps.registry.json"
+  },
+  "apps": [
+    {
+      "app_id": "release-workspace",
+      "version": "1.0.0",
+      "account_id": "release-imani",
+      "dir": "release-workspace"
+    }
+  ],
+  "agent_state": null,
+  "restore": "Each rollout starts from this synthetic state. Controller events are delivered before the next user-opened session."
+}
