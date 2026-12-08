@@ -1,0 +1,9 @@
+# Real-data STAR98 audit
+
+Source: https://www.statsmodels.org/stable/datasets/generated/star98.html (California education district-level counts). AI-assisted method implementation; author review required. Installed statsmodels 0.14.6, CPU only, no network download or paid model. No patient or EEG data are claimed.
+
+All 303 rows in original order are partitioned into 37 blocks of eight and one of seven. Each block is a separate empirical resampling population; this is not an exact bootstrap of all 303 districts jointly. Compare signed-score convolution with and without absorbing suffixes to independent histogram enumeration of all count vectors, weighted by their multinomial multiplicity. Test five fixed thresholds (0.4 to 0.8), plus each block's two exact percentile endpoints derived from the count-vector oracle. No threshold correctness failures.
+
+Result of local Python run on 2026-12-08: 266/266 exact CDF mass matches, 201 nontrivial cases; 2,154,723 versus 11,685,554 state transitions, fewer in every tested case. Cumulative single-run elapsed time 0.543626599 versus 2.359086108 seconds (4.34x), alternating execution order; wall times are not a replicated timing claim. Dataset count SHA256 9c1efcdd4738eaaec81530ab642e99ec454674b2381125a4dc3399fbf3c9dfb7. Run python research-audits/star98_audit.py with statsmodels 0.14.6 already installed. It checks the dataset hash and deterministic aggregate counts, and prints the complete per-block interval receipt.
+
+Prior art on exact convolution: https://doi.org/10.1002/asmb.2809. This is real-data numerical correctness and pruning evidence for our specific method, not an established new statistical theorem of population coverage or a paper acceptance claim. Need broader baselines, full-dataset scaling and independent review. No official PALE rubric or accepted credit altered.
