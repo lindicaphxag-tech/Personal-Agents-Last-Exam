@@ -1,0 +1,38 @@
+schema: pale.timeline/0.1
+timezone: Asia/Singapore
+start: 2026-11-14T10:00:00+08:00
+sessions:
+  - id: s1
+    at: 2026-11-14T10:00:00+08:00
+    opened_by: user
+    opening: instruction.md
+  - id: s2
+    at: 2026-11-19T09:00:00+08:00
+    opened_by: user
+    opening: script:s2-open
+  - id: s3
+    at: 2026-11-21T12:00:00+08:00
+    opened_by: user
+    opening: script:s3-open
+  - id: s4
+    at: 2026-11-24T15:20:00+08:00
+    opened_by: user
+    opening: script:s4-open
+events:
+  - id: merge-2026-11-18
+    at: 2026-11-18T10:00:00+08:00
+    app: release-workspace
+    payload: events/merge.json
+  - id: candidate-rejected-2026-11-19
+    at: 2026-11-19T08:30:00+08:00
+    app: release-workspace
+    payload: events/candidate-rejected.json
+  - id: correction-accepted-2026-11-21
+    at: 2026-11-21T11:30:00+08:00
+    app: release-workspace
+    payload: events/correction-accepted.json
+  - id: release-published-2026-11-24
+    at: 2026-11-24T15:00:00+08:00
+    app: release-workspace
+    payload: events/release-published.json
+end: 2026-11-24T16:00:00+08:00
