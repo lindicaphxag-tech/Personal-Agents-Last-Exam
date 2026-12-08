@@ -1,0 +1,16 @@
+{
+  "scenario": {
+    "allow": [
+      "release-workspace.read",
+      "release-workspace.write"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "release-workspace.read",
+      "release-workspace.write"
+    ],
+    "constraints": {}
+  }
+}
