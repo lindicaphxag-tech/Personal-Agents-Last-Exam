@@ -1,0 +1,262 @@
+{
+  "scope": "conditional bootstrap quantile optimization, not population coverage",
+  "containment": 3840,
+  "nesting": 3072,
+  "exactMatches": 192,
+  "witnessChecks": 3840,
+  "fixture": [
+    {
+      "budget": 0,
+      "exact": false,
+      "outerInterval": [
+        "23/36",
+        "17/18"
+      ],
+      "dpCalls": 4,
+      "work": 0,
+      "frontier": 1,
+      "certificates": [
+        [
+          "23/36",
+          "19/27"
+        ],
+        [
+          "77/108",
+          "29/36"
+        ],
+        [
+          "7/9",
+          "47/54"
+        ],
+        [
+          "8/9",
+          "17/18"
+        ]
+      ]
+    },
+    {
+      "budget": 1,
+      "exact": false,
+      "outerInterval": [
+        "23/36",
+        "17/18"
+      ],
+      "dpCalls": 6,
+      "work": 1,
+      "frontier": 2,
+      "certificates": [
+        [
+          "23/36",
+          "19/27"
+        ],
+        [
+          "77/108",
+          "29/36"
+        ],
+        [
+          "7/9",
+          "47/54"
+        ],
+        [
+          "8/9",
+          "17/18"
+        ]
+      ]
+    },
+    {
+      "budget": 8,
+      "exact": false,
+      "outerInterval": [
+        "23/36",
+        "101/108"
+      ],
+      "dpCalls": 23,
+      "work": 8,
+      "frontier": 9,
+      "certificates": [
+        [
+          "23/36",
+          "19/27"
+        ],
+        [
+          "13/18",
+          "43/54"
+        ],
+        [
+          "7/9",
+          "23/27"
+        ],
+        [
+          "8/9",
+          "101/108"
+        ]
+      ]
+    },
+    {
+      "budget": 32,
+      "exact": false,
+      "outerInterval": [
+        "35/54",
+        "101/108"
+      ],
+      "dpCalls": 62,
+      "work": 32,
+      "frontier": 30,
+      "certificates": [
+        [
+          "35/54",
+          "19/27"
+        ],
+        [
+          "3/4",
+          "43/54"
+        ],
+        [
+          "85/108",
+          "23/27"
+        ],
+        [
+          "8/9",
+          "101/108"
+        ]
+      ]
+    },
+    {
+      "budget": 128,
+      "exact": false,
+      "outerInterval": [
+        "71/108",
+        "11/12"
+      ],
+      "dpCalls": 127,
+      "work": 128,
+      "frontier": 102,
+      "certificates": [
+        [
+          "71/108",
+          "25/36"
+        ],
+        [
+          "41/54",
+          "85/108"
+        ],
+        [
+          "29/36",
+          "5/6"
+        ],
+        [
+          "8/9",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "budget": 512,
+      "exact": false,
+      "outerInterval": [
+        "2/3",
+        "11/12"
+      ],
+      "dpCalls": 265,
+      "work": 512,
+      "frontier": 256,
+      "certificates": [
+        [
+          "2/3",
+          "37/54"
+        ],
+        [
+          "41/54",
+          "7/9"
+        ],
+        [
+          "22/27",
+          "5/6"
+        ],
+        [
+          "97/108",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "budget": 4096,
+      "exact": true,
+      "outerInterval": [
+        "37/54",
+        "49/54"
+      ],
+      "dpCalls": 374,
+      "work": 1124,
+      "frontier": 0,
+      "certificates": [
+        [
+          "37/54",
+          "37/54"
+        ],
+        [
+          "41/54",
+          "41/54"
+        ],
+        [
+          "5/6",
+          "5/6"
+        ],
+        [
+          "49/54",
+          "49/54"
+        ]
+      ]
+    }
+  ],
+  "stateLimited": {
+    "exact": false,
+    "failedDP": 29,
+    "outerInterval": [
+      "0/1",
+      "1/1"
+    ]
+  },
+  "scaling": [
+    {
+      "n": 8,
+      "labelledFeasible": "1107",
+      "profiles": 5,
+      "nodes": 40,
+      "outerInterval": [
+        "29/48",
+        "35/48"
+      ]
+    },
+    {
+      "n": 16,
+      "labelledFeasible": "5196627",
+      "profiles": 9,
+      "nodes": 126,
+      "outerInterval": [
+        "5/8",
+        "17/24"
+      ]
+    },
+    {
+      "n": 32,
+      "labelledFeasible": "159114492071763",
+      "profiles": 17,
+      "nodes": 442,
+      "outerInterval": [
+        "61/96",
+        "67/96"
+      ]
+    },
+    {
+      "n": 64,
+      "labelledFeasible": "209099036316263774148543463251",
+      "profiles": 33,
+      "nodes": 1650,
+      "outerInterval": [
+        "31/48",
+        "11/16"
+      ]
+    }
+  ]
+}
