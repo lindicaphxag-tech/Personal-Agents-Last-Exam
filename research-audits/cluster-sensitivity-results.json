@@ -1,0 +1,176 @@
+{
+  "scope": "sharp conditional bounds with fixed group sizes and independent box constraints, not population confidence coverage",
+  "assertions": 16748,
+  "completions": 902,
+  "singleMissing": [
+    {
+      "subject": 1,
+      "quantileBands": [
+        [
+          "55/108",
+          "79/108"
+        ],
+        [
+          "91/108",
+          "8/9"
+        ]
+      ],
+      "outerInterval": [
+        "55/108",
+        "8/9"
+      ]
+    },
+    {
+      "subject": 2,
+      "quantileBands": [
+        [
+          "55/108",
+          "79/108"
+        ],
+        [
+          "91/108",
+          "8/9"
+        ]
+      ],
+      "outerInterval": [
+        "55/108",
+        "8/9"
+      ]
+    },
+    {
+      "subject": 3,
+      "quantileBands": [
+        [
+          "55/108",
+          "20/27"
+        ],
+        [
+          "23/27",
+          "97/108"
+        ]
+      ],
+      "outerInterval": [
+        "55/108",
+        "97/108"
+      ]
+    },
+    {
+      "subject": 4,
+      "quantileBands": [
+        [
+          "55/108",
+          "79/108"
+        ],
+        [
+          "91/108",
+          "8/9"
+        ]
+      ],
+      "outerInterval": [
+        "55/108",
+        "8/9"
+      ]
+    },
+    {
+      "subject": 5,
+      "quantileBands": [
+        [
+          "14/27",
+          "41/54"
+        ],
+        [
+          "31/36",
+          "97/108"
+        ]
+      ],
+      "outerInterval": [
+        "14/27",
+        "97/108"
+      ]
+    },
+    {
+      "subject": 6,
+      "quantileBands": [
+        [
+          "55/108",
+          "79/108"
+        ],
+        [
+          "91/108",
+          "8/9"
+        ]
+      ],
+      "outerInterval": [
+        "55/108",
+        "8/9"
+      ]
+    },
+    {
+      "subject": 7,
+      "quantileBands": [
+        [
+          "1/2",
+          "13/18"
+        ],
+        [
+          "5/6",
+          "95/108"
+        ]
+      ],
+      "outerInterval": [
+        "1/2",
+        "95/108"
+      ]
+    },
+    {
+      "subject": 8,
+      "quantileBands": [
+        [
+          "1/2",
+          "13/18"
+        ],
+        [
+          "5/6",
+          "95/108"
+        ]
+      ],
+      "outerInterval": [
+        "1/2",
+        "95/108"
+      ]
+    },
+    {
+      "subject": 9,
+      "quantileBands": [
+        [
+          "29/54",
+          "7/9"
+        ],
+        [
+          "31/36",
+          "97/108"
+        ]
+      ],
+      "outerInterval": [
+        "29/54",
+        "97/108"
+      ]
+    }
+  ],
+  "allOneError": [
+    "23/36",
+    "17/18"
+  ],
+  "heterogeneous": {
+    "pooledPoint": "4/49",
+    "macroPoint": "4/9",
+    "pooledInterval": [
+      "1/73",
+      "7/25"
+    ],
+    "macroInterval": [
+      "1/9",
+      "7/9"
+    ]
+  }
+}
