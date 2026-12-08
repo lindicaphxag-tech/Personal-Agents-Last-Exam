@@ -17,3 +17,7 @@ jobs:
       - run: node research-audits/cluster-sensitivity.cjs
       - run: node research-audits/budget-cluster.cjs
       - run: node research-audits/cluster-profile.cjs
+      - name: Anytime certificate and scaling verification
+        run: time node research-audits/anytime-cluster.cjs
+      - name: Profile solver native runtime
+        run: time node research-audits/cluster-profile.cjs
