@@ -1,0 +1,11 @@
+# Whole-dataset certified empirical bootstrap by directed score quantization
+
+Research prototype; AI-assisted implementation, requires human author and external review. Independent of the approved PALE task. Prior exact convolution and directed rounding methods are established; no priority or paper acceptance is claimed.
+
+For positive fixed denominators, the pooled ratio is <= p/q iff the sum of signed scores s_i=q c_i-p n_i is <=0. For integer grid width h, floor(s_i/h) <= s_i/h <= ceil(s_i/h). Couple all three sums using the same iid sampled indices. Then P(sum ceil <=0) <= F(p/q) <= P(sum floor <=0).
+
+For each rounded score law, start with mass M=2^50. At each step convolve nonnegative integer mass by integer category multiplicities and divide each coefficient by K using floor. Induction gives coefficientwise lower bounds on M times the true probabilities. If retained total mass is R and mass on accepted states is A, the true rounded CDF lies in [A/M,(A+M-R)/M]. Dropping zero ends of the array is exact; all lost mass is accounted for. Each convolution coefficient is at most K*M, so the implementation checks the int64 overflow condition. Threshold decisions use integer cross-products. Intersection of valid certificates at multiple resolutions remains valid. The quantile bounds follow from F(t)<alpha implying Q(alpha)>t, and F(t)>=alpha implying Q(alpha)<=t.
+
+Results on STAR98 (statsmodels 0.14.6, numpy 2.3.5): 303 districts jointly, 267611 trials, 108418 successes, 300 exhaustive small-instance checks, 31 whole-dataset CDF calls, about 14.74 seconds total in one local CPU run. Certified conditional percentile brackets (0.356,0.360] and (0.451,0.457]. The data are real education counts, not EEG. This is not a population coverage guarantee, an exact full-distribution calculation or a clinical result. Runtime depends on score range, precision, and distribution; arbitrary precision refinement and direct published-method comparisons are future work. No official model rollout, accepted credit or authorship is claimed.
+
+Run python research-audits/full_star98_certificate.py in an environment with the stated versions installed. It checks the count digest and endpoint receipts. No paid model or GPU used.
