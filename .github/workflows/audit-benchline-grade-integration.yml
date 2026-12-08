@@ -1,0 +1,23 @@
+name: PALE 109 integrated evidence regression
+on:
+  push:
+    branches: [audit/benchline-grade-integration-20261208]
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Existing regression suites
+        run: |
+          cd lifepacks/preserve-evaluation-protocol/tasks/preserve-evaluation-protocol/tests
+          for suite in channel_regression contract_regression evidence_regression trusted_artifacts_regression; do
+            node "$suite.cjs" || exit 1
+          done
+      - name: Full verifier integration and chat claim red-green
+        run: node research-audits/benchline-grade-integration.cjs
