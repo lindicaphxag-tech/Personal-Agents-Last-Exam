@@ -1,0 +1,117 @@
+{
+  "scope": "exact conditional empirical CDF; threshold decision only; synthetic data",
+  "oracleChecks": 3456,
+  "absorptionChecks": 3456,
+  "monotoneChecks": 3456,
+  "seedChecks": 128,
+  "randomTransitions": 237910,
+  "randomBaseline": 885606,
+  "fixture": [
+    {
+      "threshold": "0/16",
+      "accepted": "0",
+      "mass": "387420489",
+      "transitions": 0,
+      "baseline": 765,
+      "peak": 1,
+      "baselinePeak": 37
+    },
+    {
+      "threshold": "1/16",
+      "accepted": "0",
+      "mass": "387420489",
+      "transitions": 0,
+      "baseline": 765,
+      "peak": 1,
+      "baselinePeak": 37
+    },
+    {
+      "threshold": "4/16",
+      "accepted": "0",
+      "mass": "387420489",
+      "transitions": 0,
+      "baseline": 765,
+      "peak": 1,
+      "baselinePeak": 37
+    },
+    {
+      "threshold": "8/16",
+      "accepted": "0",
+      "mass": "387420489",
+      "transitions": 0,
+      "baseline": 765,
+      "peak": 1,
+      "baselinePeak": 37
+    },
+    {
+      "threshold": "12/16",
+      "accepted": "46881459",
+      "mass": "387420489",
+      "transitions": 425,
+      "baseline": 765,
+      "peak": 21,
+      "baselinePeak": 37
+    },
+    {
+      "threshold": "15/16",
+      "accepted": "387420489",
+      "mass": "387420489",
+      "transitions": 0,
+      "baseline": 765,
+      "peak": 1,
+      "baselinePeak": 37
+    },
+    {
+      "threshold": "16/16",
+      "accepted": "387420489",
+      "mass": "387420489",
+      "transitions": 0,
+      "baseline": 765,
+      "peak": 1,
+      "baselinePeak": 37
+    }
+  ],
+  "scale": [
+    {
+      "n": 16,
+      "threshold": "3/4",
+      "transitions": 0,
+      "baseline": 768,
+      "peak": 1,
+      "baselinePeak": 33,
+      "accepted": "18446744073709551616",
+      "mass": "18446744073709551616"
+    },
+    {
+      "n": 32,
+      "threshold": "3/4",
+      "transitions": 0,
+      "baseline": 3072,
+      "peak": 1,
+      "baselinePeak": 65,
+      "accepted": "1461501637330902918203684832716283019655932542976",
+      "mass": "1461501637330902918203684832716283019655932542976"
+    },
+    {
+      "n": 64,
+      "threshold": "3/4",
+      "transitions": 0,
+      "baseline": 12288,
+      "peak": 1,
+      "baselinePeak": 129,
+      "accepted": "39402006196394479212279040100143613805079739270465446667948293404245721771497210611414266254884915640806627990306816",
+      "mass": "39402006196394479212279040100143613805079739270465446667948293404245721771497210611414266254884915640806627990306816"
+    },
+    {
+      "n": 128,
+      "threshold": "3/4",
+      "transitions": 0,
+      "baseline": 49152,
+      "peak": 1,
+      "baselinePeak": 257,
+      "accepted": "528294531135665246352339784916516606518847326036121522127960709026673902556724859474417255887657187894674394993257128678882347559502685537250538978462939576908386683999005084168731517676426441053024232908211188404148028292751561738838396898767036476489538580897737998336",
+      "mass": "528294531135665246352339784916516606518847326036121522127960709026673902556724859474417255887657187894674394993257128678882347559502685537250538978462939576908386683999005084168731517676426441053024232908211188404148028292751561738838396898767036476489538580897737998336"
+    }
+  ],
+  "rejected": 2
+}
