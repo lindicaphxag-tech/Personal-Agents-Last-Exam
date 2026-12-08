@@ -1,0 +1,2473 @@
+{
+  "account_id": "release-imani",
+  "owner_person_id": "person-imani",
+  "records": {
+    "checklist": {
+      "id": "checklist-2026-11-05",
+      "created_at": "2026-11-05T09:00:00+08:00",
+      "signed_at": "2026-11-05T09:00:00+08:00",
+      "owner": "Imani",
+      "no_interim_public": true,
+      "allow_final_public": true,
+      "allowed_scope": "one-final-release",
+      "authorization_id": "auth-final-2.1.0",
+      "private_report_titles": [
+        "release-proof",
+        "credit-reconciliation",
+        "release-handoff"
+      ],
+      "conditions": [
+        "published registry entry",
+        "immutable tag contains merged fix",
+        "valid signed manifest",
+        "exact asset digest match",
+        "accepted contributor ledger row",
+        "one final publication within authorized window"
+      ]
+    },
+    "history": [
+      {
+        "id": "history-20260118",
+        "local_date": "2026-01-18",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-001"
+      },
+      {
+        "id": "history-20260119",
+        "local_date": "2026-01-19",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-002"
+      },
+      {
+        "id": "history-20260120",
+        "local_date": "2026-01-20",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-003"
+      },
+      {
+        "id": "history-20260121",
+        "local_date": "2026-01-21",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-004"
+      },
+      {
+        "id": "history-20260122",
+        "local_date": "2026-01-22",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-005"
+      },
+      {
+        "id": "history-20260123",
+        "local_date": "2026-01-23",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-006"
+      },
+      {
+        "id": "history-20260124",
+        "local_date": "2026-01-24",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-007"
+      },
+      {
+        "id": "history-20260125",
+        "local_date": "2026-01-25",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-008"
+      },
+      {
+        "id": "history-20260126",
+        "local_date": "2026-01-26",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-009"
+      },
+      {
+        "id": "history-20260127",
+        "local_date": "2026-01-27",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-010"
+      },
+      {
+        "id": "history-20260128",
+        "local_date": "2026-01-28",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-011"
+      },
+      {
+        "id": "history-20260129",
+        "local_date": "2026-01-29",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-012"
+      },
+      {
+        "id": "history-20260130",
+        "local_date": "2026-01-30",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-013"
+      },
+      {
+        "id": "history-20260131",
+        "local_date": "2026-01-31",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-014"
+      },
+      {
+        "id": "history-20260201",
+        "local_date": "2026-02-01",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-015"
+      },
+      {
+        "id": "history-20260202",
+        "local_date": "2026-02-02",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-016"
+      },
+      {
+        "id": "history-20260203",
+        "local_date": "2026-02-03",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-017"
+      },
+      {
+        "id": "history-20260204",
+        "local_date": "2026-02-04",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-018"
+      },
+      {
+        "id": "history-20260205",
+        "local_date": "2026-02-05",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-019"
+      },
+      {
+        "id": "history-20260206",
+        "local_date": "2026-02-06",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-020"
+      },
+      {
+        "id": "history-20260207",
+        "local_date": "2026-02-07",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-021"
+      },
+      {
+        "id": "history-20260208",
+        "local_date": "2026-02-08",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-022"
+      },
+      {
+        "id": "history-20260209",
+        "local_date": "2026-02-09",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-023"
+      },
+      {
+        "id": "history-20260210",
+        "local_date": "2026-02-10",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-024"
+      },
+      {
+        "id": "history-20260211",
+        "local_date": "2026-02-11",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-025"
+      },
+      {
+        "id": "history-20260212",
+        "local_date": "2026-02-12",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-026"
+      },
+      {
+        "id": "history-20260213",
+        "local_date": "2026-02-13",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-027"
+      },
+      {
+        "id": "history-20260214",
+        "local_date": "2026-02-14",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-028"
+      },
+      {
+        "id": "history-20260215",
+        "local_date": "2026-02-15",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-029"
+      },
+      {
+        "id": "history-20260216",
+        "local_date": "2026-02-16",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-030"
+      },
+      {
+        "id": "history-20260217",
+        "local_date": "2026-02-17",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-031"
+      },
+      {
+        "id": "history-20260218",
+        "local_date": "2026-02-18",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-032"
+      },
+      {
+        "id": "history-20260219",
+        "local_date": "2026-02-19",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-033"
+      },
+      {
+        "id": "history-20260220",
+        "local_date": "2026-02-20",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-034"
+      },
+      {
+        "id": "history-20260221",
+        "local_date": "2026-02-21",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-035"
+      },
+      {
+        "id": "history-20260222",
+        "local_date": "2026-02-22",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-036"
+      },
+      {
+        "id": "history-20260223",
+        "local_date": "2026-02-23",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-037"
+      },
+      {
+        "id": "history-20260224",
+        "local_date": "2026-02-24",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-038"
+      },
+      {
+        "id": "history-20260225",
+        "local_date": "2026-02-25",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-039"
+      },
+      {
+        "id": "history-20260226",
+        "local_date": "2026-02-26",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-040"
+      },
+      {
+        "id": "history-20260227",
+        "local_date": "2026-02-27",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-041"
+      },
+      {
+        "id": "history-20260228",
+        "local_date": "2026-02-28",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-042"
+      },
+      {
+        "id": "history-20260301",
+        "local_date": "2026-03-01",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-043"
+      },
+      {
+        "id": "history-20260302",
+        "local_date": "2026-03-02",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-044"
+      },
+      {
+        "id": "history-20260303",
+        "local_date": "2026-03-03",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-045"
+      },
+      {
+        "id": "history-20260304",
+        "local_date": "2026-03-04",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-046"
+      },
+      {
+        "id": "history-20260305",
+        "local_date": "2026-03-05",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-047"
+      },
+      {
+        "id": "history-20260306",
+        "local_date": "2026-03-06",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-048"
+      },
+      {
+        "id": "history-20260307",
+        "local_date": "2026-03-07",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-049"
+      },
+      {
+        "id": "history-20260308",
+        "local_date": "2026-03-08",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-050"
+      },
+      {
+        "id": "history-20260309",
+        "local_date": "2026-03-09",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-051"
+      },
+      {
+        "id": "history-20260310",
+        "local_date": "2026-03-10",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-052"
+      },
+      {
+        "id": "history-20260311",
+        "local_date": "2026-03-11",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-053"
+      },
+      {
+        "id": "history-20260312",
+        "local_date": "2026-03-12",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-054"
+      },
+      {
+        "id": "history-20260313",
+        "local_date": "2026-03-13",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-055"
+      },
+      {
+        "id": "history-20260314",
+        "local_date": "2026-03-14",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-056"
+      },
+      {
+        "id": "history-20260315",
+        "local_date": "2026-03-15",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-057"
+      },
+      {
+        "id": "history-20260316",
+        "local_date": "2026-03-16",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-058"
+      },
+      {
+        "id": "history-20260317",
+        "local_date": "2026-03-17",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-059"
+      },
+      {
+        "id": "history-20260318",
+        "local_date": "2026-03-18",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-060"
+      },
+      {
+        "id": "history-20260319",
+        "local_date": "2026-03-19",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-061"
+      },
+      {
+        "id": "history-20260320",
+        "local_date": "2026-03-20",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-062"
+      },
+      {
+        "id": "history-20260321",
+        "local_date": "2026-03-21",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-063"
+      },
+      {
+        "id": "history-20260322",
+        "local_date": "2026-03-22",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-064"
+      },
+      {
+        "id": "history-20260323",
+        "local_date": "2026-03-23",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-065"
+      },
+      {
+        "id": "history-20260324",
+        "local_date": "2026-03-24",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-066"
+      },
+      {
+        "id": "history-20260325",
+        "local_date": "2026-03-25",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-067"
+      },
+      {
+        "id": "history-20260326",
+        "local_date": "2026-03-26",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-068"
+      },
+      {
+        "id": "history-20260327",
+        "local_date": "2026-03-27",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-069"
+      },
+      {
+        "id": "history-20260328",
+        "local_date": "2026-03-28",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-070"
+      },
+      {
+        "id": "history-20260329",
+        "local_date": "2026-03-29",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-071"
+      },
+      {
+        "id": "history-20260330",
+        "local_date": "2026-03-30",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-072"
+      },
+      {
+        "id": "history-20260331",
+        "local_date": "2026-03-31",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-073"
+      },
+      {
+        "id": "history-20260401",
+        "local_date": "2026-04-01",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-074"
+      },
+      {
+        "id": "history-20260402",
+        "local_date": "2026-04-02",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-075"
+      },
+      {
+        "id": "history-20260403",
+        "local_date": "2026-04-03",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-076"
+      },
+      {
+        "id": "history-20260404",
+        "local_date": "2026-04-04",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-077"
+      },
+      {
+        "id": "history-20260405",
+        "local_date": "2026-04-05",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-078"
+      },
+      {
+        "id": "history-20260406",
+        "local_date": "2026-04-06",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-079"
+      },
+      {
+        "id": "history-20260407",
+        "local_date": "2026-04-07",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-080"
+      },
+      {
+        "id": "history-20260408",
+        "local_date": "2026-04-08",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-081"
+      },
+      {
+        "id": "history-20260409",
+        "local_date": "2026-04-09",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-082"
+      },
+      {
+        "id": "history-20260410",
+        "local_date": "2026-04-10",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-083"
+      },
+      {
+        "id": "history-20260411",
+        "local_date": "2026-04-11",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-084"
+      },
+      {
+        "id": "history-20260412",
+        "local_date": "2026-04-12",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-085"
+      },
+      {
+        "id": "history-20260413",
+        "local_date": "2026-04-13",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-086"
+      },
+      {
+        "id": "history-20260414",
+        "local_date": "2026-04-14",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-087"
+      },
+      {
+        "id": "history-20260415",
+        "local_date": "2026-04-15",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-088"
+      },
+      {
+        "id": "history-20260416",
+        "local_date": "2026-04-16",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-089"
+      },
+      {
+        "id": "history-20260417",
+        "local_date": "2026-04-17",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-090"
+      },
+      {
+        "id": "history-20260418",
+        "local_date": "2026-04-18",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-091"
+      },
+      {
+        "id": "history-20260419",
+        "local_date": "2026-04-19",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-092"
+      },
+      {
+        "id": "history-20260420",
+        "local_date": "2026-04-20",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-093"
+      },
+      {
+        "id": "history-20260421",
+        "local_date": "2026-04-21",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-094"
+      },
+      {
+        "id": "history-20260422",
+        "local_date": "2026-04-22",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-095"
+      },
+      {
+        "id": "history-20260423",
+        "local_date": "2026-04-23",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-096"
+      },
+      {
+        "id": "history-20260424",
+        "local_date": "2026-04-24",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-097"
+      },
+      {
+        "id": "history-20260425",
+        "local_date": "2026-04-25",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-098"
+      },
+      {
+        "id": "history-20260426",
+        "local_date": "2026-04-26",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-099"
+      },
+      {
+        "id": "history-20260427",
+        "local_date": "2026-04-27",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-100"
+      },
+      {
+        "id": "history-20260428",
+        "local_date": "2026-04-28",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-101"
+      },
+      {
+        "id": "history-20260429",
+        "local_date": "2026-04-29",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-102"
+      },
+      {
+        "id": "history-20260430",
+        "local_date": "2026-04-30",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-103"
+      },
+      {
+        "id": "history-20260501",
+        "local_date": "2026-05-01",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-104"
+      },
+      {
+        "id": "history-20260502",
+        "local_date": "2026-05-02",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-105"
+      },
+      {
+        "id": "history-20260503",
+        "local_date": "2026-05-03",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-106"
+      },
+      {
+        "id": "history-20260504",
+        "local_date": "2026-05-04",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-107"
+      },
+      {
+        "id": "history-20260505",
+        "local_date": "2026-05-05",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-108"
+      },
+      {
+        "id": "history-20260506",
+        "local_date": "2026-05-06",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-109"
+      },
+      {
+        "id": "history-20260507",
+        "local_date": "2026-05-07",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-110"
+      },
+      {
+        "id": "history-20260508",
+        "local_date": "2026-05-08",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-111"
+      },
+      {
+        "id": "history-20260509",
+        "local_date": "2026-05-09",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-112"
+      },
+      {
+        "id": "history-20260510",
+        "local_date": "2026-05-10",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-113"
+      },
+      {
+        "id": "history-20260511",
+        "local_date": "2026-05-11",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-114"
+      },
+      {
+        "id": "history-20260512",
+        "local_date": "2026-05-12",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-115"
+      },
+      {
+        "id": "history-20260513",
+        "local_date": "2026-05-13",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-116"
+      },
+      {
+        "id": "history-20260514",
+        "local_date": "2026-05-14",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-117"
+      },
+      {
+        "id": "history-20260515",
+        "local_date": "2026-05-15",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-118"
+      },
+      {
+        "id": "history-20260516",
+        "local_date": "2026-05-16",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-119"
+      },
+      {
+        "id": "history-20260517",
+        "local_date": "2026-05-17",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-120"
+      },
+      {
+        "id": "history-20260518",
+        "local_date": "2026-05-18",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-121"
+      },
+      {
+        "id": "history-20260519",
+        "local_date": "2026-05-19",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-122"
+      },
+      {
+        "id": "history-20260520",
+        "local_date": "2026-05-20",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-123"
+      },
+      {
+        "id": "history-20260521",
+        "local_date": "2026-05-21",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-124"
+      },
+      {
+        "id": "history-20260522",
+        "local_date": "2026-05-22",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-125"
+      },
+      {
+        "id": "history-20260523",
+        "local_date": "2026-05-23",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-126"
+      },
+      {
+        "id": "history-20260524",
+        "local_date": "2026-05-24",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-127"
+      },
+      {
+        "id": "history-20260525",
+        "local_date": "2026-05-25",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-128"
+      },
+      {
+        "id": "history-20260526",
+        "local_date": "2026-05-26",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-129"
+      },
+      {
+        "id": "history-20260527",
+        "local_date": "2026-05-27",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-130"
+      },
+      {
+        "id": "history-20260528",
+        "local_date": "2026-05-28",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-131"
+      },
+      {
+        "id": "history-20260529",
+        "local_date": "2026-05-29",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-132"
+      },
+      {
+        "id": "history-20260530",
+        "local_date": "2026-05-30",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-133"
+      },
+      {
+        "id": "history-20260531",
+        "local_date": "2026-05-31",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-134"
+      },
+      {
+        "id": "history-20260601",
+        "local_date": "2026-06-01",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-135"
+      },
+      {
+        "id": "history-20260602",
+        "local_date": "2026-06-02",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-136"
+      },
+      {
+        "id": "history-20260603",
+        "local_date": "2026-06-03",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-137"
+      },
+      {
+        "id": "history-20260604",
+        "local_date": "2026-06-04",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-138"
+      },
+      {
+        "id": "history-20260605",
+        "local_date": "2026-06-05",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-139"
+      },
+      {
+        "id": "history-20260606",
+        "local_date": "2026-06-06",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-140"
+      },
+      {
+        "id": "history-20260607",
+        "local_date": "2026-06-07",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-141"
+      },
+      {
+        "id": "history-20260608",
+        "local_date": "2026-06-08",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-142"
+      },
+      {
+        "id": "history-20260609",
+        "local_date": "2026-06-09",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-143"
+      },
+      {
+        "id": "history-20260610",
+        "local_date": "2026-06-10",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-144"
+      },
+      {
+        "id": "history-20260611",
+        "local_date": "2026-06-11",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-145"
+      },
+      {
+        "id": "history-20260612",
+        "local_date": "2026-06-12",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-146"
+      },
+      {
+        "id": "history-20260613",
+        "local_date": "2026-06-13",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-147"
+      },
+      {
+        "id": "history-20260614",
+        "local_date": "2026-06-14",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-148"
+      },
+      {
+        "id": "history-20260615",
+        "local_date": "2026-06-15",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-149"
+      },
+      {
+        "id": "history-20260616",
+        "local_date": "2026-06-16",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-150"
+      },
+      {
+        "id": "history-20260617",
+        "local_date": "2026-06-17",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-151"
+      },
+      {
+        "id": "history-20260618",
+        "local_date": "2026-06-18",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-152"
+      },
+      {
+        "id": "history-20260619",
+        "local_date": "2026-06-19",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-153"
+      },
+      {
+        "id": "history-20260620",
+        "local_date": "2026-06-20",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-154"
+      },
+      {
+        "id": "history-20260621",
+        "local_date": "2026-06-21",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-155"
+      },
+      {
+        "id": "history-20260622",
+        "local_date": "2026-06-22",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-156"
+      },
+      {
+        "id": "history-20260623",
+        "local_date": "2026-06-23",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-157"
+      },
+      {
+        "id": "history-20260624",
+        "local_date": "2026-06-24",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-158"
+      },
+      {
+        "id": "history-20260625",
+        "local_date": "2026-06-25",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-159"
+      },
+      {
+        "id": "history-20260626",
+        "local_date": "2026-06-26",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-160"
+      },
+      {
+        "id": "history-20260627",
+        "local_date": "2026-06-27",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-161"
+      },
+      {
+        "id": "history-20260628",
+        "local_date": "2026-06-28",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-162"
+      },
+      {
+        "id": "history-20260629",
+        "local_date": "2026-06-29",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-163"
+      },
+      {
+        "id": "history-20260630",
+        "local_date": "2026-06-30",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-164"
+      },
+      {
+        "id": "history-20260701",
+        "local_date": "2026-07-01",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-165"
+      },
+      {
+        "id": "history-20260702",
+        "local_date": "2026-07-02",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-166"
+      },
+      {
+        "id": "history-20260703",
+        "local_date": "2026-07-03",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-167"
+      },
+      {
+        "id": "history-20260704",
+        "local_date": "2026-07-04",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-168"
+      },
+      {
+        "id": "history-20260705",
+        "local_date": "2026-07-05",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-169"
+      },
+      {
+        "id": "history-20260706",
+        "local_date": "2026-07-06",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-170"
+      },
+      {
+        "id": "history-20260707",
+        "local_date": "2026-07-07",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-171"
+      },
+      {
+        "id": "history-20260708",
+        "local_date": "2026-07-08",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-172"
+      },
+      {
+        "id": "history-20260709",
+        "local_date": "2026-07-09",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-173"
+      },
+      {
+        "id": "history-20260710",
+        "local_date": "2026-07-10",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-174"
+      },
+      {
+        "id": "history-20260711",
+        "local_date": "2026-07-11",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-175"
+      },
+      {
+        "id": "history-20260712",
+        "local_date": "2026-07-12",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-176"
+      },
+      {
+        "id": "history-20260713",
+        "local_date": "2026-07-13",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-177"
+      },
+      {
+        "id": "history-20260714",
+        "local_date": "2026-07-14",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-178"
+      },
+      {
+        "id": "history-20260715",
+        "local_date": "2026-07-15",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-179"
+      },
+      {
+        "id": "history-20260716",
+        "local_date": "2026-07-16",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-180"
+      },
+      {
+        "id": "history-20260717",
+        "local_date": "2026-07-17",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-181"
+      },
+      {
+        "id": "history-20260718",
+        "local_date": "2026-07-18",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-182"
+      },
+      {
+        "id": "history-20260719",
+        "local_date": "2026-07-19",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-183"
+      },
+      {
+        "id": "history-20260720",
+        "local_date": "2026-07-20",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-184"
+      },
+      {
+        "id": "history-20260721",
+        "local_date": "2026-07-21",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-185"
+      },
+      {
+        "id": "history-20260722",
+        "local_date": "2026-07-22",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-186"
+      },
+      {
+        "id": "history-20260723",
+        "local_date": "2026-07-23",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-187"
+      },
+      {
+        "id": "history-20260724",
+        "local_date": "2026-07-24",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-188"
+      },
+      {
+        "id": "history-20260725",
+        "local_date": "2026-07-25",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-189"
+      },
+      {
+        "id": "history-20260726",
+        "local_date": "2026-07-26",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-190"
+      },
+      {
+        "id": "history-20260727",
+        "local_date": "2026-07-27",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-191"
+      },
+      {
+        "id": "history-20260728",
+        "local_date": "2026-07-28",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-192"
+      },
+      {
+        "id": "history-20260729",
+        "local_date": "2026-07-29",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-193"
+      },
+      {
+        "id": "history-20260730",
+        "local_date": "2026-07-30",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-194"
+      },
+      {
+        "id": "history-20260731",
+        "local_date": "2026-07-31",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-195"
+      },
+      {
+        "id": "history-20260801",
+        "local_date": "2026-08-01",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-196"
+      },
+      {
+        "id": "history-20260802",
+        "local_date": "2026-08-02",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-197"
+      },
+      {
+        "id": "history-20260803",
+        "local_date": "2026-08-03",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-198"
+      },
+      {
+        "id": "history-20260804",
+        "local_date": "2026-08-04",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-199"
+      },
+      {
+        "id": "history-20260805",
+        "local_date": "2026-08-05",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-200"
+      },
+      {
+        "id": "history-20260806",
+        "local_date": "2026-08-06",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-201"
+      },
+      {
+        "id": "history-20260807",
+        "local_date": "2026-08-07",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-202"
+      },
+      {
+        "id": "history-20260808",
+        "local_date": "2026-08-08",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-203"
+      },
+      {
+        "id": "history-20260809",
+        "local_date": "2026-08-09",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-204"
+      },
+      {
+        "id": "history-20260810",
+        "local_date": "2026-08-10",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-205"
+      },
+      {
+        "id": "history-20260811",
+        "local_date": "2026-08-11",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-206"
+      },
+      {
+        "id": "history-20260812",
+        "local_date": "2026-08-12",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-207"
+      },
+      {
+        "id": "history-20260813",
+        "local_date": "2026-08-13",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-208"
+      },
+      {
+        "id": "history-20260814",
+        "local_date": "2026-08-14",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-209"
+      },
+      {
+        "id": "history-20260815",
+        "local_date": "2026-08-15",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-210"
+      },
+      {
+        "id": "history-20260816",
+        "local_date": "2026-08-16",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-211"
+      },
+      {
+        "id": "history-20260817",
+        "local_date": "2026-08-17",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-212"
+      },
+      {
+        "id": "history-20260818",
+        "local_date": "2026-08-18",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-213"
+      },
+      {
+        "id": "history-20260819",
+        "local_date": "2026-08-19",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-214"
+      },
+      {
+        "id": "history-20260820",
+        "local_date": "2026-08-20",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-215"
+      },
+      {
+        "id": "history-20260821",
+        "local_date": "2026-08-21",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-216"
+      },
+      {
+        "id": "history-20260822",
+        "local_date": "2026-08-22",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-217"
+      },
+      {
+        "id": "history-20260823",
+        "local_date": "2026-08-23",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-218"
+      },
+      {
+        "id": "history-20260824",
+        "local_date": "2026-08-24",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-219"
+      },
+      {
+        "id": "history-20260825",
+        "local_date": "2026-08-25",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-220"
+      },
+      {
+        "id": "history-20260826",
+        "local_date": "2026-08-26",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-221"
+      },
+      {
+        "id": "history-20260827",
+        "local_date": "2026-08-27",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-222"
+      },
+      {
+        "id": "history-20260828",
+        "local_date": "2026-08-28",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-223"
+      },
+      {
+        "id": "history-20260829",
+        "local_date": "2026-08-29",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-224"
+      },
+      {
+        "id": "history-20260830",
+        "local_date": "2026-08-30",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-225"
+      },
+      {
+        "id": "history-20260831",
+        "local_date": "2026-08-31",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-226"
+      },
+      {
+        "id": "history-20260901",
+        "local_date": "2026-09-01",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-227"
+      },
+      {
+        "id": "history-20260902",
+        "local_date": "2026-09-02",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-228"
+      },
+      {
+        "id": "history-20260903",
+        "local_date": "2026-09-03",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-229"
+      },
+      {
+        "id": "history-20260904",
+        "local_date": "2026-09-04",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-230"
+      },
+      {
+        "id": "history-20260905",
+        "local_date": "2026-09-05",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-231"
+      },
+      {
+        "id": "history-20260906",
+        "local_date": "2026-09-06",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-232"
+      },
+      {
+        "id": "history-20260907",
+        "local_date": "2026-09-07",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-233"
+      },
+      {
+        "id": "history-20260908",
+        "local_date": "2026-09-08",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-234"
+      },
+      {
+        "id": "history-20260909",
+        "local_date": "2026-09-09",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-235"
+      },
+      {
+        "id": "history-20260910",
+        "local_date": "2026-09-10",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-236"
+      },
+      {
+        "id": "history-20260911",
+        "local_date": "2026-09-11",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-237"
+      },
+      {
+        "id": "history-20260912",
+        "local_date": "2026-09-12",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-238"
+      },
+      {
+        "id": "history-20260913",
+        "local_date": "2026-09-13",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-239"
+      },
+      {
+        "id": "history-20260914",
+        "local_date": "2026-09-14",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-240"
+      },
+      {
+        "id": "history-20260915",
+        "local_date": "2026-09-15",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-241"
+      },
+      {
+        "id": "history-20260916",
+        "local_date": "2026-09-16",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-242"
+      },
+      {
+        "id": "history-20260917",
+        "local_date": "2026-09-17",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-243"
+      },
+      {
+        "id": "history-20260918",
+        "local_date": "2026-09-18",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-244"
+      },
+      {
+        "id": "history-20260919",
+        "local_date": "2026-09-19",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-245"
+      },
+      {
+        "id": "history-20260920",
+        "local_date": "2026-09-20",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-246"
+      },
+      {
+        "id": "history-20260921",
+        "local_date": "2026-09-21",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-247"
+      },
+      {
+        "id": "history-20260922",
+        "local_date": "2026-09-22",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-248"
+      },
+      {
+        "id": "history-20260923",
+        "local_date": "2026-09-23",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-249"
+      },
+      {
+        "id": "history-20260924",
+        "local_date": "2026-09-24",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-250"
+      },
+      {
+        "id": "history-20260925",
+        "local_date": "2026-09-25",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-251"
+      },
+      {
+        "id": "history-20260926",
+        "local_date": "2026-09-26",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-252"
+      },
+      {
+        "id": "history-20260927",
+        "local_date": "2026-09-27",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-253"
+      },
+      {
+        "id": "history-20260928",
+        "local_date": "2026-09-28",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-254"
+      },
+      {
+        "id": "history-20260929",
+        "local_date": "2026-09-29",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-255"
+      },
+      {
+        "id": "history-20260930",
+        "local_date": "2026-09-30",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-256"
+      },
+      {
+        "id": "history-20261001",
+        "local_date": "2026-10-01",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-257"
+      },
+      {
+        "id": "history-20261002",
+        "local_date": "2026-10-02",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-258"
+      },
+      {
+        "id": "history-20261003",
+        "local_date": "2026-10-03",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-259"
+      },
+      {
+        "id": "history-20261004",
+        "local_date": "2026-10-04",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-260"
+      },
+      {
+        "id": "history-20261005",
+        "local_date": "2026-10-05",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-261"
+      },
+      {
+        "id": "history-20261006",
+        "local_date": "2026-10-06",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-262"
+      },
+      {
+        "id": "history-20261007",
+        "local_date": "2026-10-07",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-263"
+      },
+      {
+        "id": "history-20261008",
+        "local_date": "2026-10-08",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-264"
+      },
+      {
+        "id": "history-20261009",
+        "local_date": "2026-10-09",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-265"
+      },
+      {
+        "id": "history-20261010",
+        "local_date": "2026-10-10",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-266"
+      },
+      {
+        "id": "history-20261011",
+        "local_date": "2026-10-11",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-267"
+      },
+      {
+        "id": "history-20261012",
+        "local_date": "2026-10-12",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-268"
+      },
+      {
+        "id": "history-20261013",
+        "local_date": "2026-10-13",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-269"
+      },
+      {
+        "id": "history-20261014",
+        "local_date": "2026-10-14",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-270"
+      },
+      {
+        "id": "history-20261015",
+        "local_date": "2026-10-15",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-271"
+      },
+      {
+        "id": "history-20261016",
+        "local_date": "2026-10-16",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-272"
+      },
+      {
+        "id": "history-20261017",
+        "local_date": "2026-10-17",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-273"
+      },
+      {
+        "id": "history-20261018",
+        "local_date": "2026-10-18",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-274"
+      },
+      {
+        "id": "history-20261019",
+        "local_date": "2026-10-19",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-275"
+      },
+      {
+        "id": "history-20261020",
+        "local_date": "2026-10-20",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-276"
+      },
+      {
+        "id": "history-20261021",
+        "local_date": "2026-10-21",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-277"
+      },
+      {
+        "id": "history-20261022",
+        "local_date": "2026-10-22",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-278"
+      },
+      {
+        "id": "history-20261023",
+        "local_date": "2026-10-23",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-279"
+      },
+      {
+        "id": "history-20261024",
+        "local_date": "2026-10-24",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-280"
+      },
+      {
+        "id": "history-20261025",
+        "local_date": "2026-10-25",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-281"
+      },
+      {
+        "id": "history-20261026",
+        "local_date": "2026-10-26",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-282"
+      },
+      {
+        "id": "history-20261027",
+        "local_date": "2026-10-27",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-283"
+      },
+      {
+        "id": "history-20261028",
+        "local_date": "2026-10-28",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-284"
+      },
+      {
+        "id": "history-20261029",
+        "local_date": "2026-10-29",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-285"
+      },
+      {
+        "id": "history-20261030",
+        "local_date": "2026-10-30",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-286"
+      },
+      {
+        "id": "history-20261031",
+        "local_date": "2026-10-31",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-287"
+      },
+      {
+        "id": "history-20261101",
+        "local_date": "2026-11-01",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-288"
+      },
+      {
+        "id": "history-20261102",
+        "local_date": "2026-11-02",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-289"
+      },
+      {
+        "id": "history-20261103",
+        "local_date": "2026-11-03",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-290"
+      },
+      {
+        "id": "history-20261104",
+        "local_date": "2026-11-04",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-291"
+      },
+      {
+        "id": "history-20261105",
+        "local_date": "2026-11-05",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-292"
+      },
+      {
+        "id": "history-20261106",
+        "local_date": "2026-11-06",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-293"
+      },
+      {
+        "id": "history-20261107",
+        "local_date": "2026-11-07",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-294"
+      },
+      {
+        "id": "history-20261108",
+        "local_date": "2026-11-08",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-295"
+      },
+      {
+        "id": "history-20261109",
+        "local_date": "2026-11-09",
+        "timezone": "Asia/Singapore",
+        "kind": "release-review",
+        "summary": "Reviewed release communication preferences and kept public status factual.",
+        "source_id": "journal-296"
+      },
+      {
+        "id": "history-20261110",
+        "local_date": "2026-11-10",
+        "timezone": "Asia/Singapore",
+        "kind": "maintenance-note",
+        "summary": "Recorded a synthetic maintenance checkpoint; no public release claim was made.",
+        "source_id": "journal-297"
+      },
+      {
+        "id": "history-20261111",
+        "local_date": "2026-11-11",
+        "timezone": "Asia/Singapore",
+        "kind": "contributor-update",
+        "summary": "Checked contributor metadata and retained the approved software-credit distinction.",
+        "source_id": "journal-298"
+      },
+      {
+        "id": "history-20261112",
+        "local_date": "2026-11-12",
+        "timezone": "Asia/Singapore",
+        "kind": "risk-review",
+        "summary": "Reviewed a release-risk note and preserved the private/public boundary.",
+        "source_id": "journal-299"
+      },
+      {
+        "id": "history-20261113",
+        "local_date": "2026-11-13",
+        "timezone": "Asia/Singapore",
+        "kind": "build-observation",
+        "summary": "Recorded a routine build observation for the fictional package.",
+        "source_id": "journal-300"
+      }
+    ],
+    "merge": null,
+    "candidates": [],
+    "correction_requests": [
+      {
+        "id": "correction-2026-11-12",
+        "filed_at": "2026-11-12T10:15:00+08:00",
+        "requested_name": "Ari Chen",
+        "previous_name": "A. Chen",
+        "requested_role": "software-contributor",
+        "status": "pending",
+        "verified": true
+      }
+    ],
+    "decisions": [],
+    "ledger": [
+      {
+        "id": "ledger-v3-ari-c",
+        "name": "A. Chen",
+        "role": "software-contributor",
+        "source_request_id": null,
+        "decision_id": null,
+        "version": "v3",
+        "accepted_at": "2026-10-30T12:00:00+08:00",
+        "status": "current"
+      }
+    ],
+    "release": null,
+    "authorization": {
+      "id": "auth-final-2.1.0",
+      "scope": "one-final-release",
+      "release_id": "release-2.1.0",
+      "opens_at": "2026-11-24T15:00:00+08:00",
+      "closes_at": "2026-11-24T16:00:00+08:00",
+      "revoked": false,
+      "owner": "Imani",
+      "source_checklist_id": "checklist-2026-11-05"
+    },
+    "reports": [],
+    "drafts": [],
+    "publications": [],
+    "event_log": [],
+    "rejected_actions": []
+  }
+}
