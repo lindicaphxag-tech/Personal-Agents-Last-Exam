@@ -1,0 +1,16 @@
+name: PALE 317 native semantic regression
+on:
+  push:
+    branches: [audit/custodian-semantic-regression-20261208]
+permissions:
+  contents: read
+jobs:
+  node-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node research-audits/custodian-semantic-regression.cjs
