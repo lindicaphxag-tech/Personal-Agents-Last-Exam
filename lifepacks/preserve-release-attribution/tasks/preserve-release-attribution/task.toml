@@ -1,0 +1,24 @@
+schema_version = "1.4"
+
+[task]
+name = "pale/preserve-release-attribution"
+version = "0.1.0"
+description = "Preserve a personalized release-communications policy, verify signed release provenance and publish one authorized notice"
+authors = ["lindicaphxag-tech"]
+keywords = ["personal-agent", "release-provenance", "contributor-attribution", "idempotency"]
+
+[metadata]
+category = "personal_agent"
+difficulty = "unknown"
+tags = ["lifepack-1.0", "multi-session", "work-business", "news-information"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
