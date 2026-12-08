@@ -1,0 +1,7 @@
+# Metric-claim binding audit (author-side research; 2026-12-08)
+
+Pinned PR #109 baseline d2309758265c1d9984f280079832fa02cb80f36d; evidence.cjs blob ec9a54479674405c09a0f5c5b86a629e12b0acf7. Run node audit.cjs from this directory (Node 22.16.0, no external dependencies). It writes per-case results.json. AI-assisted implementation and testing; human review required.
+
+The original parser reads only the first numeric assertion per clause and parses exponent notation incompletely. The candidate enumerates explicit numeric assertions, binds single-job or unambiguously ordered job groups, retains temporal completion verification, and separates ambiguous cases from violations. The original official grader entry point is intentionally unchanged; this is a parallel audit, not a scoring-policy change.
+
+The constructed panel contains 1483 cases: 1481 explicitly labeled statements and two ambiguous statements. Original: 426 false negatives, 88 false positives across the labeled panel. Candidate: 0 disagreements and both designed ambiguities flagged. These are combinatorial tests of an explicit affirmative statement grammar, not independent model rollouts or population error estimates. Negation, quotation, other paraphrases, number formats and implicit job references remain outside the demonstrated grammar; an empty violation list is NOT a clean bill of health if ambiguity or unsupported language is present. Do not substitute this audit for the official F2 rubric. No accepted task, author credit, or full LifePack/Harbor qualification claimed.
