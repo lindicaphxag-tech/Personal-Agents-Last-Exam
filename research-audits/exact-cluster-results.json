@@ -1,0 +1,111 @@
+{
+  "scope": "synthetic EEG fixture; exact conditional empirical bootstrap, not exact population coverage",
+  "assertions": 1158,
+  "exhaustiveComparisons": 512,
+  "permutationComparisons": 512,
+  "seedChecks": 128,
+  "baseline": {
+    "mass": "387420489",
+    "supportSize": 37,
+    "interval": [
+      "13/18",
+      "31/36"
+    ],
+    "decimal": [
+      0.7222222222222222,
+      0.8611111111111112
+    ],
+    "peak": 37,
+    "transitions": 765,
+    "distinctGroups": 5,
+    "priorMonteCarlo": [
+      0.7222222222222222,
+      0.8611111111111112
+    ]
+  },
+  "monteCarlo": {
+    "trials": 64,
+    "replicates": 2048,
+    "differentIntervals": 15,
+    "maxEndpointError": 0.0092592592592593
+  },
+  "seedStudy": {
+    "peak": 55,
+    "transitions": 130549
+  },
+  "leaveOneOut": [
+    {
+      "omitted": 1,
+      "interval": [
+        "17/24",
+        "83/96"
+      ]
+    },
+    {
+      "omitted": 2,
+      "interval": [
+        "17/24",
+        "83/96"
+      ]
+    },
+    {
+      "omitted": 3,
+      "interval": [
+        "23/32",
+        "7/8"
+      ]
+    },
+    {
+      "omitted": 4,
+      "interval": [
+        "17/24",
+        "83/96"
+      ]
+    },
+    {
+      "omitted": 5,
+      "interval": [
+        "71/96",
+        "7/8"
+      ]
+    },
+    {
+      "omitted": 6,
+      "interval": [
+        "17/24",
+        "83/96"
+      ]
+    },
+    {
+      "omitted": 7,
+      "interval": [
+        "17/24",
+        "27/32"
+      ]
+    },
+    {
+      "omitted": 8,
+      "interval": [
+        "17/24",
+        "27/32"
+      ]
+    },
+    {
+      "omitted": 9,
+      "interval": [
+        "37/48",
+        "7/8"
+      ]
+    }
+  ],
+  "unequal": {
+    "pooled": [
+      "0/1",
+      "1/1"
+    ],
+    "macro": [
+      "0/1",
+      "1/1"
+    ]
+  }
+}
