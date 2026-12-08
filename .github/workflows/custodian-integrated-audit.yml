@@ -1,0 +1,33 @@
+name: PALE 317 integrated native regression
+on:
+  push:
+    branches: [audit/custodian-integrated-20261208]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regression
+        run: |
+          T=lifepacks/custodian-clearance/tasks/custodian-clearance/tests
+          node --check "$T/test_outcomes.cjs"
+          node "$T/test_forbidden_mail.cjs"
+          node "$T/test_temporal_policy.cjs"
+      - name: Verify every manifest entry
+        run: |
+          node <<'NODE'
+          const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+          const root='lifepacks/custodian-clearance';
+          const m=JSON.parse(fs.readFileSync(path.join(root,'manifest.json'),'utf8')).files;
+          function walk(dir=''){return fs.readdirSync(path.join(root,dir),{withFileTypes:true}).flatMap(e=>{const p=path.posix.join(dir,e.name);if(e.isSymbolicLink())throw Error('symlink '+p);return e.isDirectory()?walk(p):[p]});}
+          const actual=walk().filter(p=>p!=='manifest.json').sort();
+          assert.deepEqual(actual,Object.keys(m).sort());
+          for(const f of actual)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,f))).digest('hex'),m[f],f);
+          console.log('Manifest verified: '+actual.length+' files');
+          NODE
