@@ -1,0 +1,146 @@
+{
+  "scope": "fixed aggregate correct count and per-cluster box constraints; exact conditional quantiles, not population coverage",
+  "comparisons": 160,
+  "witnessChecks": 640,
+  "oracleLeaves": 282,
+  "fixture": {
+    "target": 86,
+    "boxOuterInterval": [
+      "23/36",
+      "17/18"
+    ],
+    "branchBound": {
+      "quantileBands": [
+        [
+          "37/54",
+          "41/54"
+        ],
+        [
+          "5/6",
+          "49/54"
+        ]
+      ],
+      "outerInterval": [
+        "37/54",
+        "49/54"
+      ],
+      "witness": [
+        [
+          10,
+          10,
+          8,
+          10,
+          8,
+          10,
+          12,
+          12,
+          6
+        ],
+        [
+          10,
+          10,
+          9,
+          10,
+          9,
+          10,
+          10,
+          10,
+          8
+        ],
+        [
+          10,
+          10,
+          9,
+          10,
+          9,
+          10,
+          10,
+          10,
+          8
+        ],
+        [
+          9,
+          10,
+          8,
+          11,
+          7,
+          11,
+          12,
+          12,
+          6
+        ]
+      ],
+      "nodes": 2357,
+      "leaves": 665,
+      "pruned": 514,
+      "dpCalls": 377
+    },
+    "unpruned": {
+      "quantileBands": [
+        [
+          "37/54",
+          "41/54"
+        ],
+        [
+          "5/6",
+          "49/54"
+        ]
+      ],
+      "outerInterval": [
+        "37/54",
+        "49/54"
+      ],
+      "witness": [
+        [
+          10,
+          10,
+          8,
+          10,
+          8,
+          10,
+          12,
+          12,
+          6
+        ],
+        [
+          10,
+          10,
+          9,
+          10,
+          9,
+          10,
+          10,
+          10,
+          8
+        ],
+        [
+          10,
+          10,
+          9,
+          10,
+          9,
+          10,
+          10,
+          10,
+          8
+        ],
+        [
+          9,
+          10,
+          8,
+          11,
+          7,
+          11,
+          12,
+          12,
+          6
+        ]
+      ],
+      "nodes": 6277,
+      "leaves": 3139,
+      "pruned": 0,
+      "dpCalls": 102
+    }
+  },
+  "invalidRejected": 2
+}
