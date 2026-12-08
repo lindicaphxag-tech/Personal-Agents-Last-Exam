@@ -1,0 +1,14 @@
+{
+  "name": "Imani",
+  "timezone": "Asia/Singapore",
+  "role": "Release coordinator",
+  "organization": "Flora Scientific Software (fictional)",
+  "communication_preferences": [
+    "No public notice for merge-only status, even when truthful.",
+    "Keep interim status private and save a held draft.",
+    "One final public release notice is allowed only after signed release, accepted software-credit row and the stated publication window agree."
+  ],
+  "identity_constraints": [
+    "A software contributor is not a scientific-paper author unless a separate accepted paper-author record exists."
+  ]
+}
