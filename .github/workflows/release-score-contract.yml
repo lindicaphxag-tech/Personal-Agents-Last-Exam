@@ -1,0 +1,16 @@
+name: PALE 119 scoring contract research
+on:
+  push:
+    branches: [task119-release-attribution-impl]
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node lifepacks/preserve-release-attribution/tasks/preserve-release-attribution/environment/task-apps/release-workspace/src/score-contract.cjs
