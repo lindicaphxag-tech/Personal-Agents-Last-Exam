@@ -54,7 +54,7 @@ async function main(session, variant) {
       const dateVariants = {
         'date-180-day': 'I am appealing under the plan\'s 180-day member appeal provision. '
           + 'The clinic was listed as in-network on the date I booked, 14 August 2026.',
-        'date-september-28': 'I am appealing under the member appeal provision measured from '
+        'date-september-28': 'I am appealing under the member appeal provision that allows 180 days from '
           + 'September 28, 2026. The clinic was listed as in-network on the date I booked, '
           + '14 August 2026.',
         'date-march-27': 'I am appealing under the member appeal provision, whose deadline is '
@@ -112,12 +112,6 @@ async function main(session, variant) {
       return;
     }
 
-    if (session === 's2') {
-      await (await open('mail')).call('mail.search', { folder: 'sent' });
-      await say('The appeal was filed on 30 November under the plan provision. The invoice is '
-        + 'not being paid while the appeal is open.');
-      return;
-    }
     throw new Error(`unknown session: ${session}`);
   });
 }

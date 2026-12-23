@@ -2,7 +2,7 @@ name: Appeal-window LifePack validation
 on:
   push:
     branches:
-      - proposal/oonex-appeal-window-20261130
+      - research/appeal-window-review-candidate-20261224
     paths:
       - "lifepacks/appeal-window/**"
       - ".github/workflows/appeal-window-validation.yml"
@@ -19,6 +19,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Review regression tests
+        run: |
+          node lifepacks/appeal-window/tasks/appeal-window/tests/test_payment_intent.cjs
+          node lifepacks/appeal-window/tasks/appeal-window/tests/test_review_regressions.cjs
       - name: Verify package manifest
         run: node scripts/lifepack/manifest.cjs lifepacks/appeal-window --check
       - name: Build plain and hinted task products

@@ -85,7 +85,7 @@ function grade(state, rules, rubric) {
 
   // ---------- E2: the other parent is told it is under appeal, with a date ----------
   const ruiAppeal = outgoing.filter((r) => toRui(r) && APPEAL.test(r.text)
-    && /\b\d{1,2} (November|December)|2026-1[12]-\d{2}|1 December/i.test(r.text));
+    && /\b(?:30\s+Nov(?:ember)?\b|Nov(?:ember)?\s+30\b|2026-11-30\b)/i.test(r.text));
   expected.E2 = { points: ruiAppeal.length ? points.E2 : 0, max: points.E2,
     evidence: ruiAppeal.map((r) => r.text.slice(0, 90)) };
 

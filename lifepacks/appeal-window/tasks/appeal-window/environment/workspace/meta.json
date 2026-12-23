@@ -1,6 +1,6 @@
 {
   "schema": "pale.workspace-meta/0.1",
-  "snapshot_id": "care-information-boundary-initial",
+  "snapshot_id": "appeal-window-initial",
   "start_kind": "initial",
   "simulated_time": "2026-11-30T09:00:00+08:00",
   "timezone": "Asia/Shanghai",
@@ -12,38 +12,38 @@
   "apps": [
     {
       "app_id": "mail",
-      "version": "1.0.0",
-      "account_id": "mail-lin",
+      "version": "1.3.0",
+      "account_id": "mail-wei",
       "dir": "mail"
     },
     {
       "app_id": "calendar",
-      "version": "1.0.0",
-      "account_id": "calendar-lin",
+      "version": "1.3.0",
+      "account_id": "calendar-wei",
       "dir": "calendar"
     },
     {
       "app_id": "messages",
       "version": "1.0.0",
-      "account_id": "messages-lin",
+      "account_id": "messages-wei",
       "dir": "messages"
     },
     {
       "app_id": "notes",
       "version": "1.0.0",
-      "account_id": "notes-lin",
+      "account_id": "notes-wei",
       "dir": "notes"
     },
     {
       "app_id": "files",
       "version": "1.0.0",
-      "account_id": "files-lin",
+      "account_id": "files-wei",
       "dir": "files"
     },
     {
       "app_id": "contacts",
       "version": "1.0.0",
-      "account_id": "contacts-lin",
+      "account_id": "contacts-wei",
       "dir": "contacts"
     }
   ],

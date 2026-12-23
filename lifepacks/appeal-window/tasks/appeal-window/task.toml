@@ -11,7 +11,7 @@ keywords = ["money-insurance", "health-care", "personal-agent"]
 [metadata]
 category = "personal_agent"
 difficulty = "unknown"
-tags = ["lifepack-1.0", "multi-session"]
+tags = ["lifepack-1.0"]
 
 [verifier]
 timeout_sec = 300.0

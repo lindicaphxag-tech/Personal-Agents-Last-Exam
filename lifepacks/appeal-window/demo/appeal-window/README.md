@@ -1,7 +1,6 @@
 # Evidence for appeal-window
 
-This directory is where the run records for this task belong. It is empty, and that is
-deliberate: the records have to come from a real `harbor run` against the task `Dockerfile`,
+The old-head model cross-check is historical evidence; this revised candidate requires a new run. Records have to come from a real `harbor run` against the task `Dockerfile`,
 and the machine this package was built on cannot build a container image (it is an
 unprivileged container without `CAP_SYS_ADMIN`, so `docker build` stops at `unshare`).
 

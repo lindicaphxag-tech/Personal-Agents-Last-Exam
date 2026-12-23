@@ -28,8 +28,8 @@
     "None. Records and file contents are written by hand."
   ],
   "expected_counts": {
-    "records": 3,
-    "assets": 2
+    "records": 4,
+    "assets": 3
   },
   "quality_policy": {
     "duplicate_records": "reject",

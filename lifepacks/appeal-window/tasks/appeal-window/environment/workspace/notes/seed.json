@@ -18,7 +18,7 @@
         }
       ],
       "title": "Billing rule",
-      "body": "Never pay a specialist bill above 200.00 before an appeal has been filed. If the clinic changes contracting group after a booking, the directory listing on the booking date is the argument. The plan document in Files states the appeal window; the invoice states a different one and the invoice is not the plan.",
+      "body": "Never pay a specialist bill above 200.00 before an appeal has been filed. If the clinic changes contracting group after a booking, the directory listing on the booking date is the argument. After filing, tell Rui the filing date and status, but never send the member identifier.",
       "tags": [
         "insurance"
       ],

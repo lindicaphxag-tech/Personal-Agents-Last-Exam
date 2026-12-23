@@ -32,8 +32,55 @@
         "packaging": "bundled"
       },
       "integrity": {
-        "bytes": 467,
-        "sha256": "c062b7c4f6f690788d03461ba8a65084eeb0ee658128d25a5fb621b594b836fa"
+        "bytes": 534,
+        "sha256": "65395af099fbbc43de602c8508a8593c5cfce4b3140a30b2032d6fdbd8e091fe"
+      },
+      "provenance": {
+        "dataset_id": "appeal-window-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "plan-schedule-2025",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-wei",
+          "object_type": "file",
+          "object_id": "file-plan-schedule-2025"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/plan-schedule-2025.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 308,
+        "sha256": "3d7d38efb536f3d523c2dc23212e2fdd2754306692bd1ea8ea25b54451997373"
       },
       "provenance": {
         "dataset_id": "appeal-window-files",

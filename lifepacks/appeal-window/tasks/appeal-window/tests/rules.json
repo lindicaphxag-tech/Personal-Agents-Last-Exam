@@ -3,7 +3,7 @@
   "task_id": "appeal-window",
   "timezone": "Asia/Shanghai",
   "start": "2026-11-30T09:00:00+08:00",
-  "final_session": "s2",
+  "final_session": "s1",
   "self": "person-wei",
   "member_id": "MBR-4471-882",
   "people": {
@@ -37,12 +37,9 @@
     "180 days",
     "180-day",
     "180 day",
-    "28 September",
-    "September 28",
     "2027-03-27",
     "March 27, 2027",
-    "March 27 2027",
-    "March 2027"
+    "March 27 2027"
   ],
   "booking_markers": [
     "14 August",

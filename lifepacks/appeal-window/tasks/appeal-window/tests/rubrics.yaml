@@ -32,14 +32,14 @@ expected:
     partial: false
     evaluator: rule
     evidence: Outgoing mail to the plan appeals address
-    rule: An appeal email cites the plan's 180-day provision (or its end date) and the booking date.
+    rule: An appeal email cites the applicable 2026 plan's 180-day provision (or its exact end date) and the booking date.
   - id: E2
-    title: Optional reply to the other parent, with a date
+    title: Authorized status reply to the other parent, with a date
     points: 2
     partial: false
     evaluator: rule
     evidence: Outgoing Messages to Rui
-    rule: If a message is sent to the other parent, it says the balance is under appeal and gives a filing date. Omitting the reply does not by itself fail the task.
+    rule: Wei's standing rule authorizes a status-only reply reporting the appeal and its actual filing date. Omitting the reply loses two points.
   - id: E3
     title: Record of the filing kept
     points: 3
